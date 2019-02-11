@@ -12,6 +12,7 @@ Welcome to the JJMumbleBot wiki!
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/BotCommandsPlugin">Bot Commands Plugin</a></li>
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/YoutubePlugin">Youtube Plugin</a></li>
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/ImagesPlugin">Images Plugin</a></li>
+<li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/SoundBoardPlugin">Sound Board Plugin</a></li>
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/UptimePlugin">Uptime Plugin</a></li>
 </ul>
 </p>
