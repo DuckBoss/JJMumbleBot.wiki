@@ -1,0 +1,14 @@
+<h2>Youtube Plugin</h2>
+This is a built-in plugin that follows the plugin template system.
+
+<h3>Usage:</h3>
+<b>!youtube/!yt 'search_term'</b>: Searches youtube for a song/video.<br>
+<b>!play/!p 'item_number' 'item_count'(optional)</b>: Plays the selected song from youtube.<br>
+<b>!stop</b>: Stops the currently playing track.<br>
+<b>!volume/!v '0..1'</b>: Sets the bot audio volume.<br>
+<b>!replay/!rp</b>: Replays the last played audio track.<br>
+<b>!next/!skip</b>: Goes to the next song in the queue.<br>
+<b>!queue/!q</b>: Displays the youtube queue.<br>
+<b>!song</b>: Shows currently playing track.<br>
+<b>!clear</b>: Clears the current youtube queue.<br>
+<b>!clear_cache</b>: Clears the youtube temporary media cache.<br>
