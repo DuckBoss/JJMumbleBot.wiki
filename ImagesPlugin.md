@@ -1,5 +1,6 @@
 <h2>ImagesPlugin</h2>
-This is a built-in plugin that follows the plugin template system.
+This is a built-in plugin that follows the plugin template system. <br>
+This plugin can post images into the channel from urls, or from a local directory.
 
 <h3>Usage:</h3>
 <b>!post 'image_url'</b>: Posts the image from the url in the channel chat.<br>
