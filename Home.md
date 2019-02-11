@@ -8,9 +8,9 @@ Welcome to the JJMumbleBot wiki!
 <br>
 <b>Built-in Plugins</b>
 <ul>
-<li><a href="">Bot Commands Plugin</a></li>
-<li><a href="">Youtube Plugin</a></li>
-<li><a href="">Images Plugin</a></li>
+<li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/BotCommandsPlugin">Bot Commands Plugin</a></li>
+<li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/YoutubePlugin">Youtube Plugin</a></li>
+<li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/ImagesPlugin">Images Plugin</a></li>
 </ul>
 </p>
 <hr>
