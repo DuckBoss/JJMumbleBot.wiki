@@ -19,5 +19,5 @@ Every plugin must be named 'Plugin' and derive from the PluginBase class and imp
 <li>Use the <b>help method</b> to display help information to the user when requested.<br><i>Go into the <b>'help.py'</b> file and add the help command for this plugin to display help information.</i></li>
 </ol>
 
-<h3>Take a look at the built-in plugins to get a good idea of how the plugin-system works.</h3>
+<b>Take a look at the built-in plugins to get a good idea of how the plugin-system works.</b>
 </p>
