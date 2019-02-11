@@ -1,7 +1,7 @@
 Welcome to the JJMumbleBot wiki!
 
 <h3> Quick Links: <br> </h3>
-<b><a href="">Requirements</a></b> <br>
+<b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Requirements">Requirements</a></b> <br>
 <b><a href="">Quick Start</a></b> <br>
 <b>Built-in Plugins</a><br>
 <ul>
