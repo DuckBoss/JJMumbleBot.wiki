@@ -14,7 +14,7 @@ Every plugin must be named 'Plugin' and derive from the PluginBase class and imp
 <li>Implement all the methods from the <b>PluginBase abstract class</b>.</li>
 <li>Use the <b>__init__ constructor</b> to initialize the plugin.</li>
 <li>Use the <b>process_command method</b> to process commands from users</li>
-<li>Use the <b>plugin_test</b> method to create a test call-back during the bot's booting sequence</li>
+<li>Use the <b>plugin_test method</b> to create a test call-back during the bot's booting sequence</li>
 <li>Use the <b>quit method</b> to stop any processes created by the plugin before the bot quits.</li>
 <li>Use the <b>help method</b> to display help information to the user when requested.<br><i>Go into the <b>'help.py'</b> file and add the help command for this plugin to display help information.</i></li>
 </ol>
