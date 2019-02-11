@@ -1,5 +1,5 @@
 <h2>Help Plugin</h2>
-This is a built-in plugin that follows the plugin template system.
+This is a built-in plugin that follows the plugin template system. <br>
 It displays help messages from other plugins.
 
 <h3>Usage:</h3>
