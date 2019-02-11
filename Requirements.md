@@ -1,0 +1,16 @@
+<h2> Requirements </h2> <br>
+
+<ul> Base Requirements <br>
+<li><a href="https://github.com/azlux/pymumble">Pymumble</a></h3></li>
+</ul>
+
+<ul> Images Plugin Requirements <br>
+<li><a href="https://pypi.org/project/PIL/">PIL</a></h3></li>
+<li><a href="https://pypi.org/project/beautifulsoup4/">BeautifulSoup4</a></h3></li>
+<li><a href="https://pypi.org/project/requests/">Requests</a></h3></li>
+</ul>
+
+<ul> Youtube Plugin Requirements <br>
+<li><a href="https://rg3.github.io/youtube-dl/download.html">youtube-dl</a></h3></li>
+<li><a href="https://pypi.org/project/beautifulsoup4/">BeautifulSoup4</a></h3></li>
+</ul>
