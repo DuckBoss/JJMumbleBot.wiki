@@ -1,0 +1,7 @@
+<h2>ImagesPlugin</h2>
+This is a built-in plugin that follows the plugin template system.
+
+<h3>Usage:</h3>
+<b>!post 'image_url'</b>: Posts the image from the url in the channel chat.<br>
+<b>!img 'image_name'</b>: Posts locally hosted images in the channel chat. The image must be a jpg.<br>
+<b>!img_list</b>: Lists all locally hosted images.<br>
