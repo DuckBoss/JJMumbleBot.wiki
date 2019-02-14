@@ -7,5 +7,5 @@ This is a fun little plugin that plays 'wav' files in the channel. It's primary 
 <b>!sb 'file_name'</b>: The file must be in wav format.<br>
 <b>!sbv '0..1'</b>: Sets the sound board audio volume.<br>
 <b>!sbreplay/!sbr</b>: Replays the last played sound board track.<br>
-<b>!sb_list</b>: Displays all the available sound board tracks.<br>
+<b>!sblist</b>: Displays all the available sound board tracks.<br>
 <b>!sbstop/!sbs</b>: Stops the currently playing sound board track.<br>
