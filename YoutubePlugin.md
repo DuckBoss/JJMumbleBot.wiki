@@ -2,9 +2,6 @@
 This is a built-in plugin that follows the plugin template system. <br>
 This plugin allows users to search for youtube songs and play it in the channel. It has a built in queuing system so it can play multiple songs in order.
 
-<h3>Requirements:</h3>
-<b> VLC must be installed on your system. </b>
-
 <h3>Usage:</h3>
 <b>!youtube/!yt 'search_term'</b>: Searches youtube for a song/video.<br>
 <b>!play/!p 'item_number' 'item_count'(optional)</b>: Plays the selected song from youtube.<br>
