@@ -13,4 +13,9 @@
 <ul> Youtube Plugin Requirements <br>
 <li><a href="https://rg3.github.io/youtube-dl/download.html">youtube-dl</a></h3></li>
 <li><a href="https://pypi.org/project/beautifulsoup4/">BeautifulSoup4</a></h3></li>
+<li>VLC must be installed on  your system</li>
+</ul>
+
+<ul> Sound Board Plugin Requirements <br>
+<li>VLC must be installed on your system</li>
 </ul>
