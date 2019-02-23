@@ -9,6 +9,7 @@
 
 <hr>
 <h3>How to start the bot:</h3>
+
 Run the bot as a module by running the main folder:<br>
 `python3 JJMumbleBot/`<br>
 This will automatically start the \_\_main\_\_.py script inside which will initialize the bot.<br>
