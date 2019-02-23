@@ -18,11 +18,10 @@ Alternatively, you could manually start the \_\_main\_\_.py script inside the fo
 
 <hr>
 <h3> A typical run example:</h3>
-Console output:<br>
-<img src"https://user-images.githubusercontent.com/20238115/53282468-0e414200-3706-11e9-8240-242a1c69a919.png" width="512">
-![ConsoleOutputImage](https://user-images.githubusercontent.com/20238115/53282468-0e414200-3706-11e9-8240-242a1c69a919.png)
-Config Setup:<br>
-![ConfigSetupImage](https://user-images.githubusercontent.com/20238115/53282473-18fbd700-3706-11e9-85ae-186034b1e2c4.png)
+<b>Console output:</b><br>
+<img src="https://user-images.githubusercontent.com/20238115/53282468-0e414200-3706-11e9-8240-242a1c69a919.png">
+<b>Config example:</b><br>
+<img src="https://user-images.githubusercontent.com/20238115/53282473-18fbd700-3706-11e9-85ae-186034b1e2c4.png">
 
 <hr>
 <b> Refer to the <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/BotCommandsPlugin"><b>Bot Commands Plugin</b></a> for simple bot commands to get started. </b>
