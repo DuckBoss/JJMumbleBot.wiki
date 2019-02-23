@@ -14,7 +14,7 @@ Run the bot as a module by running the main folder:<br>
 This will automatically start the \_\_main\_\_.py script inside which will initialize the bot.<br>
 
 Alternatively, you could manually start the \_\_main\_\_.py script inside the folder:<br>
-`python3 __main__.py`<br>
+`python3 MumbleBot.py`<br>
 
 
 <b> Refer to the <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/BotCommandsPlugin"><b>Bot Commands Plugin</b></a> for simple bot commands to get started. </b>
