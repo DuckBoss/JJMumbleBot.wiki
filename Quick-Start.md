@@ -24,6 +24,7 @@ This will automatically start the \_\_main\_\_.py script inside which will initi
 <b>Console output:</b><br>
 <img src="https://user-images.githubusercontent.com/20238115/53282468-0e414200-3706-11e9-8240-242a1c69a919.png"><br>
 <b>Config example:</b><br>
+<i><b> Please make sure your port number is an integer (don't surround it in quotes!)</i></b>
 <img src="https://user-images.githubusercontent.com/20238115/53282473-18fbd700-3706-11e9-85ae-186034b1e2c4.png"><br>
 
 <hr>
