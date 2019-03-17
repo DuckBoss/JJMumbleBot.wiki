@@ -16,6 +16,7 @@
 </ul>
 </p>
 <h3> Legacy Build Links: </h3>
+<b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Requirements-Pre-v1.3">Requirements Pre-v1.3</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start---Legacy(Pre-v1.3)">Quick Start Pre-v1.3</a></b> <br>
 <br>
 <hr>
