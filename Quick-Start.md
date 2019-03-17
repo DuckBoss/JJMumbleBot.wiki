@@ -3,6 +3,13 @@
 <ol>
 <li>Generate a <b>.pem certificate</b> and place it in the bot's root directory.</li>
 <li>Setup the <b>config.ini</b> file with the directory paths and server information.</li>
+- Enter the required server information in the Connection_Settings section.<br>
+- Set a TemporaryImageDirectory (temporary storage used for images)<br>
+- Set a TemporaryMediaDirectory (temporary storage used for videos, audio, etc)<br>
+- Set a PermanentMediaDirectory (permanent media storage)<br>
+- Set the PluginsDirectory (by default this would be within the project folder)<br>
+- Set the LogDirectory (create a directory to store runtime logs in)<br>
+- Modify any Plugin settings you want to.<br>
 <li>Set the <b>default channel</b> in the config.py file.</li>
 <li>Access the <b>admin.txt</b> file in the privileges directory and add administrators separated by commas.</li>
 For more information on user privileges, see: <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/User-Privileges">User Privileges Wiki Page</a>
