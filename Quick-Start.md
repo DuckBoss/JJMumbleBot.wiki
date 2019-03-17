@@ -5,7 +5,7 @@
 <li>Setup the <b>config.ini</b> file with the directory paths and server information.</li>
 <li>Set the <b>default channel</b> in the config.py file.</li>
 <li>Access the <b>admin.txt</b> file in the privileges directory and add administrators separated by commas.</li>
-For more information on user privileges, see this: <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/User-Privileges">User Privileges Wiki Page</a>
+For more information on user privileges, see: <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/User-Privileges">User Privileges Wiki Page</a>
 <li><b>Start the bot!</b></li>
 </ol>
 
