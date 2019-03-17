@@ -29,7 +29,7 @@ This will automatically start the \_\_main\_\_.py script inside which will initi
 <img src="https://user-images.githubusercontent.com/20238115/53282468-0e414200-3706-11e9-8240-242a1c69a919.png"><br>
 <b>Config example:</b><br>
 <i><b> Please make sure to not surround anything in quotes!</i></b>
-<img src="https://user-images.githubusercontent.com/20238115/54487040-f4a79c00-4866-11e9-8c5f-220ff4ad4d76.png"><br>
+<img src="https://user-images.githubusercontent.com/20238115/54488812-94bbf000-487c-11e9-9205-507e55c0cd00.png"><br>
 
 <hr>
 <b> Refer to the <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/BotCommandsPlugin"><b>Bot Commands Plugin</b></a> for simple bot commands to get started. </b>
