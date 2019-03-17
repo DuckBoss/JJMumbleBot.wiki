@@ -10,6 +10,8 @@
 - Set the PluginsDirectory (by default this would be within the project folder)<br>
 - Set the LogDirectory (create a directory to store runtime logs in)<br>
 - Modify any Plugin settings you want to.<br>
+<i><b>A lot of these directories are customizable by the user because plugins and media can take up a lot of space.<br>
+For example, a user may want to store their media directories on a seperate disk if they want.</b></i> 
 <li>Set the <b>default channel</b> in the config.py file.</li>
 <li>Access the <b>admin.txt</b> file in the privileges directory and add administrators separated by commas.</li>
 For more information on user privileges, see: <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/User-Privileges">User Privileges Wiki Page</a>
