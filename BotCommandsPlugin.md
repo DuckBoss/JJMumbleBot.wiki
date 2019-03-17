@@ -8,7 +8,9 @@ This is a built-in plugin that follows the plugin template system.
 <b>!joinme</b>: Moves to the users channel.<br>
 <b>!msg 'username' 'message'</b>: Anonymously private messages a user from the bot.<br>
 <b>!leave</b>: Moves the bot to the default channel.<br>
-<b>!exit/!quit</b>: Initializes the bot exit procedure.<br>
+<b>!exit/!quit</b>: Initializes the bot exit procedure. This is an admin-only command.<br>
+<b>!blacklist 'username'</b>: Blacklists specific users from using certain plugin commands.<br>
+<b>!whitelist 'username'</b>: Removes an existing user from the blacklist.<br>
 <b>!version</b>: Displays the bot version.<br>
 <b>!status</b>: Displays the bots current status.<br>
 <b>!refresh</b>: Refreshes all plugins.<br>
