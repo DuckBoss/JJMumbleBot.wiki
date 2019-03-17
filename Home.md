@@ -5,6 +5,7 @@ Welcome to the JJMumbleBot wiki!
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Requirements">Requirements</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start">Quick Start</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Plugins">Plugins</a></b> <br>
+<b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/User-Privileges">User Privileges/Administrators</a></b> <br>
 <br>
 <b>Built-in Plugins</b>
 <ul>
