@@ -13,15 +13,15 @@ For more information on user privileges, see: <a href="https://github.com/DuckBo
 <h3>How to start the bot:</h3>
 
 Run the bot as a module by running the main folder:<br>
-`python3 JJMumbleBot`<br>
+`python3 path/to/JJMumbleBot`<br>
 This will automatically start the \_\_main\_\_.py script inside which will initialize the bot.<br>
 
 <h3> Available command line arguments: </h3>
 
 -safe: A safe mode that only initializes the bot_commands plugin on startup.<br>
-`python3 JJMumbleBot -safe`<br>
+`python3 path/to/JJMumbleBot -safe`<br>
 -debug: A debug mode that runs extra initialization tests and prints them to the console.<br>
-`python3 JJMumbleBot -debug`<br>
+`python3 path/to/JJMumbleBot -debug`<br>
 
 <hr>
 <h3> A typical run example:</h3>
