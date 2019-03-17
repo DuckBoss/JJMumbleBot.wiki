@@ -5,10 +5,6 @@
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start">Quick Start</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Plugins">Plugins</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/User-Privileges">User Privileges/Administrators</a></b> <br>
-<br>
-<h3> Legacy Build Links: </h3>
-<b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start---Legacy(Pre-v1.3)">Quick Start Pre-v1.3</a></b> <br>
-<br>
 <h3>Built-in Plugins</h3>
 <ul>
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/HelpPlugin">Help Plugin</a></li>
@@ -19,4 +15,7 @@
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/UptimePlugin">Uptime Plugin</a></li>
 </ul>
 </p>
+<h3> Legacy Build Links: </h3>
+<b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start---Legacy(Pre-v1.3)">Quick Start Pre-v1.3</a></b> <br>
+<br>
 <hr>
