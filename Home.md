@@ -1,11 +1,13 @@
-Welcome to the JJMumbleBot wiki!
-<hr>
+<h2>Welcome to the JJMumbleBot wiki!</h2>
 <p>
-<h3> Quick Links: <br> </h3>
+<h3> Quick Links: </h3>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Requirements">Requirements</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start">Quick Start</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Plugins">Plugins</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/User-Privileges">User Privileges/Administrators</a></b> <br>
+<br>
+<h3> Legacy Build Links: </h3>
+<b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start---Legacy(Pre-v1.3)">Quick Start Pre-V1.3</a></b> <br>
 <br>
 <b>Built-in Plugins</b>
 <ul>
