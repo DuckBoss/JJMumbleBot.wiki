@@ -1,6 +1,6 @@
 <h2> Requirements </h2> <br>
 
-<ul> Base Requirements <br>
+<ul><b> Base Requirements </b><br>
 <li><a href="https://github.com/azlux/pymumble">Pymumble</a></h3></li>
 <i>Additional dependencies for versions 1.3+:</i>
 <li><a href="https://pypi.org/project/configparser/">ConfigParser</a></h3></li>
