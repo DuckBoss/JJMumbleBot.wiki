@@ -3,6 +3,7 @@
 <h3> Quick Links: </h3>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Requirements">Requirements</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start">Quick Start</a></b> <br>
+<b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/F.A.Q.">F.A.Q.</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Plugins">Plugins</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/User-Privileges">User Privileges/Administrators</a></b> <br>
 <h3>Built-in Plugins</h3>
