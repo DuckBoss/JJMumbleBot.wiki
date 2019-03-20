@@ -40,5 +40,8 @@ This will automatically start the \_\_main\_\_.py script inside which will initi
 <i><b> Please make sure to not surround anything in quotes!</i></b>
 <img src="https://user-images.githubusercontent.com/20238115/54641366-6995f400-4a68-11e9-98ba-4ef167b3c274.png"><br>
 
+<h3> F.A.Q.: </h3>
+<a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start">F.A.Q. Page</a>
+
 <hr>
 <b> Refer to the <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/BotCommandsPlugin"><b>Bot Commands Plugin</b></a> for simple bot commands to get started. </b>
