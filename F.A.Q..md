@@ -1,1 +1,22 @@
-TODO
+### How do I run/start the bot?
+ - <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start">Quick Start Guide</a>
+
+### My bot can't make channels, what's wrong?
+ - If the !make command isn't working, make sure that the bot has higher user privileges in your murmur server by registering the bot.
+
+### My bot has a SSL: TLS Protocol error!
+ - From past issues, it seems that this is caused by outdated .pem certificates.
+
+### The server doesn't require a password, what do I do?
+ - Leave the server password field in the config.ini blank.
+
+### I want to rename the bot to customize it for my server, how do I do that?
+ - In the config.ini, change the name of your UserID field but make sure the certificate you use is for the name or it won't be able to authenticate.
+
+### The bot can't authenticate during start up.
+ - This can be caused by an outdated certificate.
+ - This can be caused by a bot name that doesn't match the certificate's registered name.
+
+### How do I generate a certificate?
+ - Luckily, this is a generic mumble certificate. You can find instruction on how to do that here: <br>
+<a href="https://www.mumble.com/support/mumble-creating-a-certificate.php">Mumble Certification Creation Tutorial</a>
