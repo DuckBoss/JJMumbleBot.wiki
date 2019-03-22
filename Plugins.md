@@ -23,3 +23,6 @@ Every plugin must be named 'Plugin' and derive from the PluginBase class and imp
 
 <b>Take a look at the built-in plugins to get a good idea of how the plugin-system works.</b>
 </p>
+
+<h3> Extra plugin repository: </h3>
+<a href="https://github.com/DuckBoss/JJMumbleBot-PluginLibrary">JJMumbleBot-PluginLibrary</a>
