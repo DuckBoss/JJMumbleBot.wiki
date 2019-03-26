@@ -20,3 +20,6 @@
 ### How do I generate a certificate?
  - Luckily, this is a generic mumble certificate. You can find instruction on how to do that here: <br>
 <a href="https://www.mumble.com/support/mumble-creating-a-certificate.php">Mumble Certification Creation Tutorial</a>
+
+### What is this bot's compatibility?
+- This bot is compatible with Linux and Windows (and possibly Mac OS, but it is untested.)
