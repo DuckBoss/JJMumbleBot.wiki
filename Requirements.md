@@ -1,8 +1,10 @@
 <h2> Requirements </h2> <br>
 
 <ul><b> Base Requirements </b><br>
-<li><a href="https://github.com/azlux/pymumble">Pymumble</a></h3></li>
-<li><a href="https://pypi.org/project/configparser/">ConfigParser</a></h3></li>
+<li><a href="https://github.com/azlux/pymumble">Pymumble</a></li>
+<li><a href="https://pypi.org/project/configparser/">ConfigParser</a></li>
+<li>Protobuf</li>
+<li>OpusLib</li>
 </ul>
 
 <ul> Images Plugin Requirements <br>
