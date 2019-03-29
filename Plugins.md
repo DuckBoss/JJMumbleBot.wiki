@@ -25,6 +25,7 @@ Every plugin must be named 'Plugin' and derive from the PluginBase class and imp
 </ol>
 
 <b>Take a look at the built-in plugins to get a good idea of how the plugin-system works.</b>
+<b>The uptime plugin is the simplest plugin that is easy to understand and great to use as a reference.</br>
 </p>
 
 <h3> Extra plugin repository: </h3>
