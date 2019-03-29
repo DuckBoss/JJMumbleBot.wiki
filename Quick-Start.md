@@ -13,7 +13,8 @@
 <i><b>A lot of these directories are customizable by the user because plugins and media can take up a lot of space.<br>
 For example, a user may want to store their media directories on a separate disk if they want.</b></i> 
 <li>Set the <b>default channel</b> in the config.py file.</li>
-<li>Access the <b>admin.txt</b> file in the privileges directory and add administrators separated by commas.</li>
+<li>Access the <b>privileges.csv</b> file in the privileges directory and add the owner of the bot and set the level to 5.<br>You could add other users manually if you wish to do so.
+</li>
 For more information on user privileges, see: <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/User-Privileges">User Privileges Wiki Page</a>
 <li><b>Start the bot!</b></li>
 </ol>
