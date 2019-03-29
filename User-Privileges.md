@@ -19,11 +19,14 @@ To modify the user privileges of a user in your mumble server, follow these step
 <ol>
 <li>Access the <i>privileges.csv</i> file located under the privileges directory.</li>
 <li>Add the names of mumble users that you want if they don't already exist and set their levels to whatever role you wish.<br>The available user privilege levels are: 
-<ol>
+<ul>
 <li>BLACKLIST - level 0</li>
-<li>BLACKLIST - level 0</li>
-<li>BLACKLIST - level 0</li>
-</ol>
+<li>DEFAULT - level 1</li>
+<li>ELEVATED - level 2</li>
+<li>MODERATOR - level 3</li>
+<li>ADMINISTRATOR - level 4</li>
+<li>OWNER - level 5</li>
+</ul>
 </li>
 <li>Save the file and start the bot.</li>
 </ol>
