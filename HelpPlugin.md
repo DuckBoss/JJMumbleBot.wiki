@@ -9,3 +9,6 @@ It displays help messages from other plugins.
 <b>!sound_board_help/!sb_help</b>: Displays the sound_board plugin help screen.<br>
 <b>!images_help/!img_help</b>: Displays the images plugin help screen.<br>
 <b>!uptime_help</b> Displays the uptime plugin help screen.<br>
+
+<br>
+<b> Current Version: 2.1.0 </b>
