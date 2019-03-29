@@ -24,7 +24,7 @@ Every plugin must be named 'Plugin' and derive from the PluginBase class and imp
 <li>Use the <b>get_plugin_version method</b> to display the plugin version to the user when requested.<br><i>Go into the <b>'help.py'</b> file and add the help command for this plugin to display the plugin version.</i></li>
 </ol>
 
-<b>Take a look at the built-in plugins to get a good idea of how the plugin-system works.</b>
+<b>Take a look at the built-in plugins to get a good idea of how the plugin-system works.</b> <br>
 <b>The uptime plugin is the simplest plugin that is easy to understand and great to use as a reference.</br>
 </p>
 
