@@ -1,1 +1,12 @@
-dsad
+<h2>Randomizer Plugin</h2>
+This is a built-in plugin that follows the plugin template system. <br>
+It lets mumble users do random dice rolls or coin flips.
+
+<h3>Usage:</h3>
+<b>!customroll 'number_of_dice' 'dice_faces'</b>: A custom dice roll with multiple dice and custom face counts.<br>
+<b>!coinflip</b>: A coin flip 2-sided roll.<br>
+<b>!d4roll</b>: A standard 4-sided dice roll.<br>
+<b>!d6roll</b>: A standard 6-sided dice roll.<br>
+<b>!d8roll</b>: A standard 8-sided dice roll.<br>
+<b>!d10roll</b>: A standard 10-sided dice roll.<br>
+<b>!d12roll</b> A standard 12-sided dice roll.<br>
