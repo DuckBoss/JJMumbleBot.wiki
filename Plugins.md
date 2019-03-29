@@ -3,6 +3,8 @@
 <b>Plugins are a way to expand the functionality of JJMumbleBot.</b> <br>
 JJMumbleBot comes built-in with the <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/BotCommandsPlugin"><b>BotCommandsPlugin</b></a>, <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/ImagesPlugin"><b>ImagesPlugin</b></a>, <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/YoutubePlugin"><b>YoutubePlugin</b></a> and more.
 <br>
+<br>
+Plugins can also be added in at runtime when the bot is running as long as the plugin does not have any errors or dependencies that require reloading the bot. Modifying existing plugins will require the bot to be restarted.
 </p>
 <h2>Creating Custom Plugins</h2>
 <p>
