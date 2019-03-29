@@ -1,4 +1,4 @@
-<h2>User Privilege System</h2>
+<h2>User Privileges System</h2>
 <p>
 <b>Privileges are a way to limit a users usage of the bot.</b> <br>
 Some commands in JJMumbleBot are restricted to only administrators of the bot so that regular users may not abuse them.
