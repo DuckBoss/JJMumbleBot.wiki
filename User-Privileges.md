@@ -12,16 +12,27 @@ Some commands in JJMumbleBot are restricted to only administrators of the bot so
 These commands include blacklisting, whitelisting, quitting the bot, etc.
 <br>
 </p>
-<h2>Administrators</h2>
+<h3>Setting User Privileges</h3>
 <p>
-<b>Administrators are able to use commands that are restricted by the bot. <br>
-To add an administrator to your bot, follow these steps:</b>
+To modify the user privileges of a user in your mumble server, follow these steps:
+<b> Manual Method: </b>
 <ol>
-<li>Access the <i>admin.txt</i> file located under the privileges directory.</li>
-<li>Add the names of mumble users that you want to be administrators separated by a commas</li>
+<li>Access the <i>privileges.csv</i> file located under the privileges directory.</li>
+<li>Add the names of mumble users that you want if they don't already exist and set their levels to whatever role you wish.<br>The available user privilege levels are: 
+<ol>
+<li>BLACKLIST - level 0</li>
+<li>BLACKLIST - level 0</li>
+<li>BLACKLIST - level 0</li>
+</ol>
+</li>
 <li>Save the file and start the bot.</li>
 </ol>
-<b>Admins cannot be added/removed currently without manually modifying the admin.txt file.</b>
+<b> Command Method: </b>
+<ol>
+<li>As an administrator or owner, use the command: [!setprivileges 'username' 'level'] to set an individual user's privilege level. By default, any new users detected by the bot are set to default privilege levels.
+</ol>
+<b>NOTE: Only owners can modify the user privileges of an administrator through the command method. Administrators cannot modify another administrator's user privileges.</b>
+
 </p>
 <h2>Blacklist</h2>
 <p>
