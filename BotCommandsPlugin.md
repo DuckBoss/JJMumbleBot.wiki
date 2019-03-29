@@ -18,3 +18,6 @@ This is a built-in plugin that follows the plugin template system.
 <b>!refresh</b>: Refreshes all plugins.<br>
 <b>!about</b>: Displays the bots about screen.<br>
 <b>!spam_test</b>: Spams 10 test messages in the channel. This is an admin-only command.<br>
+
+<br>
+<b> Current Version: 2.1.0 </b>
