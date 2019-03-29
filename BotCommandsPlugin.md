@@ -10,9 +10,9 @@ This is a built-in plugin that follows the plugin template system.
 <b>!msg 'username' 'message'</b>: Anonymously private messages a user from the bot.<br>
 <b>!leave</b>: Moves the bot to the default channel.<br>
 <b>!exit/!quit</b>: Initializes the bot exit procedure. This is an admin-only command.<br>
-<b>!privileges</b>: Displays the full user list with privilege levels.<br>\
-<b>!setprivileges 'username' 'level'</b>: Sets a users privilege level.<br>\
-<b>!addprivileges 'username' 'level'</b>: Adds a new user to the user privilege list.<br>\
+<b>!privileges</b>: Displays the full user list with privilege levels.<br>
+<b>!setprivileges 'username' 'level'</b>: Sets a users privilege level.<br>
+<b>!addprivileges 'username' 'level'</b>: Adds a new user to the user privilege list.<br>
 <b>!blacklist</b>: Displays the current list of users in the blacklist.<br>
 <b>!blacklist 'username'</b>: Blacklists specific users from using certain plugin commands.<br>
 <b>!whitelist 'username'</b>: Removes an existing user from the blacklist.<br>
