@@ -24,7 +24,7 @@ To modify the user privileges of a user in your mumble server, follow these step
 </li>
 <li>Save the file and start the bot.</li>
 </ol>
-<h4> Command Method: </h4>
+<h4> Normal/Command Method: </h4>
 <ol>
 <li>As an administrator or owner, use the command: <b>[!setprivileges 'username' 'level']</b> to set an individual user's privilege level. By default, any new users detected by the bot are set to default privilege levels.
 </ol>
