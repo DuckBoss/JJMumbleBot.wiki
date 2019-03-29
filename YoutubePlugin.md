@@ -13,3 +13,6 @@ This plugin allows users to search for youtube songs and play it in the channel.
 <b>!song</b>: Shows currently playing track.<br>
 <b>!clear</b>: Clears the current youtube queue.<br>
 <b>!clear_cache</b>: Clears the youtube temporary media cache.<br>
+
+<br>
+<b> Current Version: 2.1.0 </b>
