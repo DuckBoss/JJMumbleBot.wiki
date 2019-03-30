@@ -50,10 +50,12 @@ To add a user to the blacklist, follow these steps:
 <h4>Normal/Command Method:</h4>
 <ol>
 <li>Use the <b>[!blacklist 'username']</b> command to blacklist specific users from using non-blacklist only commands.</li>
-for example: <b>!blacklist baduser123</b>
+for example: <b>!blacklist baduser123</b><br>
+This command is equivalent to <b>[!setprivileges 'username' 0]</b>
 </ol>
 </p>
 <h2> Removing Users From A Blacklist [A.K.A Whitelisting]</h2>
 If for whatever reason you want to remove a user from the blacklist, either modify the privileges.csv file manually and change their level to anything but 0. Or use the command <b>[!whitelist 'username']</b>.<br>
-for example: <b>!whitelist notsobaduser123</b>
+for example: <b>!whitelist notsobaduser123</b><br>
+This command is equivalent to <b>[!setprivileges 'username' 1]</b>
 </p>
