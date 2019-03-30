@@ -37,7 +37,7 @@ Use <b>[!privileges]</b> as an administrator or owner to view the entire list of
 This is particularly useful when you need to quickly check a user's privilege level after modifying it recently.
 <hr>
 </p>
-<h2>Blacklisting/Whitelisting</h2>
+<h2>Adding Users To The Blacklist</h2>
 <p>
 There are commands that are used in plugins which you may not want all users to be able to access. For this purpose, administrators and owners are able to use the <b>[!blacklist 'username']</b> command to blacklist users from using certain commands.<br>
 To add a user to the blacklist, follow these steps:
