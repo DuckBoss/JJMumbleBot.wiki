@@ -1,0 +1,20 @@
+<h2>Quick Start</h2>
+
+<b> 
+If you want to add custom logging to existing plugins, or custom plugins then follow the instructions below.
+<br>
+Logging can make it easier to debug code, keep track of bot events in the server, etc.
+</b>
+<br>
+<b> Logging Steps: </b>
+<ol>
+<li>Open the python script you wish to add logging to.</li>
+<li>Add this line to the top of the file: 'from helpers.global_access import GlobalMods'</li>
+    - Importing the GlobalMods file will allow you to use the logger that is used for the entire bot.
+<li>There are various logging levels (<b>info, warning, critical</b>) in which each level indicates the severity of the event. In most cases the info level is used to log general bot events. <br>
+To log an event you can type: 'GlobalMods.logger.loglevel("I logged an event!")</li>
+    <b>Example Usage:<br>
+    - GlobalMods.logger.info("I logged an info event!")<br>
+    - GlobalMods.logger.warning("I logged a warning event!")<br>
+    - GlobalMods.logger.critical("I logged a critical issue!")<br></b>
+</ol>
