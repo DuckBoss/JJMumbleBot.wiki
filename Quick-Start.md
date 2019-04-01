@@ -33,6 +33,15 @@ This will automatically start the \_\_main\_\_.py script inside which will initi
 -debug: A debug mode that runs extra initialization tests and prints them to the console.<br>
 `python3 path/to/JJMumbleBot -debug`<br>
 
+<h3> Entering bot commands: </h3>
+
+<b>Users can enter commands to the bot by typing the Command Token before a command like so:</b><br>
+`!help` --> This command shows help commands.<br>
+`!version` --> This command shows the current bot version.<br>
+<b>With v1.5.0+ there is also support for multi-command inputs which allows you to input multiple commands in a single line like so:</b><br>
+`!version ; !about ; !echo test` --> This multi-command calls the !version, !about, and !echo commands.
+`!yt songname ; !p 1` --> This multi-command searches youtube for a song and play the first result.
+
 <hr>
 <h3> A typical run example:</h3>
 <b>Console output:</b><br>
