@@ -20,3 +20,7 @@ To log an event you can type: 'GlobalMods.logger.loglevel("I logged an event!")<
     - GlobalMods.logger.warning("I logged a warning event!")<br>
     - GlobalMods.logger.critical("I logged a critical issue!")<br></b>
 </ol>
+
+<br>
+By default, logs are time rotated every day at midnight.<br>
+The bot will store a maximum of 30 logs (30 days worth) before recycling the oldest logs.<br>
