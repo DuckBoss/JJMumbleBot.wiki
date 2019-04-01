@@ -1,4 +1,4 @@
-<h2>Quick Start</h2>
+<h2>Logging Events</h2>
 
 <b> 
 If you want to add custom logging to existing plugins, or custom plugins then follow the instructions below.
