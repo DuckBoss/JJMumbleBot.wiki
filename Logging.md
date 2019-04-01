@@ -6,7 +6,9 @@ If you want to add custom logging to existing plugins, or custom plugins then fo
 Logging can make it easier to debug code, keep track of bot events in the server, etc.
 </b>
 <br>
-<b> Logging Steps: </b>
+
+
+<h3> Logging Steps: </h3>
 <ol>
 <li>Open the python script you wish to add logging to.</li>
 <li>Add this line to the top of the file: 'from helpers.global_access import GlobalMods'</li>
