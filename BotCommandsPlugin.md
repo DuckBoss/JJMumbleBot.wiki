@@ -6,7 +6,7 @@ This is a built-in plugin that follows the plugin template system.
 <b>!make 'channel_name'</b>: Creates a channel with the given name.<br>
 <b>!move 'channel_name'</b>: Moves to an existing channel with the given name.<br>
 <b>!joinme</b>: Moves to the users channel.<br>
-<b>!log 'message'</b>: Manually logs a message by an administrator.<br>
+<b>!log 'message'</b>: Manually logs a message by an administrator or higher user privilege.<br>
 <b>!msg 'username' 'message'</b>: Anonymously private messages a user from the bot.<br>
 <b>!leave</b>: Moves the bot to the default channel.<br>
 <b>!exit/!quit</b>: Initializes the bot exit procedure. This is an admin-only command.<br>
