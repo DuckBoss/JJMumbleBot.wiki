@@ -41,6 +41,10 @@ This will automatically start the \_\_main\_\_.py script inside which will initi
 <b>With v1.5.0+ there is also support for multi-command inputs which allows you to input multiple commands in a single line like so:</b><br>
 `!version ; !about ; !echo test` --> This multi-command calls the !version, !about, and !echo commands.<br>
 `!yt songname ; !p 1` --> This multi-command searches youtube for a song and play the first result.<br>
+<b>You can also change the command token to any single character in the config.ini file.<br>
+For example, you can change the token to '~' so your commands will look like this:</b><br>
+`~help` --> This command shows help commands.<br>
+`~version` --> This command shows the current bot version.<br>
 
 <hr>
 <h3> A typical run example:</h3>
