@@ -16,4 +16,4 @@ This plugin allows users to search for youtube songs and play it in the channel.
 <b>!clear_cache</b>: Clears the youtube temporary media cache.<br>
 
 <br>
-<b> Current Version: 10.0.0 </b>
+<b> Current Version: 10.0.1 </b>
