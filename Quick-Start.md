@@ -55,7 +55,7 @@ For example, you can change the token to '~' so your commands will look like thi
 <img src="https://user-images.githubusercontent.com/20238115/54641366-6995f400-4a68-11e9-98ba-4ef167b3c274.png"><br>
 
 <h3> F.A.Q.: </h3>
-<a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start">F.A.Q. Page</a>
+<a href="https://github.com/DuckBoss/JJMumbleBot/wiki/F.A.Q.">F.A.Q. Page</a>
 
 <hr>
 <b> Refer to the <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/BotCommandsPlugin"><b>Bot Commands Plugin</b></a> for simple bot commands to get started. </b>
