@@ -1,6 +1,10 @@
 ### How do I run/start the bot?
  - <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start">Quick Start Guide</a>
 
+### There is a runtime error, what do I do?
+- Try downloading the latest release (even if you have the same version) because I update the bot frequently and fix bugs regularly.
+- If redownloading the latest release doesn't solve your problem, please post an issue here: <a href="https://github.com/DuckBoss/JJMumbleBot/issues">Issue Reports</a>
+
 ### My bot can't make channels, what's wrong?
  - If the !make command isn't working, make sure that the bot has higher user privileges in your murmur server by registering the bot.
 
