@@ -11,7 +11,7 @@
 - Set the LogDirectory (create a directory to store runtime logs in)<br>
 - Modify any Plugin/Main settings you want to in the config.ini file.<br>
 <i><b>A lot of these directories are customizable by the user because plugins and media can take up a lot of space.<br>
-For example, a user may want to store their media directories on a separate disk if they want.</b></i> 
+For example, a user may want to store their media directories on a separate disk.</b></i> 
 <li>Set the <b>default channel</b> in the config.ini file.</li>
 <li>Access the <b>privileges.csv</b> file in the privileges directory and add the owner of the bot and set the level to 5.<br>You could add other users manually if you wish to do so.
 </li>
