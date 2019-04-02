@@ -15,5 +15,11 @@ This plugin allows users to search for youtube songs and play it in the channel.
 <b>!clear</b>: Clears the current youtube queue.<br>
 <b>!clear_cache</b>: Clears the youtube temporary media cache.<br>
 
+<h3> Quick Start: </h3>
+<b> Use the !yt command to search youtube for a video: </b> <br>
+- !yt video_name  (searches youtube for the video) <br>
+<b> Choose one of the selections prompted with the !p command: </b> <br>
+- !p 5  (plays the 5th video in the selection prompt) <br>
+
 <br>
 <b> Current Version: 10.0.1 </b>
