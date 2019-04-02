@@ -3,7 +3,9 @@
 
 ### There is a runtime error, what do I do?
 - Try downloading the latest release (even if you have the same version) because I update the bot frequently and fix bugs regularly.
-- If redownloading the latest release doesn't solve your problem, please post an issue here: <a href="https://github.com/DuckBoss/JJMumbleBot/issues">Issue Reports</a>
+- Make sure the dependencies are up to date according to the requirements.txt file.
+- Make sure you're running the latest python 3 version.
+- If the previous suggestions doesn't solve your problem, please post an issue here: <a href="https://github.com/DuckBoss/JJMumbleBot/issues">Issue Reports</a>
 
 ### My bot can't make channels, what's wrong?
  - If the !make command isn't working, make sure that the bot has higher user privileges in your murmur server by registering the bot.
