@@ -7,6 +7,7 @@
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Plugins">Plugins</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/User-Privileges">User Privileges/Administrators</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Logging">Event Logging</a></b> <br>
+<b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Updating-To-New-Versions">Update Guide</a></b> <br>
 <h3>Built-in Plugins</h3>
 <ul>
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/HelpPlugin">Help Plugin</a></li>
