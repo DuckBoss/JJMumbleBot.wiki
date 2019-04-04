@@ -14,11 +14,12 @@ For example, you can change the token to '~' so your commands will look like thi
 <h3> Core Commands: </h3>
 Please note that commands provided by built-in plugins are not a part of the core commands.<br>
 The built-in plugins' commands can be viewed in their respective wiki pages or through the `!help` commands.<br>
-<b>A List Of Core Commands:</b>
-`!refresh` --> Quits and restarts all active plugins.
-`!sleep 'seconds'` --> The command queue sleeps for the given amount of seconds.
-`!exit/!quit` --> Quits all plugins and shuts down the bot.
-`!status` --> Retrieves the current connectivity status of the bot.
-`!version` --> Retrieves the current version of the bot.
-`!system_test` --> Checks all active plugin callbacks.
-`!about` --> Retrieves the bot's description provided in the config.ini file.
+
+<b>A List Of Core Commands:</b><br>
+`!refresh` --> Quits and restarts all active plugins.<br>
+`!sleep 'seconds'` --> The command queue sleeps for the given amount of seconds.<br>
+`!exit/!quit` --> Quits all plugins and shuts down the bot.<br>
+`!status` --> Retrieves the current connectivity status of the bot.<br>
+`!version` --> Retrieves the current version of the bot.<br>
+`!system_test` --> Checks all active plugin callbacks.<br>
+`!about` --> Retrieves the bot's description provided in the config.ini file.<br>
