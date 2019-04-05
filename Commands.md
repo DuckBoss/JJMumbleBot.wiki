@@ -23,7 +23,7 @@ The built-in plugins' commands can be viewed in their respective wiki pages or t
 `!version` --> Retrieves the current version of the bot.<br>
 `!system_test` --> Checks all active plugin callbacks.<br>
 `!about` --> Retrieves the bot's description provided in the config.ini file.<br>
-`!alias 'alias_name' 'commands'` --> Registers a new alias for a series of commands.<br>
+`!alias 'alias_name' 'commands'` --> Registers a new alias for a series of commands delimited by the '|' symbol.<br>
 `!aliases` --> Echoes a list of all registered aliases in the channel chat.<br>
 `!removealias 'alias_name'` --> Removes the registered alias.<br>
 `!clearaliases` --> Removes all registered aliases.<br>
