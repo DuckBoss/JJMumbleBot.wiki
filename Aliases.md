@@ -21,3 +21,5 @@ For example:<br>
 - `!aliases` --> Echoes a list of all registered aliases in the channel chat.<br>
 - `!removealias 'alias_name'` --> Removes the registered alias.<br>
 - `!clearaliases` --> Removes all registered aliases.<br>
+
+<b> Aliases are stored in the aliases.csv file in the aliases folder. </b>
