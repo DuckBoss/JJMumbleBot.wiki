@@ -5,6 +5,7 @@
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start">Quick Start</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/F.A.Q.">F.A.Q.</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Commands">Commands</a></b> <br>
+<b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Aliases">Aliases</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Plugins">Plugins</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/User-Privileges">User Privileges/Administrators</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Logging">Event Logging</a></b> <br>
