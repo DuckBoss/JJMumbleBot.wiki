@@ -46,6 +46,7 @@ For example, you can change the token to '~' so your commands will look like thi
 `~help` --> This command shows help commands.<br>
 `~version` --> This command shows the current bot version.<br>
 
+<b> Refer to the <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/BotCommandsPlugin"><b>Bot Commands Plugin</b></a> for simple bot commands to get started. </b>
 <hr>
 <h3> F.A.Q: </h3>
 <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/F.A.Q.">F.A.Q. Page</a>
@@ -58,5 +59,3 @@ For example, you can change the token to '~' so your commands will look like thi
 <i><b> Please make sure to not surround anything in quotes!</i></b>
 <img src="https://user-images.githubusercontent.com/20238115/55675040-9fb9dd00-588a-11e9-8012-c2c8766a1d21.png"><br>
 
-<hr>
-<b> Refer to the <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/BotCommandsPlugin"><b>Bot Commands Plugin</b></a> for simple bot commands to get started. </b>
