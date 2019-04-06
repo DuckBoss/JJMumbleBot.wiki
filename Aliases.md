@@ -17,6 +17,7 @@ For example:<br>
 - `!alias 'alias_name' 'commands'` --> Registers a new alias for a series of commands delimited by the '|' symbol.<br>
     For example:<br>
     `!alias example !version | !about | !echo test` --> The commands are separated by the '|' character.<br>
+    `!example` --> You can then call the registered alias and it will execute all the commands.<br>
 
 - `!aliases` --> Echoes a list of all registered aliases in the channel chat.<br>
 - `!removealias 'alias_name'` --> Removes the registered alias.<br>
