@@ -10,3 +10,4 @@ It lets mumble users do random dice rolls or coin flips.
 <b>!d8roll</b>: A standard 8-sided dice roll.<br>
 <b>!d10roll</b>: A standard 10-sided dice roll.<br>
 <b>!d12roll</b> A standard 12-sided dice roll.<br>
+<b>!d20roll</b>: A standard 20-sided dice roll.<br>
