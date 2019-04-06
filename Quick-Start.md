@@ -27,7 +27,7 @@ This will automatically start the \_\_main\_\_.py script inside which will initi
 
 <h3> Available command line arguments: </h3>
 
--safe: A safe mode that only initializes the bot_commands plugin on startup.<br>
+-safe: A safe mode that only initializes the bot_commands, help, and uptime plugins on startup.<br>
 `python3 path/to/JJMumbleBot -safe`<br>
 -debug: A debug mode that runs extra initialization tests and prints them to the console.<br>
 `python3 path/to/JJMumbleBot -debug`<br>
