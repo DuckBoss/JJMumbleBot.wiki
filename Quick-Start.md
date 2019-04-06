@@ -52,7 +52,7 @@ For example, you can change the token to '~' so your commands will look like thi
 <img src="https://user-images.githubusercontent.com/20238115/53282468-0e414200-3706-11e9-8240-242a1c69a919.png"><br>
 <b>Config example:</b><br>
 <i><b> Please make sure to not surround anything in quotes!</i></b>
-<img src="https://user-images.githubusercontent.com/20238115/54641366-6995f400-4a68-11e9-98ba-4ef167b3c274.png"><br>
+<img src="https://user-images.githubusercontent.com/20238115/55675040-9fb9dd00-588a-11e9-8012-c2c8766a1d21.png"><br>
 
 <h3> F.A.Q.: </h3>
 <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/F.A.Q.">F.A.Q. Page</a>
