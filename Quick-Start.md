@@ -1,3 +1,5 @@
+<b> Note: This information is valid as of : v1.5.4 </b>
+
 <h2>Quick Start</h2>
 
 <ol>
