@@ -32,6 +32,10 @@ This will automatically start the \_\_main\_\_.py script inside which will initi
 `python3 path/to/JJMumbleBot -safe`<br>
 -debug: A debug mode that runs extra initialization tests and prints them to the console.<br>
 `python3 path/to/JJMumbleBot -debug`<br>
+-quiet: A quiet mode that suppresses most print messages to the console. This is useful while running on a headless server.<br>
+`python3 path/to/JJMumbleBot -quiet`<br>
+-verbose: A verbose mode that prints the extra initialization and processes console outputs.<br>
+`python3 path/to/JJMumbleBot -verbose`<br>
 
 <h3> Entering bot commands: </h3>
 
