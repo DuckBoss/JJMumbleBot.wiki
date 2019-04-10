@@ -14,4 +14,4 @@ This is a fun little plugin that plays 'wav' files in the channel. It's primary 
 <b>!sbdelete 'file_name.wav'</b>: Deletes a clip from the sound board storage. Be sure to specify the .wav extension."<br>
 
 <br>
-<b> Current Version: 1.5.0 </b>
+<b> Current Version: 1.6.0 </b>
