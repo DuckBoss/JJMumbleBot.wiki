@@ -22,4 +22,4 @@ This plugin allows users to search for youtube songs and play it in the channel.
 - !p 5  (plays the 5th video in the selection prompt) <br>
 
 <br>
-<b> Current Version: 10.0.1 </b>
+<b> Current Version: 1.6.0 </b>
