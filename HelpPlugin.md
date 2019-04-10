@@ -11,4 +11,4 @@ It displays help messages from other plugins.
 <b>!uptime_help</b> Displays the uptime plugin help screen.<br>
 
 <br>
-<b> Current Version: 2.1.0 </b>
+<b> Current Version: 1.6.0 </b>
