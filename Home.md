@@ -5,6 +5,7 @@
 ### Quick Links: 
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Requirements">Requirements</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start">Quick Start</a></b> <br>
+<b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Features">Feature List</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/F.A.Q.">F.A.Q.</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Commands">Commands</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Aliases">Aliases</a></b> <br>
