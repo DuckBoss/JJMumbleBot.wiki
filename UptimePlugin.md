@@ -5,4 +5,4 @@ This is a built-in plugin that follows the plugin template system.
 <b>!uptime</b>: Returns the bot uptime.<br>
 
 <br>
-<b> Current Version: 1.0.0 </b>
+<b> Current Version: 1.6.0 </b>
