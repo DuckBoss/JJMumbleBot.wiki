@@ -25,5 +25,5 @@ To log an event you can type: 'GlobalMods.logger.loglevel("I logged an event!")<
 By default, logs are time rotated every day at midnight.<br>
 The bot will store a maximum of 30 logs (30 days worth) before recycling the oldest logs.<br>
 
-## Example Saved Log:
+### Example Saved Log:
 ![image](https://user-images.githubusercontent.com/20238115/56070599-a0ed7d00-5d56-11e9-8076-21fa32467461.png)
