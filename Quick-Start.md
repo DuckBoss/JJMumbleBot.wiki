@@ -1,4 +1,4 @@
-<b> Note: This information is valid as of v1.5.4 </b>
+<b> Note: This information is valid as of v1.6.3 </b>
 
 <h2>Quick Start</h2>
 
