@@ -25,3 +25,6 @@
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/UptimePlugin">Uptime Plugin</a></li>
 </ul>
 </p>
+
+### Legacy Links:
+<a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start---Legacy(Pre-v1.7)">Quick Start (Pre-v1.7)</a>
