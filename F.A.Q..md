@@ -17,7 +17,7 @@
  - Leave the server password field in the config.ini blank.
 
 ### I want to rename the bot to customize it for my server, how do I do that?
- - In the config.ini, change the name of your UserID field but make sure the certificate you use is for the name or it won't be able to authenticate.
+ - In the config.ini, change the name of your UserID field but make sure the certificate you use is registered with the name or it won't be able to authenticate.
 
 ### The bot can't authenticate during start up.
  - This can be caused by an outdated certificate.
