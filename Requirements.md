@@ -2,9 +2,9 @@
 
 <ul><b> Base Requirements </b><br>
 <li><a href="https://github.com/azlux/pymumble">Pymumble</a></li>
-<li><a href="https://pypi.org/project/configparser/">ConfigParser</a></li>
-<li>Protobuf</li>
-<li>OpusLib</li>
+<li><a href="https://pypi.org/project/configparser/">configparser</a></li>
+<li><a href="">protobuf</a>https://pypi.org/project/protobuf/</li>
+<li><a href="https://pypi.org/project/opuslib/">opuslib</a></li>
 </ul>
 
 <ul> Plugin Requirements <br>
