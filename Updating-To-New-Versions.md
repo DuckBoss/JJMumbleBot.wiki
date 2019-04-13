@@ -9,4 +9,5 @@ If you want to update the bot to the latest version and you already have a previ
 <li>Back up any stored permanent media if it is stored in the root directory (this is customizable in the config.ini)</li>
 <li>Download the latest version of the bot and use your previous config.ini and privileges.csv</li>
 <li>Update custom plugins to fit with any possible changes in the latest update</li>
+<li>Update your config.ini file as required<li>
 </ul>
