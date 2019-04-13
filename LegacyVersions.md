@@ -11,3 +11,5 @@ v1.5 implemented a way to send commands to the bot, command queues, command tick
 v1.6 implemented a restructured plugin system, updated aliases, and reconfigurable user privileges for all built-in commands.
 #### <b>pre-v1.7</b> - A legacy branch for pre-v1.7.
 v1.7 implemented a reworked youtube plugin which removed the need to download videos before streaming them. It also introduced a command history.<br>
+
+#### Need a very specific version of the legacy branches? <br>Check out the full list of tags here : <a href="https://github.com/DuckBoss/JJMumbleBot/tags">Release Tags</a> </h4>
