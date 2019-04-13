@@ -13,7 +13,7 @@
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/User-Privileges">User Privileges/Administrators</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Logging">Event Logging</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Updating-To-New-Versions">Update Guide</a></b> <br>
-<b><a href="">Legacy Versions</b><br>
+<b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/LegacyVersions">Legacy Versions</b><br>
 ### Built-in Plugins
 <ul>
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/HelpPlugin">Help Plugin</a></li>
