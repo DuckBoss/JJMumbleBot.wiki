@@ -8,7 +8,6 @@
 - Enter the required server information in the Connection_Settings section.<br>
 - Set a TemporaryImageDirectory (temporary storage used for images)<br>
 - Set a PermanentMediaDirectory (permanent media storage)<br>
-- Make an 'images' and 'sound_board' folder inside the PermanentMediaDirectory for the images/soundboard plugins.<br>
 - Set the LogDirectory (create a directory to store runtime logs in)<br>
 - Modify any Plugin/Main settings you want to in the config.ini file.<br>
 <i><b>These directories are customizable by the user because plugins and media can take up a lot of space.<br>
