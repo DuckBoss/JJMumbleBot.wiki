@@ -58,10 +58,7 @@ For example, you can change the token to '~' so your commands will look like thi
 <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/F.A.Q.">F.A.Q. Page</a>
 
 <hr>
-<h3> A typical run example:</h3>
-<b>Console output:</b><br>
-<img src="https://user-images.githubusercontent.com/20238115/53282468-0e414200-3706-11e9-8240-242a1c69a919.png"><br>
-<b>Config example:</b><br>
+<h3>Config example:</h3><br>
 <i><b> Please make sure to not surround anything in quotes!</i></b>
 <img src="https://user-images.githubusercontent.com/20238115/56076712-20546e00-5da2-11e9-9786-f47294165a56.png"><br>
 
