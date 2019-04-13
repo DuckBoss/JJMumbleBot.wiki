@@ -14,3 +14,5 @@
 <li><a href="https://pypi.org/project/requests/">Requests</a></h3></li>
 <li><a href="https://rg3.github.io/youtube-dl/download.html">youtube-dl</a></h3></li>
 </ul>
+
+<b><a href="https://github.com/DuckBoss/JJMumbleBot/network/dependencies">Dependency Graph</a></b>
