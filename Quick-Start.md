@@ -63,5 +63,5 @@ For example, you can change the token to '~' so your commands will look like thi
 <img src="https://user-images.githubusercontent.com/20238115/53282468-0e414200-3706-11e9-8240-242a1c69a919.png"><br>
 <b>Config example:</b><br>
 <i><b> Please make sure to not surround anything in quotes!</i></b>
-<img src="https://user-images.githubusercontent.com/20238115/55675040-9fb9dd00-588a-11e9-8012-c2c8766a1d21.png"><br>
+<img src="https://user-images.githubusercontent.com/20238115/56076712-20546e00-5da2-11e9-9786-f47294165a56.png"><br>
 
