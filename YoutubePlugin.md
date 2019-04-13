@@ -5,7 +5,7 @@ This plugin allows users to search for youtube songs and play it in the channel.
 <h3>Usage:</h3>
 <b>!youtube/!yt 'search_term'</b>: Searches youtube for a song/video.<br>
 <b>!play/!p 'item_number' 'item_count'(optional)</b>: Plays the selected song from youtube.<br>
-<b>!link 'youtube_link'</b>: Plays the given youtube link.<br>
+<b>!link 'youtube_link'</b>: Streams the given youtube link.<br>
 <b>!stop</b>: Stops the currently playing track.<br>
 <b>!volume/!v '0..1'</b>: Sets the bot audio volume.<br>
 <b>!replay/!rp</b>: Replays the last played audio track.<br>
@@ -13,7 +13,6 @@ This plugin allows users to search for youtube songs and play it in the channel.
 <b>!queue/!q</b>: Displays the youtube queue.<br>
 <b>!song</b>: Shows currently playing track.<br>
 <b>!clear</b>: Clears the current youtube queue.<br>
-<b>!clear_cache</b>: Clears the youtube temporary media cache.<br>
 
 <h3> Quick Start: </h3>
 <b> Use the !yt command to search youtube for a video: </b> <br>
@@ -22,4 +21,4 @@ This plugin allows users to search for youtube songs and play it in the channel.
 - !p 5  (plays the 5th video in the selection prompt) <br>
 
 <br>
-<b> Current Version: 1.6.0 </b>
+<b> Current Version: 1.7.0 </b>
