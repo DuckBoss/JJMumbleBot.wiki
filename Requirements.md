@@ -1,5 +1,8 @@
 <h2> Requirements </h2> <br>
 
+<b> Note: This information is valid as of v1.7.1 </b>
+
+
 <ul><b> Base Requirements </b><br>
 <li><a href="https://www.python.org/downloads/">Python 3.6+</a></li>
 <li><a href="https://github.com/azlux/pymumble">Pymumble</a></li>
