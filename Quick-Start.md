@@ -4,13 +4,14 @@
 
 <ol>
 <li>Generate a <b>.pem certificate</b> and place it in the bot's root directory.</li>
-<li>Setup the <b>config.ini</b> file with the directory paths and server information.</li>
+<li>Create a <b>config.ini</b> file using the config.ini.sample file provided in the repository.</li>
 - Enter the required server information in the Connection_Settings section.<br>
-- Set a TemporaryImageDirectory (temporary storage used for images)<br>
+- Set a TemporaryImageDirectory (temporary storage used for images/thumbnails)<br>
 - Set a PermanentMediaDirectory (permanent media storage)<br>
 - Set the LogDirectory (create a directory to store runtime logs in)<br>
 - Set the DefaultChannel.<br>
 - Modify any Plugin/Main settings you want to in the config.ini file.<br>
+- Modify any PGUI Settings you want to in the config.ini file.<br>
 <i><b>These directories are customizable by the user because plugins and media can take up a lot of space.<br>
 For example, a user may want to store their media directories on a separate disk.</b></i> 
 <li>Access the <b>privileges.csv</b> file in the privileges directory and add the owner of the bot with a level of 5.<br>You could also add other users manually if you wish to do so.
