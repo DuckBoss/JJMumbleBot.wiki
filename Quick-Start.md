@@ -4,7 +4,7 @@
 
 <ol>
 <li>Generate a <b>.pem certificate</b> and place it in the bot's root directory.</li>
-<li>Create a <b>config.ini</b> file using the config.ini.sample file provided in the templates folder.</li>
+<li>Create a <b>config.ini</b> file using the sample_config.ini file provided in the templates folder.</li>
 - Enter the required server information in the Connection_Settings section.<br>
 - Set a TemporaryImageDirectory (temporary storage used for images/thumbnails)<br>
 - Set a PermanentMediaDirectory (permanent media storage)<br>
