@@ -12,5 +12,8 @@ v1.6 implemented a restructured plugin system, updated aliases, and reconfigurab
 ### <b>pre-v1.7</b> - A legacy branch for pre-v1.7.
 <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start---Legacy(Pre-v1.7)">QuickStart For Pre-v1.7</a><br>
 v1.7 implemented a reworked youtube plugin which removed the need to download videos before streaming them. It also introduced a command history.<br>
+### <b>pre-v1.8</b> - A legacy branch for pre-v1.8.
+v1.8 implemented a pseudo graphical user interface system which involved updated all the built-in plugins, and more.
+<br>
 
 #### Need a very specific version of the legacy branches? <br>Check out the full list of tags here : <a href="https://github.com/DuckBoss/JJMumbleBot/tags">Release Tags</a> </h4>
