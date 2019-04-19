@@ -1,6 +1,6 @@
 <h2> Requirements </h2> <br>
 
-<b> Note: This information is valid as of v1.7.1 </b>
+<b> Note: This information is valid as of v1.8.2 </b>
 
 
 <ul><b> Base Requirements </b><br>
