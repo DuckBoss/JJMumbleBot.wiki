@@ -1,1 +1,1 @@
-### This system is still under heavy development and the API is constantly changing.<br>Due to this reason, the wiki will not have the implementation guide for custom plugins until later.
+### This system is still under heavy development and the API is constantly changing.<br>Due to this reason, the wiki will not have the implementation guide for PGUI-based custom plugins until later.
