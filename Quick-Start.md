@@ -60,6 +60,7 @@ For example, you can change the token to '~' so your commands will look like thi
 
 <hr>
 <h3>Config example:</h3><br>
+<b>This image might not be up to date, but it provides a general example of the config file</b><br>
 <i><b> Please make sure to not surround anything in quotes!</i></b>
 <img src="https://user-images.githubusercontent.com/20238115/56076712-20546e00-5da2-11e9-9786-f47294165a56.png"><br>
 
