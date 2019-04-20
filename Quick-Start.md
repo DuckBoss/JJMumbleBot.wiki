@@ -7,7 +7,7 @@
 <li>Create a <b>config.ini</b> file in the root directory using the sample_config.ini file provided in the templates folder.</li>
 - Enter the required server information in the Connection_Settings section.<br>
 - Set a TemporaryImageDirectory (temporary storage used for images/thumbnails)<br>
-- Set a PermanentMediaDirectory (permanent media storage)<br>
+- Set a PermanentMediaDirectory (permanent media storage for images/audio)<br>
 - Set the LogDirectory (create a directory to store runtime logs in)<br>
 - Set the DefaultChannel.<br>
 - <b>OPTIONAL:</b> Modify any Plugin/Main settings you want to in the config.ini file.<br>
