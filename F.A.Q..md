@@ -3,7 +3,7 @@
 
 ### There is a runtime error, what do I do?
 - Try downloading the latest release (even if you have the same version) because I update the bot frequently and fix bugs regularly.
-- Make sure the dependencies are up to date according to the requirements.txt file.
+- Make sure the dependencies are up to date according to the requirements.txt file in the master branch.
 - Make sure you're running the latest python 3 version.
 - If the previous suggestions doesn't solve your problem, please post an issue here: <a href="https://github.com/DuckBoss/JJMumbleBot/issues">Issue Reports</a>
 
