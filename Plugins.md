@@ -16,7 +16,8 @@ Every plugin must be named 'Plugin' and derive from the PluginBase class and imp
 <li>Implement all the methods from the <b>PluginBase abstract class</b>.</li>
 <li>Use the <b>__init__ constructor</b> to initialize the plugin.</li>
 <li>Use the <b>process_command method</b> to process commands from users</li>
- - You're provided with an instance of mumble, and the user's text in every plugin to use.<br>
+ - You're provided with the user's text in every plugin to use.<br>
+ - If you need to reference the mumble instance, use the instance from the GlobalMods class in the global_access script.
  - I also suggest importing the utils.py file to every plugin because it has a lot of helper methods.
 <li>Use the <b>plugin_test method</b> to create a test call-back during the bot's booting sequence</li>
 <li>Use the <b>quit method</b> to stop any processes created by the plugin before the bot quits.</li>
