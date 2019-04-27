@@ -10,4 +10,4 @@ It displays help messages from other plugins.
 <b>!images_help/!img_help</b>: Displays the images plugin help screen.<br>
 
 <br>
-<b> Current Version: 1.6.0 </b>
+<b> Current Version: 2.0.0 </b>
