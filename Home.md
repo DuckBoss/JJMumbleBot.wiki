@@ -23,7 +23,6 @@
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/ImagesPlugin">Images Plugin</a></li>
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/SoundBoardPlugin">Sound Board Plugin</a></li>
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/RandomizerPlugin">Randomizer Plugin</a></li>
-<li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/UptimePlugin">Uptime Plugin</a></li>
 </ul>
 </p>
 
