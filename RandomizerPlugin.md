@@ -13,4 +13,4 @@ It lets mumble users do random dice rolls or coin flips.
 <b>!d20roll</b>: A standard 20-sided dice roll.<br>
 
 <br>
-<b> Current Version: 1.6.0 </b>
+<b> Current Version: 2.0.0 </b>
