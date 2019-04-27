@@ -15,5 +15,8 @@ v1.7 implemented a reworked youtube plugin which removed the need to download vi
 ### <b>pre-v1.8</b> - A legacy branch for pre-v1.8.
 v1.8 implemented a pseudo graphical user interface system which involved updated all the built-in plugins, and more.
 <br>
+### <b>pre-v2.0</b> - A legacy branch for pre-v2.0.
+v2.0 implemented major changes and improvements to all parts of the bot including optimizations and reworks to the built-in plugins, memory usage, and more.
+<br>
 
 #### Need a very specific version of the legacy branches? <br>Check out the full list of tags here : <a href="https://github.com/DuckBoss/JJMumbleBot/tags">Release Tags</a> </h4>
