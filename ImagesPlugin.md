@@ -9,4 +9,4 @@ This plugin can post images into the channel from urls, or from a local director
 <b>!imglist_echo</b>: Lists all locally hosted images in the channel chat.<br>
 
 <br>
-<b> Current Version: 1.6.0 </b>
+<b> Current Version: 2.0.0 </b>
