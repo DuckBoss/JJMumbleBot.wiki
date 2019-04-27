@@ -33,4 +33,5 @@ Every plugin must be named 'Plugin' and derive from the PluginBase class and imp
 <h3> Extra plugin repository: </h3>
 <a href="https://github.com/DuckBoss/JJMumbleBot-PluginLibrary">JJMumbleBot-PluginLibrary</a>
 <br>
+<br>
 <b> Current Template Version : 2.0.0 </b>
