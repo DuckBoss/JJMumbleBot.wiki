@@ -2,7 +2,8 @@
 The PGUI System is a pseudo-graphical user interface created with html tags.
 It is used to wrap output data from the bot such as messages, images, etc and neatly present it to the server in the form of an html table with clean formatting.
 
-### PGUI API For Custom Plugins:
+### PGUI API Quick Start For Custom Plugins:
+<b> Most plugins will probably only need the 'quick_gui' and 'quick_img_gui' methods to get pgui integration.</b><br>
 To send output data wrapped in a PGUI, you have the following methods available:<br>
 - <b>quick_gui(...)</b> - This method creates a quick pgui using the default pgui properties set in the config.ini file.
     It wraps text content in a pgui and sends it to the server to display.
@@ -10,7 +11,7 @@ To send output data wrapped in a PGUI, you have the following methods available:
     - <b>Overrides</b>:
         - <b>channel</b>: None or "channel name". Sends the pgui message to the specified channel.
           'None' echoes it to the current channel the bot is in. (default=None)
-        - <b>user</b>: None or "user name". Sends the pgui message to the specified user. (default=None)
+        - <b>user</b>: None or "user name". Sends the pgui message to a specified user. (default=None)
         - <b>text_type</b>: "data" for normal text, "header" for header text. (default="data")
         - <b>text_color</b>: "red", "white", "blue" and any other Qt supported color strings which overrides the text color 
           of the pgui. (default="white")
@@ -33,7 +34,7 @@ To send output data wrapped in a PGUI, you have the following methods available:
           canvas color of the pgui. (default="black")
         - <b>channel</b>: None or "channel name". Sends the pgui message to the specified channel.
           'None' echoes it to the current channel the bot is in. (default=None)
-        - <b>user</b>: None or "user name". Sends the pgui message to the specified user. (default=None)
+        - <b>user</b>: None or "user name". Sends the pgui message to a specified user. (default=None)
         - <b>img_size</b>: Set the finalized image size goal after processing. (default=65536 (65Kb))
         - <b>cellspacing</b>: "1, 2, 3, etc". Works the same as table cell spacing in html. (default="5")
 - <b>open_box(...)</b> - This method opens a container for pgui allowing full customization of what the pgui contains. 
@@ -45,3 +46,11 @@ To send output data wrapped in a PGUI, you have the following methods available:
         - <b>align</b>: None, "center", "left", "right". Works the same as table alignment in html. (default=None)
         - <b>cellpadding</b>: "1, 2, 3, etc". Works the same as table cell padding in html. (default="5")
         - <b>cellspacing</b>: "1, 2, 3, etc". Works the same as table cell spacing in html. (default="5")
+- <b>close_box()</b> - This method closes a pgui container to prepare it for displaying. 
+  Refer to the help plugin to see how this method is used.
+- <b>display_box(...)</b> - This method displays uses a closed pgui container and sends it to the server to display. 
+  Refer to the help plugin to see how this method is used.
+    - <b>Overrides</b>:
+        - <b>user</b>: None or "user name". Sends the pgui message to a specified user. (default=None)
+
+<h3> For the full comprehensive list of methods and pgui functionality, please check the pgui.py script in the root directory of JJMumbleBot </h3>
