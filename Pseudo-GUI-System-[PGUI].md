@@ -6,6 +6,7 @@ It is used to wrap output data from the bot such as messages, images, etc and ne
 To send output data wrapped in a PGUI, you have the following methods available:<br>
 - <b>quick_gui(...)</b> - This method creates a quick pgui using the default pgui properties set in the config.ini file.
     It wraps text content in a pgui and sends it to the server to display.
+    Refer to any built-in plugin that displays data to see how this method is used.
     - <b>Overrides</b>:
         - <b>channel</b>: None or "channel name". Sends the pgui message to the specified channel.
           'None' echoes it to the current channel the bot is in. (default=None)
@@ -19,5 +20,27 @@ To send output data wrapped in a PGUI, you have the following methods available:
           canvas color of the pgui. (default="black")
         - <b>border</b>: None or float/int value. Works the same as table borders in html. (default=None)
         - <b>row_align</b>: "center", "left", or "right" for table row alignment formatting in html. (default="center")
+        - <b>cellpadding</b>: "1, 2, 3, etc". Works the same as table cell padding in html. (default="5")
+        - <b>cellspacing</b>: "1, 2, 3, etc". Works the same as table cell spacing in html. (default="5")
+- <b>quick_gui_img(...)</b> - This method creates a quick pgui with image support using the default pgui properties set in 
+  the config.ini file. It wraps image content in a pgui and sends it to the server to display.
+  Refer to the youtube plugin to see how this method is used for youtube thumbnails.
+    - <b>Overrides</b>:
+        - <b>format</b>: True/False, use True if the image needs to be formatted for mumble or False if it is also pre- 
+           processed. (default=False)
+        - <b>caption</b>: None or "caption_text". Appends a text caption to the image. (default=None)
+        - <b>bg_color</b>: "red", "white", "blue" and any other Qt supported color strings which overrides the background 
+          canvas color of the pgui. (default="black")
+        - <b>channel</b>: None or "channel name". Sends the pgui message to the specified channel.
+          'None' echoes it to the current channel the bot is in. (default=None)
+        - <b>user</b>: None or "user name". Sends the pgui message to the specified user. (default=None)
+        - <b>img_size</b>: Set the finalized image size goal after processing. (default=65536 (65Kb))
+        - <b>cellspacing</b>: "1, 2, 3, etc". Works the same as table cell spacing in html. (default="5")
+- <b>open_box(...)</b> - This method opens a container for pgui allowing full customization of what the pgui contains. 
+  Refer to the help plugin to see how this method is used.
+    - <b>Overrides</b>:
+        - <b>bg_color</b>: "red", "white", "blue" and any other Qt supported color strings which overrides the background 
+          canvas color of the pgui. (default="black")
+        - <b>align</b>: None, "center", "left", "right". Works the same as table alignment in html. (default=None)
         - <b>cellpadding</b>: "1, 2, 3, etc". Works the same as table cell padding in html. (default="5")
         - <b>cellspacing</b>: "1, 2, 3, etc". Works the same as table cell spacing in html. (default="5")
