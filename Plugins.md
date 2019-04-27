@@ -22,6 +22,7 @@ Every plugin must be named 'Plugin' and derive from the PluginBase class and imp
 <li>Use the <b>plugin_test method</b> to create a test call-back during the bot's booting sequence</li>
 <li>Use the <b>quit method</b> to stop any processes created by the plugin before the bot quits.</li>
 <li>Use the <b>help method</b> to display help information to the user when requested.<br><i>Go into the <b>'help.py'</b> file and add the help command for this plugin to display help information.</i></li>
+<li>Use the <b>is_audio_plugin method</b> to mark the plugin as an audio plugin if it processes audio.<br><i>Return true if it uses audio processes, or false if it doesn't</i></li>
 <li>Use the <b>get_plugin_version method</b> to display the plugin version to the user when requested.<br><i>Go into the <b>'help.py'</b> file and add the help command for this plugin to display the plugin version.</i></li>
 </ol>
 
@@ -31,3 +32,5 @@ Every plugin must be named 'Plugin' and derive from the PluginBase class and imp
 
 <h3> Extra plugin repository: </h3>
 <a href="https://github.com/DuckBoss/JJMumbleBot-PluginLibrary">JJMumbleBot-PluginLibrary</a>
+
+<b> Current Template Version : 2.0.0 </b>
