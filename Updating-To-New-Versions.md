@@ -4,7 +4,8 @@ If you want to update the bot to the latest version and you already have a previ
 ### Update Guide:
 <ul>
 <li>Check the update notes to make sure this update won't require a new setup process</li>
-<li>Back up your privileges.csv and your config.ini</li>
+<li>Back up your privileges.csv and your config.ini files</li>
+<li>Back up your aliases.csv file if you have custom aliases registered</li>
 <li>Back up any custom plugins</li>
 <li>Back up any stored permanent media if it is stored in the root directory (this is customizable in the config.ini)</li>
 <li>Download the latest version of the bot and use your previous config.ini and privileges.csv</li>
