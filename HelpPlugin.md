@@ -8,7 +8,6 @@ It displays help messages from other plugins.
 <b>!youtube_help/!yt_help</b>: Displays the youtube plugin help screen.<br>
 <b>!sound_board_help/!sb_help</b>: Displays the sound_board plugin help screen.<br>
 <b>!images_help/!img_help</b>: Displays the images plugin help screen.<br>
-<b>!uptime_help</b> Displays the uptime plugin help screen.<br>
 
 <br>
 <b> Current Version: 1.6.0 </b>
