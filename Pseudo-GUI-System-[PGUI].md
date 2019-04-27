@@ -41,6 +41,7 @@ To send output data wrapped in a PGUI, you have the following methods available:
     - <b>Overrides</b>:
         - <b>bg_color</b>: "red", "white", "blue" and any other Qt supported color strings which overrides the background 
           canvas color of the pgui. (default="black")
+        - <b>border</b>: None or float/int value. Works the same as table borders in html. (default=None)
         - <b>align</b>: None, "center", "left", "right". Works the same as table alignment in html. (default=None)
         - <b>cellpadding</b>: "1, 2, 3, etc". Works the same as table cell padding in html. (default="5")
         - <b>cellspacing</b>: "1, 2, 3, etc". Works the same as table cell spacing in html. (default="5")
