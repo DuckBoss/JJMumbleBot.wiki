@@ -27,8 +27,8 @@ To send output data wrapped in a PGUI, you have the following methods available:
   the config.ini file. It wraps image content in a pgui and sends it to the server to display.
   Refer to the youtube plugin to see how this method is used for youtube thumbnails.
     - <b>Overrides</b>:
-        - <b>format</b>: True/False, use True if the image needs to be formatted for mumble or False if it is also pre- 
-           processed. (default=False)
+        - <b>format</b>: True/False, use True if the image needs to be formatted for mumble or False if it is already 
+          pre-processed. (default=False)
         - <b>caption</b>: None or "caption_text". Appends a text caption to the image. (default=None)
         - <b>bg_color</b>: "red", "white", "blue" and any other Qt supported color strings which overrides the background 
           canvas color of the pgui. (default="black")
