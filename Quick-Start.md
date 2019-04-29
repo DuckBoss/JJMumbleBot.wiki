@@ -1,4 +1,4 @@
-<b> Note: This information is valid as of v1.8.3 </b>
+<b> Note: This information is valid as of v2.1.0 </b>
 
 <h2>Quick Start</h2>
 
@@ -10,13 +10,14 @@
 - Set a PermanentMediaDirectory (permanent media storage for images/audio)<br>
 - Set the LogDirectory (create a directory to store runtime logs in)<br>
 - Set the DefaultChannel.<br>
-- <b>OPTIONAL:</b> Modify any Plugin/Main settings you want to in the config.ini file.<br>
+- <b>OPTIONAL:</b> Modify any Plugin Settings you want to in the config.ini file.<br>
 - <b>OPTIONAL:</b> Modify any PGUI Settings you want to in the config.ini file.<br>
 
 <i><b>These directories are customizable by the user because plugins and media can take up a lot of space.<br>
 For example, a user may want to store their media directories on a separate disk.</b></i> 
-<li>Access the <b>privileges.csv</b> file in the privileges directory and add the owner of the bot with a level of 5.<br>You could also add other users manually if you wish to do so.
+<li>Access the <b>privileges.csv</b> file in the privileges directory and add the owner of the bot with a privilege level of 5.<br>You could also add other users manually if you wish to do so.
 </li>
+<li>Access the <b>privileges.csv</b> file in the privileges directory and add the <b>UserID</b> from your config.ini file with a privilege level of 5.
 <li><b>OPTIONAL:</b> Access individual plugin privileges csv files if you want to change any command user privilege requirements</li>
 For more information on user privileges, see: <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/User-Privileges">User Privileges Wiki Page</a>
 <li><b>Start the bot!</b></li>
