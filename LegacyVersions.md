@@ -1,8 +1,6 @@
 ## Legacy Branches: 
 
-Branches before pre-v1.6 have been deleted as they have reached EOL.
-### <b>pre-v1.6</b> - A legacy branch for pre-v1.6.
-v1.6 implemented a restructured plugin system, updated aliases, and reconfigurable user privileges for all built-in commands.
+Branches before pre-v1.7 have been deleted as they have reached EOL.
 ### <b>pre-v1.7</b> - A legacy branch for pre-v1.7.
 <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start---Legacy(Pre-v1.7)">QuickStart For Pre-v1.7</a><br>
 v1.7 implemented a reworked youtube plugin which removed the need to download videos before streaming them. It also introduced a command history.<br>
