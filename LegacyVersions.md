@@ -4,7 +4,7 @@
 <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start---Legacy(Pre-v1.3)">QuickStart For Pre-v1.3</a><br>
 v1.3 implemented a new config system that required reconfiguring the config.ini file if a user was updating to v1.3.
 ### <b>pre-v1.4</b> - A legacy branch for pre-v1.4.
-v1.4 implemented a new and upgraded user privilege system that required how user privileges are handled and an update to the plugin template requiring the updating of all plugins.
+v1.4 implemented a new and upgraded user privilege system that changed how user privileges are handled and an update to the plugin template requiring the updating of all plugins.
 ### <b>pre-v1.5</b> - A legacy branch for pre-v1.5.
 v1.5 implemented a way to send commands to the bot, command queues, command tick rates, updated built-in plugins, and fixed some major bugs.
 ### <b>pre-v1.6</b> - A legacy branch for pre-v1.6.
