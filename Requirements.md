@@ -1,6 +1,6 @@
 <h2> Requirements </h2> <br>
 
-<b> Note: This information is valid as of v2.0.0 </b>
+<b> Note: This information is valid as of v2.1.0 </b>
 
 
 <ul><b> Base Requirements </b><br>
@@ -11,13 +11,13 @@
 <li><a href="https://pypi.org/project/opuslib/">opuslib</a></li>
 </ul>
 
-<ul> Web Interface Requirements <br>
+<ul><b> Web Interface Requirements </b><br>
 <li><a href="https://github.com/pallets/flask">Flask</a></li>
 <li><a href="https://github.com/wtforms/wtforms">WTForms</a></li>
 <li><a href="https://github.com/cherrypy/cheroot">Cheroot</a></li>
 </ul>
 
-<ul> Plugin Requirements <br>
+<ul><b> Plugin Requirements </b><br>
 <li>VLC must be installed on your system</li>
 <li><a href="https://pypi.org/project/PIL/">Pillow</a></h3></li>
 <li><a href="https://pypi.org/project/beautifulsoup4/">BeautifulSoup4</a></h3></li>
