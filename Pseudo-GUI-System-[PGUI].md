@@ -1,3 +1,5 @@
+<b> This information is valid as of : v2.2.0 </b>
+
 ## PGUI System
 The PGUI System is a pseudo-graphical user interface created with html tags.
 It is used to wrap output data from the bot such as messages, images, etc and neatly present it to the server in the form of an html table with clean formatting.
@@ -12,6 +14,7 @@ To send output data wrapped in a PGUI, you have the following methods available:
         - <b>channel</b>: None or "channel name". Sends the pgui message to the specified channel.
           'None' echoes it to the current channel the bot is in. (default=None)
         - <b>user</b>: None or "user name". Sends the pgui message to a specified user. (default=None)
+        - <b>ignore_whisper</b>: Decide if the echo message should ignore whisper targets. (default=False)
         - <b>text_type</b>: "data" for normal text, "header" for header text. (default="data")
         - <b>text_color</b>: "red", "white", "blue" and any other Qt supported color strings which overrides the text color 
           of the pgui. (default="white")
@@ -35,6 +38,7 @@ To send output data wrapped in a PGUI, you have the following methods available:
         - <b>channel</b>: None or "channel name". Sends the pgui message to the specified channel.
           'None' echoes it to the current channel the bot is in. (default=None)
         - <b>user</b>: None or "user name". Sends the pgui message to a specified user. (default=None)
+        - <b>ignore_whisper</b>: Decide if the echo message should ignore whisper targets. (default=False)
         - <b>img_size</b>: Set the finalized image size goal after processing. (default=65536 (65Kb))
         - <b>cellspacing</b>: "1, 2, 3, etc". Works the same as table cell spacing in html. (default="5")
 - <b>open_box(...)</b> - This method opens a container for pgui allowing full customization of what the pgui contains. 
