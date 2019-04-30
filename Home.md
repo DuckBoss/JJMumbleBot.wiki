@@ -27,5 +27,4 @@
 </p>
 
 ### Legacy Links:
-<a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start---Legacy(Pre-v1.3)">Quick Start (Pre-v1.3)</a> <br>
 <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start---Legacy(Pre-v1.7)">Quick Start (Pre-v1.7)</a> <br>
