@@ -1,4 +1,4 @@
-<b> This information is valid as of : v2.2.0 </b>
+<b> This information is valid as of v2.2.0 </b>
 
 ## PGUI System
 The PGUI System is a pseudo-graphical user interface created with html tags.
