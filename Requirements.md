@@ -11,6 +11,12 @@
 <li><a href="https://pypi.org/project/opuslib/">opuslib</a></li>
 </ul>
 
+<ul> Web Interface Requirements <br>
+<li><a href="https://github.com/pallets/flask">Flask</a></li>
+<li><a href="https://github.com/wtforms/wtforms">WTForms</a></li>
+<li><a href="https://github.com/cherrypy/cheroot">Cheroot</a></li>
+</ul>
+
 <ul> Plugin Requirements <br>
 <li>VLC must be installed on your system</li>
 <li><a href="https://pypi.org/project/PIL/">Pillow</a></h3></li>
