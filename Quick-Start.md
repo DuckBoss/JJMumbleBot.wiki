@@ -12,6 +12,7 @@
 - Set the DefaultChannel.<br>
 - <b>OPTIONAL:</b> Modify any Plugin Settings you want to in the config.ini file.<br>
 - <b>OPTIONAL:</b> Modify any PGUI Settings you want to in the config.ini file.<br>
+- <b>OPTIONAL:</b> Modify any web interface settings you want to in the config.ini file.<br>
 
 <i><b>These directories are customizable by the user because plugins and media can take up a lot of space.<br>
 For example, a user may want to store their media directories on a separate disk.</b></i> 
