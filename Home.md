@@ -10,6 +10,7 @@
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Commands">Commands</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Aliases">Aliases</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Plugins">Plugins</a></b> <br>
+<b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Web-Interface">Web Interface</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Pseudo-GUI-System-%5BPGUI%5D">Pseudo-GUI System [PGUI]</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/User-Privileges">User Privileges/Administrators</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Logging">Event Logging</a></b> <br>
