@@ -22,6 +22,7 @@
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/YoutubePlugin">Youtube Plugin</a></li>
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/ImagesPlugin">Images Plugin</a></li>
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/SoundBoardPlugin">Sound Board Plugin</a></li>
+<li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/WhisperPlugin">Whisper Plugin</a></li>
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/RandomizerPlugin">Randomizer Plugin</a></li>
 </ul>
 </p>
