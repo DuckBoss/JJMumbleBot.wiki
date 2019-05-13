@@ -7,6 +7,10 @@
 - Make sure you're running the latest python 3 version.
 - If the previous suggestions doesn't solve your problem, please post an issue here: <a href="https://github.com/DuckBoss/JJMumbleBot/issues">Issue Reports</a>
 
+### The youtube plugin keeps giving me errors about extracting information
+- Update the youtube_dl dependency to the newest available release.
+- Youtube frequently changes their meta information which means that youtube_dl has to update to account for these changes. They usually update within a day or two.
+
 ### My bot can't make channels, what's wrong?
  - If the !make command isn't working, make sure that the bot has higher user privileges in your murmur server by registering the bot.
 
