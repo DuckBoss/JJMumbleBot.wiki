@@ -1,0 +1,2 @@
+- Update the youtube_dl dependency to the newest available release.
+- Youtube frequently changes their meta information which means that youtube_dl has to update to account for these changes. They usually update within a day or two.
