@@ -14,4 +14,4 @@
         - [Whisper Plugin](https://github.com/DuckBoss/JJMumbleBot/wiki/WhisperPlugin)
         - [Randomizer Plugin](https://github.com/DuckBoss/JJMumbleBot/wiki/RandomizerPlugin)
 * [Update Guide](https://github.com/DuckBoss/JJMumbleBot/wiki/Updating-To-New-Versions)
-* [Legacy Versions](https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start---Legacy(Pre-v1.7))
+* [Legacy Versions](https://github.com/DuckBoss/JJMumbleBot/wiki/LegacyVersions)
