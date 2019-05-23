@@ -4,7 +4,8 @@
 
 <ol>
 <li>Generate a <b>.pem certificate</b> and place it in the bot's root directory.</li>
-<li>Create a <b>config.ini</b> file in the root directory using the sample_config.ini file provided in the templates folder.</li>
+<li>Create a <b>config.ini</b> file in the root directory using the sample_config.ini file provided in the templates 
+folder. The sample config file can be found here: <a href="https://github.com/DuckBoss/JJMumbleBot/blob/master/templates/sample_config.ini">Sample Config File</a></li>
 - Enter the required server information in the Connection_Settings section.<br>
 - Set a TemporaryImageDirectory (temporary storage used for images/thumbnails)<br>
 - Set a PermanentMediaDirectory (permanent media storage for images/audio)<br>
@@ -59,10 +60,4 @@ For example, you can change the token to '~' so your commands will look like thi
 <hr>
 <h3> F.A.Q: </h3>
 <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/F.A.Q.">F.A.Q. Page</a>
-
-<hr>
-<h3>Config example:</h3><br>
-<b>This image might not be up to date, but it provides a general example of the config file</b><br>
-<i><b> Please make sure to not surround anything in quotes!</i></b>
-<img src="https://user-images.githubusercontent.com/20238115/56076712-20546e00-5da2-11e9-9786-f47294165a56.png"><br>
 
