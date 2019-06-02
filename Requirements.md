@@ -5,7 +5,7 @@
 
 <ul><b> Base Requirements </b><br>
 <li><a href="https://www.python.org/downloads/">Python 3.6+</a></li>
-<li><a href="https://github.com/azlux/pymumble">Pymumble</a></li>
+<li><a href="https://github.com/azlux/pymumble">Pymumble</a>(Placed in the root directory of the bot)</li>
 <li><a href="https://pypi.org/project/configparser/">configparser</a></li>
 <li><a href="https://pypi.org/project/protobuf/">protobuf</a></li>
 <li><a href="https://pypi.org/project/opuslib/">opuslib</a></li>
