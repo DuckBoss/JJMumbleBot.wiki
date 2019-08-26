@@ -11,6 +11,11 @@
 - Update the youtube_dl dependency to the newest available release.
 - Youtube frequently changes their meta information which means that youtube_dl has to update to account for these changes. They usually update within a day or two.
 
+### The youtube plugin doesn't show errors, but won't play some videos
+- This is most likely because the VLC youtube parser needs to be updated.
+- The latest parser can be found here:
+https://github.com/videolan/vlc/blob/master/share/lua/playlist/youtube.lua
+
 ### My bot can't make channels, what's wrong?
  - If the !make command isn't working, make sure that the bot has higher user privileges in your murmur server by registering the bot.
 
