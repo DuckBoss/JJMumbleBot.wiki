@@ -1,6 +1,8 @@
 ## Welcome to the JJMumbleBot wiki!
 
 <p>
+Please note that the wiki has not been updated for v3.0.0 which is currently in development
+
 
 ### Quick Links: 
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Requirements">Requirements</a></b> <br>
