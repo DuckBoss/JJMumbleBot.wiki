@@ -18,6 +18,11 @@ For example, you can change the token to '~' so your commands will look like thi
 `~version` --> This command shows the current bot version.<br>
 
 
+### Auto-Updated Plugin:
+`!checkforupdates 'dependency_name'` --> Checks if the given dependency has an update available.<br>
+`!updatedependency 'dependency_name'` --> Updates the given dependency if an update is available.
+
+
 ### Primary Bot Control Plugins: Core Commands and Bot Commands
 #### Core Commands: 
 <b>A List Of Core Commands:</b><br>
