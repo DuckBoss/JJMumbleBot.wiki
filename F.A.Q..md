@@ -15,18 +15,21 @@
 - This is most likely because the VLC youtube parser needs to be updated.
 - The latest parser can be found here:
 https://github.com/videolan/vlc/blob/master/share/lua/playlist/youtube.lua
+- Youtube is constantly changing their infrastructures, and some videos just won't work unfortunately.
 
 ### My bot can't make channels, what's wrong?
  - If the !make command isn't working, make sure that the bot has higher user privileges in your murmur server by registering the bot.
+ - The bot can self=register if the option is enabled in the config.ini file.
 
 ### My bot has a SSL: TLS Protocol error!
  - From past issues, it seems that this is caused by outdated .pem certificates.
+ - Try to create and use a new .pem certificate generated with OpenSSL or by the mumble client certificate wizard.
 
-### The server doesn't require a password, what do I do?
- - Leave the server password field in the config.ini blank.
+### The server doesn't require a password/certificate, what do I do?
+ - Leave the server password/certificate field blank in the config.ini.
 
 ### I want to rename the bot to customize it for my server, how do I do that?
- - In the config.ini, change the name of your UserID field but make sure the certificate you use is registered with the name or it won't be able to authenticate.
+ - In the config.ini, change the name of your UserID field but make sure the certificate you use is registered with the name or it won't be able to authenticate (if the bot is registered already).
 
 ### The bot can't authenticate during start up.
  - This can be caused by an outdated certificate.
@@ -35,6 +38,10 @@ https://github.com/videolan/vlc/blob/master/share/lua/playlist/youtube.lua
 ### How do I generate a certificate?
  - Luckily, this is a generic mumble certificate. You can find instruction on how to do that here: <br>
 <a href="https://www.mumble.com/support/mumble-creating-a-certificate.php">Mumble Certification Creation Tutorial</a>
+ - The quick start guide has a short segment to help with generated an OpenSSL certificate as well: <br>
+<a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start">Quick Start Guide</a>
+
 
 ### What is this bot's compatibility?
 - This bot is compatible with Linux and Windows (and possibly Mac OS, but it is untested.)
+- Please note that windows compatibility is based on if you're able to get the opus library installed and working.
