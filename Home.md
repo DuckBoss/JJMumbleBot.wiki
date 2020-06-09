@@ -17,14 +17,22 @@ Please note that the wiki has not been updated for v3.0+
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Logging">Event Logging</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Updating-To-New-Versions">Update Guide</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/LegacyVersions">Legacy Versions</b><br>
-### Built-in Plugins
+### All Built-in Plugins
+
+#### Core Plugins
 <ul>
-<li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/HelpPlugin">Help Plugin</a></li>
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/BotCommandsPlugin">Bot Commands Plugin</a></li>
-<li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/YoutubePlugin">Youtube Plugin</a></li>
-<li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/ImagesPlugin">Images Plugin</a></li>
-<li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/SoundBoardPlugin">Sound Board Plugin</a></li>
+<li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/CoreCommandsPlugin">Core Commands Plugin</a></li>
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/WhisperPlugin">Whisper Plugin</a></li>
+<li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/AutoUpdaterPlugin">Auto-Updater Plugin</a></li>
+</ul>
+
+#### Extension Plugins
+<ul>
+<li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/YoutubePlugin">Youtube Plugin</a></li>
+<li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/SoundBoardPlugin">Sound Board Plugin</a></li>
+<li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/TextToSpeechPlugin">Text-To-Speech Plugin</a></li>
+<li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/ImagesPlugin">Images Plugin</a></li>
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/RandomizerPlugin">Randomizer Plugin</a></li>
 </ul>
 </p>
