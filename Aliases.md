@@ -4,9 +4,6 @@ With the introduction of multi-command inputs, I implemented an alias system tha
 
 </b><br>
 For example:<br>
-<b>`!version ; !about`</b> --> This multi-command input will display the version, and about information. <br>
-This can be shortened by assigning this series of commands into an alias! <br>
-For example:<br>
 <b>`!alias botinfo !version | !about`</b> --> This command will register the alias as botinfo. <br>
 <b>`!botinfo`</b> --> Now you can call this registered alias as a command, hence shortening the command call! <br>
 <br>
