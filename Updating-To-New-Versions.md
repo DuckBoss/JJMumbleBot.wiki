@@ -4,11 +4,11 @@ If you want to update the bot to the latest version and you already have a previ
 ### Update Guide:
 <ul>
 <li>Check the update notes to make sure this update won't require a new setup process</li>
-<li>Back up your privileges.csv and your config.ini files</li>
-<li>Back up your aliases.csv file if you have custom aliases registered</li>
-<li>Back up any custom plugins</li>
-<li>Back up any stored permanent media if it is stored in the root directory (this is customizable in the config.ini)</li>
-<li>Download the latest version of the bot and use your previous config.ini, privileges.csv and aliases.csv</li>
-<li>Update custom plugins to fit with any possible changes in the latest update</li>
-<li>Update your config.ini file as required</li>
+<li>Back up your jjmumblebot.db and your config.ini files (both found in JJMumbleBot/cfg/ directory)</li>
+<li>Back up your global_aliases.csv file if you have custom aliases registered</li>
+<li>(Optional) Back up any custom plugins</li>
+<li>(Optional) Back up any stored permanent media if it is stored in the root directory (this is customizable in the config.ini)</li>
+<li>Download the latest version of the bot and use your previous config.ini, jjmumblebot.db and global_aliases.csv</li>
+<li>Update custom plugins to work with any possible changes in the latest update</li>
+<li>Update your config.ini file as required (you can use the config_template.ini file to see what's new)</li>
 </ul>
