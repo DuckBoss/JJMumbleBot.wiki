@@ -1,5 +1,5 @@
 <h2>Randomizer Plugin</h2>
-This is a built-in plugin that follows the plugin template system. <br>
+This is a built-in extension plugin that follows the plugin template system. <br>
 It lets mumble users do random dice rolls or coin flips.
 
 <h3>Usage:</h3>
