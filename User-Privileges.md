@@ -12,7 +12,7 @@ To modify the user privileges of a user in your mumble server, follow these step
 <h4> Manual Method: </h4>
 <ol>
 <li>Access the <i>jjmumblebot.db</i> database file located under the cfg directory using a sqlite browsing software.</li>
-<li>Add the names of mumble users that you want if they don't already exist to the <i>users</i> table. Set their permission levels to whatever level number you wish in the <i>permissions</i> table. Make sure that the permission level you choose is a valid permission level from the <i>permission_levels</i> table.</li>
+<li>Add the names of mumble users that you want if they don't already exist to the <i>users</i> table. Set their permission levels to whatever level number you wish in the <i>permissions</i> table. Make sure that the permission level you choose is a valid permission level from the <i>permission_levels</i> table.
 <br>The default available user privilege levels are: 
 <ul>
 <li>BLACKLIST - level 0</li>
