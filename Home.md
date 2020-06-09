@@ -1,7 +1,7 @@
 ## Welcome to the JJMumbleBot wiki!
 
 <p>
-Please note that the wiki has not been updated for v3.0+
+This wiki has been updated for v3.0+, but is still under construction.
 
 
 ### Quick Links: 
