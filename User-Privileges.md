@@ -20,7 +20,7 @@ To modify the user privileges of a user in your mumble server, follow these step
 <li>ELEVATED - level 2</li>
 <li>MODERATOR - level 3</li>
 <li>ADMINISTRATOR - level 4</li>
-<li>OWNER - level 5</li>
+<li>SUPER USER- level 5</li>
 </ul>
 </li>
 <li>Save the file and start the bot.</li>
