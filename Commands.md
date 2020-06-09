@@ -17,8 +17,7 @@ For example, you can change the token to '~' so your commands will look like thi
 `~help` --> This command shows help commands.<br>
 `~version` --> This command shows the current bot version.<br>
 
-
-### Auto-Updated Plugin:
+### Auto-Updater Plugin:
 `!checkforupdates 'dependency_name'` --> Checks if the given dependency has an update available.<br>
 `!updatedependency 'dependency_name'` --> Updates the given dependency if an update is available.<br>
 
