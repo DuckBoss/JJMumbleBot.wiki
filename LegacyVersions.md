@@ -2,6 +2,7 @@
 
 Branches before pre-v1.7 have been deleted as they have reached EOL.
 ### <b>pre-v1.7</b> - A legacy branch for pre-v1.7.
+<a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start---Legacy(Pre-v1.7)">QuickStart For Pre-v3.0</a><br>
 v1.7 implemented a reworked youtube plugin which removed the need to download videos before streaming them. It also introduced a command history.<br>
 ### <b>pre-v1.8</b> - A legacy branch for pre-v1.8.
 v1.8 implemented a pseudo graphical user interface system which involved updated all the built-in plugins, and more.
