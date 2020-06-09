@@ -1,3 +1,13 @@
+# JJMumbleBot
+[![GitHub release](https://img.shields.io/github/release/DuckBoss/JJMumbleBot.svg)](https://github.com/DuckBoss/JJMumbleBot/releases/latest)
+[![Packagist](https://img.shields.io/badge/License-GPL-blue.svg)](https://github.com/DuckBoss/JJMumbleBot/blob/master/LICENSE)
+<br>
+[![CodeFactor](https://www.codefactor.io/repository/github/duckboss/jjmumblebot/badge)](https://www.codefactor.io/repository/github/duckboss/jjmumblebot)
+[![Build Status](https://travis-ci.com/DuckBoss/JJMumbleBot.svg?branch=master)](https://travis-ci.com/DuckBoss/JJMumbleBot)
+
+A plugin-based All-In-One mumble bot solution in python 3.7+ with extensive features and support for custom plugins.
+
+
 ## Features
 - <b>Built-in Plugins</b> - Fast, responsive, plugin-based system for easy expandability.
   - <b>Youtube Plugin</b> - Streams youtube songs in the channel.
@@ -17,12 +27,11 @@
   - <b>Randomizer Plugin</b> - Do custom dice rolls, coin flips, etc in the channel.
     - Dice Rolls
     - Coin Flips
-  - <b>Whisper Plugin</b> - Whisper support for audio and text data.
+  - <b>Whisper Plugin</b> - Whisper support for audio data.
   - <b>Bot Commands Plugin</b> - Enhanced interactivity and management commands.
-  - <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start">Full list of built-in plugins</a></b>
-- <b>Support for adding plugins at runtime.</b>
+  - <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki">Full list of built-in plugins</a></b>
+- <b>Auto-Updater</b> - A System to update dependencies through bot commands.
 - <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Plugins">Support for custom plugins</a></b>
-- <b>Web Interface</b> - A basic web interface using flask/cheroot to interface with the bot remotely.
 - <b>Pseudo-GUI System [PGUI]</b> - A pseudo graphical user interface built with html tags.
 - <b>Event logging to keep track of bot usage and command history.</b>
 - <b>Multi-Command Input</b> - Input multiple commands in a single line.
@@ -32,3 +41,18 @@
 - <b>Multi-Threaded Command Processing</b> - Commands in the queue are handled in multiple threads for faster processing.
 - <b>Reconfigurable Command Privileges</b> - The user privileges required to execute commands can be completely reconfigured.
 
+## Documentation (Pre-v3.0)
+### I am working on updating the documentation for the latest v3.0+ release!<br>If you are using v3.0+, please refer to the release notes here: [Release Notes Document](https://github.com/DuckBoss/JJMumbleBot/blob/master/release_notes.md)
+<b> Please check out the wiki for documentation </b> <br>
+<a href="https://github.com/DuckBoss/JJMumbleBot/wiki">https://github.com/DuckBoss/JJMumbleBot/wiki</a> <br>
+<b> Requirements: </b> <br>
+<a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Requirements">https://github.com/DuckBoss/JJMumbleBot/wiki/Requirements</a> <br>
+<b> Quick Start guide: </b> <br>
+<a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start">https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start</a> <br>
+<b> Legacy Branches: </b> <br>
+<a href="https://github.com/DuckBoss/JJMumbleBot/wiki/LegacyVersions">https://github.com/DuckBoss/JJMumbleBot/wiki/LegacyVersions</a>
+
+## Extra Plugins (Pre-v3.0):
+<a href="https://github.com/DuckBoss/JJMumbleBot-PluginLibrary">https://github.com/DuckBoss/JJMumbleBot-PluginLibrary</a>
+
+### Got any questions or concerns? Please post an issue report!
