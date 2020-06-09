@@ -31,4 +31,5 @@ Please note that the wiki has not been updated for v3.0+
 </p>
 
 ### Legacy Links:
+<a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start-(Pre-v3.0)">Quick Start (Pre-v3.0)</a> <br>
 <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start---Legacy(Pre-v1.7)">Quick Start (Pre-v1.7)</a> <br>
