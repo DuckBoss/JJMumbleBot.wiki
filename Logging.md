@@ -28,11 +28,17 @@ Logging can make it easier to debug code, keep track of bot events in the server
 <li>To log an event you can use: 'log(log_level, log_message, origin=log_origin)'
     <b>Example Usage:<br>
     
-    - log(INFO, "I logged an info event!", origin=L_GENERAL)<br>
+    log(INFO, "I logged an info event!", origin=L_GENERAL)<br>
     output:
+    [JJMumbleBot(3.0.4).General]: I logged an info event!
      
-    - log(WARNING, "I logged a warning event!", origin=L_LOGGING)<br>
-    - log(CRITICAL, "I logged a critical issue!", origin=L_ALIASES)<br></b>
+    log(WARNING, "I logged a warning event!", origin=L_LOGGING)<br>
+    output: 
+    [JJMumbleBot(3.0.4).Logging]: I logged a warning event!
+
+    log(CRITICAL, "I logged a critical issue!", origin=L_ALIASES)<br></b>
+    output: 
+    [JJMumbleBot(3.0.4).Aliases]: I logged a critical event!
 </li>
 </ol>
 
