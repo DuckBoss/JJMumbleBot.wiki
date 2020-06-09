@@ -20,5 +20,6 @@ For example:<br>
 - `!removealias 'alias_name'` --> Removes the registered alias.<br>
 - `!clearaliases` --> Removes all registered aliases.<br>
 
-<b> Aliases are stored in the aliases.csv file in the aliases folder. </b> <br>
+<b> General aliases are stored in the global_aliases.csv file in the cfg folder. </b> <br>
+<b> Plugin specific aliases are stored in the aliases.csv file in that plugin folder. </b> <br>
 <b> NOTE: Commands used in aliases will still require the appropriate user privileges! </b> <br>
