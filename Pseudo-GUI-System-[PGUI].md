@@ -62,4 +62,4 @@ To send output data wrapped in a PGUI, you have the following methods available:
     - <b>Overrides</b>:
         - <b>user</b>: None or "user name". Sends the pgui message to a specified user. (default=None)
 
-<h3> For the full comprehensive list of methods and pgui functionality, please check the pgui.py script in the root directory of JJMumbleBot </h3>
+<h3> For the full comprehensive list of methods and pgui functionality, please check the pgui.py script in the lib directory.</h3>
