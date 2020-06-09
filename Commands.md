@@ -18,10 +18,8 @@ For example, you can change the token to '~' so your commands will look like thi
 `~version` --> This command shows the current bot version.<br>
 
 
-### Core Commands: 
-Please note that commands provided by built-in plugins are not a part of the core commands.<br>
-The built-in plugins' commands can be viewed in their respective wiki pages or through the `!help` commands.<br>
-
+### Primary Bot Control Plugins: Core Commands and Bot Commands
+#### Core Commands: 
 <b>A List Of Core Commands:</b><br>
 `!exit/!quit` --> Quits all plugins and shuts down the bot.<br>
 `!refresh` --> Quits and restarts all active plugins.<br>
@@ -39,3 +37,20 @@ The built-in plugins' commands can be viewed in their respective wiki pages or t
 `!history` --> Displays the command history.<br>
 `!clearhistory` --> Clears the command history.<br>
 `!uptime` --> Displays the amount of time the bot has been online.<br>
+#### Bot Commands: 
+<b>A List Of Bot Commands:</b><br>
+`!echo 'message/image'` --> Echoes a message/image in the chat.<br>
+`!log 'message'` --> Manually logs a message by an administrator.<br>
+`!plugins` --> Displays a list of all the active plugins.<br>
+`!make 'channel_name'` --> Creates a channel with the given name.<br>
+`!move 'channel_name'` --> Moves to an existing channel with the given name.<br>
+`!move default/Default` --> Moves the bot to the default channel stated in the config.ini file.<br>
+`!joinme` --> Moves to the users channel.<br>
+`!msg 'username' 'message'` --> Anonymously private messages a user from the bot.<br>
+`!leave` --> Moves the bot to the default channel.<br>
+`!privileges` --> Displays the full user list with privilege levels.<br>
+`!setprivileges 'username' 'level'` --> Sets a user's privilege level.<br>
+`!addprivileges 'username' 'level'` --> Adds a new user to the user privilege list.<br>
+`!blacklist` --> Displays the current list of users in the blacklist.<br>
+`!blacklist 'username'` --> Blacklists specific users from using certain plugin commands.<br>
+`!whitelist 'username'` --> Removes an existing user from the blacklist.
