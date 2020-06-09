@@ -1,5 +1,5 @@
 <h2>Whisper Plugin</h2>
-This is a built-in plugin that follows the plugin template system. <br>
+This is a built-in core plugin that follows the plugin template system. <br>
 Adds whisper support for audio and text data.
 
 <h3>Usage:</h3>
