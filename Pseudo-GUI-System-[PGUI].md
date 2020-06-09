@@ -48,6 +48,9 @@ To send output data wrapped in a PGUI, you have the following methods available:
         - <b>align</b>: None, "center", "left", "right". Works the same as table alignment in html. (default=None)
         - <b>cellpadding</b>: "1, 2, 3, etc". Works the same as table cell padding in html. (default="5")
         - <b>cellspacing</b>: "1, 2, 3, etc". Works the same as table cell spacing in html. (default="5")
+- <b>append_row(...)</b> - This method takes in text-content and appends it to the gui content. This is used when a custom gui is being made after the open_box() method.
+    - <b>Override</b>:
+        - <b>align</b>: None, "center", "left", "right". Works the same as table row alignment in html. (default="center")
 - <b>close_box()</b> - This method closes a pgui container to prepare it for displaying. 
   Refer to the help plugin to see how this method is used.
 - <b>display_box(...)</b> - This method displays uses a closed pgui container and sends it to the server to display. 
