@@ -10,5 +10,8 @@ v1.8 implemented a pseudo graphical user interface system which involved updated
 ### <b>pre-v2.0</b> - A legacy branch for pre-v2.0.
 v2.0 implemented major changes and improvements to all parts of the bot including optimizations and reworks to the built-in plugins, memory usage, and more.
 <br>
+### <b>pre-v3.0</b> - A legacy branch for pre-v3.0.
+v3.0 implemented major changes and improvements to all parts of the bot including optimizations and reworks to the built-in plugins, memory usage, and more.
+<br>
 
 #### Need a very specific version of the legacy branches? <br>Check out the full list of tags here : <a href="https://github.com/DuckBoss/JJMumbleBot/tags">Release Tags</a> </h4>
