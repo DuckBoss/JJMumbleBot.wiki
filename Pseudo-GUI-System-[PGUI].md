@@ -1,5 +1,3 @@
-<b> This information is valid as of v2.2.0 </b>
-
 ## PGUI System
 The PGUI System is a pseudo-graphical user interface created with html tags.
 It is used to wrap output data from the bot such as messages, images, etc and neatly present it to the server in the form of an html table with clean formatting.
