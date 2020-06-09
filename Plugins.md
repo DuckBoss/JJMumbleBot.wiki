@@ -19,7 +19,8 @@ Every plugin must be named 'Plugin' and derive from the PluginBase class and imp
  - You're provided with the user's text in every plugin to use.<br>
  - If you need to reference the mumble instance, use the instance from the GlobalMods class in the global_access script.<br>
  - I also suggest importing the utils.py file to every plugin because it has a lot of helper methods.
-<li>Use the <b>quit method</b> to stop any processes created by the plugin and clean-up other code before the bot quits.</li>
+<li>Use the <b>quit method</b> to stop any processes created by the plugin and clean-up other code before the bot quits</li>
+<li>Use the <b>get_metadata method</b> to allow the plugin to share its metadata to the rest of the bot</li>
 </ol>
 
 <b>Take a look at the built-in plugins to get a good idea of how the plugin-system works.</b> <br>
