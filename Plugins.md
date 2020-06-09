@@ -12,7 +12,7 @@ Plugins can also be added in at runtime when the bot is running as long as the p
 Every plugin must be named 'Plugin' and derive from the PluginBase class and implement its methods.<br> Using the 'plugin_template.py' file is highly recommended to quickly create functional plugins for JJMumbleBot.<br>
 <b> Basic Steps: </b><br>
 <ol>
-<li>Create a python file and create a class with the name 'Plugin' that derives from the PluginBase class.<br><i>Look at the plugin_template file for more information.</i></li>
+<li>Create a python file and create a class with the name 'Plugin' that derives from the PluginBase class.<br><i>Look at the plugin_template.py file for more information.</i></li>
 <li>Implement all the methods from the <b>PluginBase abstract class</b>.</li>
 <li>Use the <b>__init__ constructor</b> to initialize the plugin.</li>
 <li>Use the <b>process_command method</b> to process commands from users</li>
