@@ -6,6 +6,7 @@ If you want to add custom logging to existing plugins, or custom plugins then fo
 Logging can make it easier to debug code, keep track of bot events in the server, etc.
 </b>
 <br>
+<b> You can optionally disable logging in your config.ini file </b>
 
 ### Logging Features
 - There are various logging levels (<b>INFO, WARNING, CRITICAL</b>) in which each level indicates the severity of the event. In most cases the INFO level is used to log general bot events.
