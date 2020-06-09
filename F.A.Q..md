@@ -41,7 +41,10 @@ https://github.com/videolan/vlc/blob/master/share/lua/playlist/youtube.lua
  - The quick start guide has a short segment to help with generated an OpenSSL certificate as well: <br>
 <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start">Quick Start Guide</a>
 
-
 ### What is this bot's compatibility?
 - This bot is compatible with Linux and Windows (and possibly Mac OS, but it is untested.)
 - Please note that windows compatibility is based on if you're able to get the opus library installed and working.
+
+## I'm encountering weird alias/privilege errors after updating recently, what's wrong?
+- There might be a mismatch between the current version of JJMumbleBot and an older version which may require you to regenerate your internal database. This can be done easily by deleting the 'jjmumblebot.db' file in your JJMumbleBot/cfg folder and letting the bot automatically regenerate the database on startup.
+- Please note that regenerating the internal database will delete all custom aliases in the `global_aliases.csv` file, and user privileges. It is highly recommended to backup this data before regenerating your internal database.
