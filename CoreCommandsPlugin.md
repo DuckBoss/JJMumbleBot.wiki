@@ -1,0 +1,18 @@
+<h2>Core Commands Plugin</h2>
+This is a built-in core plugin that follows the plugin template system.
+
+<h3>Usage:</h3>
+<b>!exit/!quit</b>: Initializes the bot exit procedure.<br>
+<b>!help 'plugin_name'</b>: Displays all the commands available for the given plugin.<br>
+<b>!version</b>: Displays the bot version.<br>
+<b>!refresh</b>: Refreshes all plugins.<br>
+<b>!reboot/!restart</b>: Completely stops the bot and restarts it.<br>
+<b>!safereboot/!saferestart</b>: Completely stops the bot and restarts it.<br>
+<b>!about</b>: Displays the bots about screen.<br>
+<b>!alias 'alias_name' 'command'|'command'|...</b>: Registers an alias for single/multi-commands.<br>
+<b>!removealias 'alias_name'</b>: Removes a registered alias by the given name.<br>
+<b>!clearaliases</b>: Removes all registered aliases.<br>
+<b>!aliases</b>: Displays a list of registered aliases.<br>
+<b>!history</b>: Displays the command history.<br>
+<b>!clearhistory</b>: Clears the command history.<br>
+<b>!uptime</b>: Displays the amount of time the bot has been online.<br>
