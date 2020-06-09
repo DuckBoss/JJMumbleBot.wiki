@@ -20,7 +20,7 @@ For example, you can change the token to '~' so your commands will look like thi
 
 ### Auto-Updated Plugin:
 `!checkforupdates 'dependency_name'` --> Checks if the given dependency has an update available.<br>
-`!updatedependency 'dependency_name'` --> Updates the given dependency if an update is available.
+`!updatedependency 'dependency_name'` --> Updates the given dependency if an update is available.<br>
 
 
 ### Primary Bot Control Plugins: Core Commands and Bot Commands
@@ -58,4 +58,4 @@ For example, you can change the token to '~' so your commands will look like thi
 `!addprivileges 'username' 'level'` --> Adds a new user to the user privilege list.<br>
 `!blacklist` --> Displays the current list of users in the blacklist.<br>
 `!blacklist 'username'` --> Blacklists specific users from using certain plugin commands.<br>
-`!whitelist 'username'` --> Removes an existing user from the blacklist.
+`!whitelist 'username'` --> Removes an existing user from the blacklist.<br>
