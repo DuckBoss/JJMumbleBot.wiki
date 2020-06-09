@@ -1,6 +1,6 @@
 <h2>User Privileges System</h2>
 <p>
-<b>Privileges are a way to limit a users usage of the bot.</b> <br>
+<b>Privileges are a way to limit a users usage/access of the bot.</b> <br>
 Some commands in JJMumbleBot are restricted to only administrators of the bot so that regular users may not abuse them.
 These commands include blacklisting, whitelisting, quitting the bot, etc.
 <br>
@@ -11,8 +11,9 @@ These commands include blacklisting, whitelisting, quitting the bot, etc.
 To modify the user privileges of a user in your mumble server, follow these steps:
 <h4> Manual Method: </h4>
 <ol>
-<li>Access the <i>privileges.csv</i> file located under the privileges directory.</li>
-<li>Add the names of mumble users that you want if they don't already exist and set their levels to whatever role you wish.<br>The available user privilege levels are: 
+<li>Access the <i>jjmumblebot.db</i> database file located under the cfg directory using a sqlite browsing software.</li>
+<li>Add the names of mumble users that you want if they don't already exist to the <i>users</i> table. Set their permission levels to whatever level number you wish in the <i>permissions</i> table. Make sure that the permission level you choose is a valid permission level from the <i>permission_levels</i> table.
+<br>The default available user privilege levels are: 
 <ul>
 <li>BLACKLIST - level 0</li>
 <li>DEFAULT - level 1</li>
@@ -26,7 +27,10 @@ To modify the user privileges of a user in your mumble server, follow these step
 </ol>
 <h4> Normal/Command Method: </h4>
 <ol>
-<li>As an administrator or owner, use the command: <b>[!setprivileges 'username' 'level']</b> to set an individual user's privilege level. By default, any new users detected by the bot are set to default privilege levels.
+<li>As an administrator or super user, if the user doesn't already exist in the database, <br>
+use the command: <b>[!addprivileges 'username' 'level_number']</b> to add the user to the database with the given privilege level.
+<li>As an administrator or super user, <br>
+use the command: <b>[!setprivileges 'username' 'level_number']</b> to set an individual user's privilege level. By default, any new users detected by the bot are set to default privilege levels.
 </ol>
 <b>NOTE: Only owners can modify the user privileges of an administrator through the command method. Administrators cannot modify another administrator's user privileges.<br>
 Users may also not modify their own user privileges (so an admin can't change his user privilege level to owner).</b>
