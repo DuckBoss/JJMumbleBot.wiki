@@ -1,8 +1,7 @@
 <h2>Plugin System</h2>
 <p>
 <b>Plugins are a way to expand the functionality of JJMumbleBot.</b> <br>
-JJMumbleBot comes built-in with the <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/BotCommandsPlugin"><b>BotCommandsPlugin</b></a>, <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/ImagesPlugin"><b>ImagesPlugin</b></a>, <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/YoutubePlugin"><b>YoutubePlugin</b></a> and more.<br>
-All custom plugins must be placed in the plugins/extensions/ directory.
+JJMumbleBot comes built-in with the <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/BotCommandsPlugin"><b>BotCommandsPlugin</b></a>, <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/ImagesPlugin"><b>ImagesPlugin</b></a>, <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/YoutubePlugin"><b>YoutubePlugin</b></a> and more.
 <br>
 
 </p>
@@ -10,6 +9,8 @@ All custom plugins must be placed in the plugins/extensions/ directory.
 <p>
 <b>Plugins are easy to create with the provided 'plugin_template.py' file.</b> <br>
 Every plugin must be named 'Plugin' and derive from the PluginBase class and implement its methods.<br> Using the <i>plugin_template.py</i> file is highly recommended to quickly create functional plugins for JJMumbleBot.<br>
+<b>All custom plugins must be placed in the plugins/extensions/ directory.</b><br>
+
 <b> Basic Steps: </b><br>
 <ol>
 <li>Create a python file and create a class with the name 'Plugin' that derives from the PluginBase class.<br><i>Look at the <i>plugin_template.py</i> file for more information.</i></li>
