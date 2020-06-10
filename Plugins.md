@@ -2,7 +2,7 @@
 <p>
 <b>Plugins are a way to expand the functionality of JJMumbleBot.</b> <br>
 JJMumbleBot comes built-in with the <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/BotCommandsPlugin"><b>BotCommandsPlugin</b></a>, <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/ImagesPlugin"><b>ImagesPlugin</b></a>, <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/YoutubePlugin"><b>YoutubePlugin</b></a> and more.<br>
-All custom plugins must be placed in the plugins/extensions/ directory
+All custom plugins must be placed in the plugins/extensions/ directory.
 <br>
 
 </p>
