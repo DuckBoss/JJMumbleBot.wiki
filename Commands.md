@@ -4,6 +4,7 @@
 `!plugins` --> This command shows the list of available plugins.<br>
 `!help 'plugin_name'` --> This command shows help commands for individual plugins.<br>
 `!version` --> This command shows the current bot version.<br>
+<b>Please note that commands are CASE-SENSITIVE</b><br>
 
 ### Multi-Commands:
 <b>There is also support for multi-command inputs which allows you to input multiple commands in a single line like so:</b><br>
