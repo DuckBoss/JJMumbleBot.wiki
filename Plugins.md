@@ -1,7 +1,8 @@
 <h2>Plugin System</h2>
 <p>
 <b>Plugins are a way to expand the functionality of JJMumbleBot.</b> <br>
-JJMumbleBot comes built-in with the <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/BotCommandsPlugin"><b>BotCommandsPlugin</b></a>, <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/ImagesPlugin"><b>ImagesPlugin</b></a>, <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/YoutubePlugin"><b>YoutubePlugin</b></a> and more.
+JJMumbleBot comes built-in with the <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/BotCommandsPlugin"><b>BotCommandsPlugin</b></a>, <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/ImagesPlugin"><b>ImagesPlugin</b></a>, <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/YoutubePlugin"><b>YoutubePlugin</b></a> and more.<br>
+All custom plugins must be placed in the plugins/extensions/ directory
 <br>
 
 </p>
@@ -23,7 +24,6 @@ Every plugin must be named 'Plugin' and derive from the PluginBase class and imp
 </ol>
 
 <b>Take a look at the built-in plugins to get a good idea of how the plugin-system works.</b> <br>
-<b>The uptime plugin is the simplest plugin that is easy to understand and great to use as a reference.</br>
 </p>
 
 <h3> Extra plugin repository: </h3>
