@@ -19,7 +19,7 @@ https://github.com/videolan/vlc/blob/master/share/lua/playlist/youtube.lua
 
 ### My bot can't make channels, what's wrong?
  - If the !make command isn't working, make sure that the bot has higher user privileges in your murmur server by registering the bot.
- - The bot can self=register if the option is enabled in the config.ini file.
+ - The bot can self-register if the option is enabled in the config.ini file.
 
 ### My bot has a SSL: TLS Protocol error!
  - From past issues, it seems that this is caused by outdated .pem certificates.
