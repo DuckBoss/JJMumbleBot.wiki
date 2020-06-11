@@ -1,0 +1,1 @@
+The wiki is currently up to do with v3.0+
