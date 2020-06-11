@@ -10,7 +10,11 @@
       ```
       (Special thanks to [bamtan](https://github.com/bamtan) for providing the openssl command)
 2. <b>Setup your config.ini file</b>
-    - TODO
+    - Quick rundown: 
+        - Copy the config_template.ini file from the cfg/templates/ directory to the cfg/ directory and rename it to config.ini
+        - Fill in the placeholder fields in the config file under each section.
+    - Detailed explanation:
+        - <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Config.ini-File">Config.ini Setup Page</a>
 3. <b>Setup your global_aliases.csv file</b>
     - TODO
 4. <b>Setup your plugins (optional)</b>
