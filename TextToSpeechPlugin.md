@@ -1,8 +1,8 @@
 <h2>Text-To-Speech Plugin</h2>
 This is a built-in extension plugin that follows the plugin template system. <br>
 This is a plugin that lets the bot speak to the user using a text-to-speech system. It has multiple voices available, 
-and can even download and store voice clips.
-Full voice list can be found here: https://docs.aws.amazon.com/polly/latest/dg/voicelist.html
+and can even download and store voice clips.<br>
+Full voice list can be found here: <a href="https://docs.aws.amazon.com/polly/latest/dg/voicelist.html">Amazon Polly - Voice List</a>
 
 <h3>Usage:</h3>
 <b>!tts 'voice_name' 'message'/!tts 'message'</b>: Plays a message with text to speech with a given voice.<br>
