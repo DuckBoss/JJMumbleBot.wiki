@@ -1,4 +1,4 @@
-<h2> Requirements </h2> <br>
+## Requirements
 
 <ul><b> Base Requirements </b><br>
 <li><a href="https://www.python.org/downloads/">Python 3.7+</a></li>
@@ -14,3 +14,12 @@
 </ul>
 <b>Note: Some third-party plugins may require additional dependencies</b><br>
 <b>Note: This information is valid for v3.0+</b>
+
+ ### Dependency Installation
+- Download and install python 3.7+
+    - Linux: `sudo apt-get install python3.7`
+    - Mac OSX: <a href="https://www.python.org/downloads/mac-osx/">Mac OSX Python Downloads</a>
+    - Windows: <a href="https://www.python.org/downloads/windows/">Windows Python Downloads</a>
+- Install project dependencies
+    - `pip install -r requirements.txt`
+    - <b>Note: You must have libopus installed and installation varies by operating system.</b>
