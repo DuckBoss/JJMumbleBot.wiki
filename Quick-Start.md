@@ -1,6 +1,6 @@
 ## PAGE UNDER CONSTRUCTION
 
-## Quick Start
+## Quick Start - 3 Step Process (Assuming you've downloaded the dependencies/requirements)
 1. <b>Generate a .pem certificate and place it in the bot's root directory.</b>
     - A certificate may be generated through the mumble client's certificate wizard, or by using the OpenSSL library like 
       so: 
