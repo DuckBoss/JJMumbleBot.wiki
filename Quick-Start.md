@@ -15,6 +15,7 @@
       "/CN=jjmumblebot"
       ```
       (Special thanks to [bamtan](https://github.com/bamtan) for providing the openssl command)
+    - Place the certificate file into the root directory of the project: `my/path/to/JJMumbleBot/`
 2. <b>Setup your config.ini file</b>
     - Quick rundown: 
         - Copy the `config_template.ini` file from the `JJMumbleBot/cfg/templates/` directory to the `JJMumbleBot/cfg/` directory and rename it to `config.ini`
