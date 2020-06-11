@@ -17,8 +17,8 @@
         - <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Config.ini-File">Config.ini Setup Page</a>
 3. <b>Setup your global_aliases.csv file</b>
     - Copy the `aliases_template.csv` file from the `JJMumbleBot/cfg/templates/` directory into the `JJMumbleBot/cfg/` directory and rename it to `global_aliases.csv`
-    - Edit the file and add/remove alias commands as much as you like. <b>(Optional)</b>
+    - Edit the file and add/remove alias commands as much as you like. <b>(OPTIONAL)</b>
     - If you are a new user, I suggest leaving the file as is, after copying it to the `JJMumbleBot/cfg/` directory.
-4. <b>Setup your plugins (optional)</b>
+4. <b>Setup your plugins (OPTIONAL)</b>
     - Modify the `privileges.csv` file for any plugin if you want to change the default command privileges.
     - Modify the `aliases.csv` file for any plugin if you want to change/add-to the default command aliases.
