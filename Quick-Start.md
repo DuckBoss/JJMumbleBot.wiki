@@ -26,5 +26,6 @@
     - Edit the file and add/remove alias commands as much as you like. <b>(OPTIONAL)</b>
     - If you are a new user, I suggest leaving the file as is, after copying it to the `JJMumbleBot/cfg/` directory.
 4. <b>Setup your plugins (OPTIONAL)</b>
+    - Copy your third-party plugins into the `JJMumbleBot/plugins/extensions/` directory.
     - Modify the `privileges.csv` file for any plugin if you want to change the default command privileges.
     - Modify the `aliases.csv` file for any plugin if you want to change/add-to the default command aliases.
