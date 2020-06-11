@@ -1,1 +1,1 @@
-The wiki is currently up to do with v3.0+
+The wiki is currently up to date with v3.0+
