@@ -97,7 +97,7 @@ PermanentMediaDirectory = PERM_MEDIA_DIR_PATH
 `
 <br>
 
-#### [Logging]
+#### [Logging] (REQUIRED)
 To enable logging for the bot, set this to true. Set it to false to disable.
 <br>
 `
@@ -121,7 +121,7 @@ LogDirectory = LOGS_DIR_PATH
 `
 <br>
 
-#### [Plugin Settings]
+#### [Plugin Settings] (OPTIONAL)
 Disables plugins that are included in this list for regular operation. You can leave the list empty.
 <br>
 (example: DisabledPlugins = ["youtube", "sound_board"])
@@ -148,7 +148,7 @@ AllowedRootChannelsForTempChannels = ["Root"]
 `
 <br>
 
-## [Main Settings]
+## [Main Settings] (OPTIONAL)
 Enable stereo output by setting this to True, or disable by setting it to False.
 <br>
 `
