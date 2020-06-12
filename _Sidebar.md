@@ -17,5 +17,6 @@
             - [Images Plugin](https://github.com/DuckBoss/JJMumbleBot/wiki/ImagesPlugin)
             - [Text-To-Speech Plugin](https://github.com/DuckBoss/JJMumbleBot/wiki/TextToSpeechPlugin)
             - [Randomizer Plugin](https://github.com/DuckBoss/JJMumbleBot/wiki/RandomizerPlugin)
+* [Config.ini File](https://github.com/DuckBoss/JJMumbleBot/wiki/Config.ini-File)
 * [Update Guide](https://github.com/DuckBoss/JJMumbleBot/wiki/Updating-To-New-Versions)
 * [Legacy Versions](https://github.com/DuckBoss/JJMumbleBot/wiki/LegacyVersions)
