@@ -3,6 +3,7 @@ This is a built-in core plugin that follows the plugin template system.
 
 <h3>Usage:</h3>
 <b>!exit/!quit</b>: Initializes the bot exit procedure.<br>
+<b>!help</b>: Displays a list of the help commands for all the available plugins.<br>
 <b>!help 'plugin_name'</b>: Displays all the commands available for the given plugin.<br>
 <b>!version</b>: Displays the bot version.<br>
 <b>!refresh</b>: Refreshes all plugins.<br>
