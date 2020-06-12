@@ -34,6 +34,7 @@ https://github.com/videolan/vlc/blob/master/share/lua/playlist/youtube.lua
 ### The bot can't authenticate during start up.
  - This can be caused by an outdated certificate.
  - This can be caused by a bot name that doesn't match the certificate's registered name.
+ - If the bot is already registered to the server, the name cannot be changed unless a new certificate is generated.
 
 ### How do I generate a certificate?
  - Luckily, this is a generic mumble certificate. You can find instruction on how to do that here: <br>
