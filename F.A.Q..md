@@ -1,6 +1,11 @@
 ### How do I run/start the bot?
  - <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start">Quick Start Guide</a>
 
+### How can I contribute to the project?
+ - Feel free to post issue reports to the Github project if you encounter any issues or have suggestions.
+ - Fork the project and make changes as necessary and send a pull request.
+ - If you want to support me monetarily, I have a sponsor link available at the top of the repository.
+
 ### There is a runtime error, what do I do?
 - Try downloading the latest release (even if you have the same version) because I update the bot frequently and fix bugs regularly.
 - Make sure the dependencies are up to date according to the requirements.txt file in the master branch.
