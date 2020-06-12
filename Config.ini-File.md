@@ -78,12 +78,12 @@ DefaultComment =
 <br>
 
 ### [Media Directories] (REQUIRED)
-Temporary images directory to store youtube thumbnails and other images content. This directory is cleared when the bot exits
+Temporary media directory to store youtube thumbnails and other images content. This directory is cleared when the bot exits
 <br>
 (example - path/to/temp_media_dir)
 <br>
 `
-TemporaryImageDirectory = TEMP_IMG_DIR_PATH
+TemporaryMediaDirectory = TEMP_MEDIA_DIR_PATH
 `
 <br>
 
