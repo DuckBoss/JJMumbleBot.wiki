@@ -4,7 +4,7 @@
 <b>Note: Don't use quotations in any text elements in the config.ini file</b>
 
 
-## [Connection Settings] (REQUIRED)
+### [Connection Settings] (REQUIRED)
 Enter your server ip here, don't use quotations.
 <br>
 (example - 127.0.0.1)
@@ -78,7 +78,7 @@ DefaultComment =
 
 
 
-## [Media Directories] (REQUIRED)
+### [Media Directories] (REQUIRED)
 Temporary images directory to store youtube thumbnails and other images content. This directory is cleared when the bot exits
 <br>
 (example - path/to/temp_media_dir)
@@ -97,7 +97,7 @@ PermanentMediaDirectory = PERM_MEDIA_DIR_PATH
 `
 <br>
 
-#### [Logging] (REQUIRED)
+## [Logging] (REQUIRED)
 To enable logging for the bot, set this to true. Set it to false to disable.
 <br>
 `
@@ -121,7 +121,7 @@ LogDirectory = LOGS_DIR_PATH
 `
 <br>
 
-#### [Plugin Settings] (OPTIONAL)
+### [Plugin Settings] (OPTIONAL)
 Disables plugins that are included in this list for regular operation. You can leave the list empty.
 <br>
 (example: DisabledPlugins = ["youtube", "sound_board"])
@@ -194,7 +194,7 @@ CommandHistoryLimit = 25
 `
 <br>
 
-## [PGUI Settings] (OPTIONAL)
+### [PGUI Settings] (OPTIONAL)
 Determines the default background color of the UI canvas.
 <br>
 Refer to the following for more information on the limitations: 
