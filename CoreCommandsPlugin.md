@@ -6,6 +6,7 @@ This is a built-in core plugin that follows the plugin template system.
 <b>!help</b>: Displays a list of the help commands for all the available plugins.<br>
 <b>!help 'plugin_name'</b>: Displays all the commands available for the given plugin.<br>
 <b>!comment 'comment_text'</b>: Sets the bot's user comment with the given text.<br>
+<b>!resetcomment</b>: Resets the bot's user comment to the default text.<br>
 <b>!version</b>: Displays the bot version.<br>
 <b>!refresh</b>: Refreshes all plugins.<br>
 <b>!reboot/!restart</b>: Completely stops the bot and restarts it.<br>
