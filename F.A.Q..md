@@ -47,7 +47,7 @@ https://github.com/videolan/vlc/blob/master/share/lua/playlist/youtube.lua
 - Please note that windows compatibility is based on if you're able to get the opus library installed and working.
 
 ### I'm encountering weird alias/privilege errors after updating recently, what's wrong?
-- There might be a mismatch between the current version of JJMumbleBot and an older version which may require you to regenerate your internal database. This can be done easily by deleting the `jjmumblebot.db` file in your JJMumbleBot/cfg folder and letting the bot automatically regenerate the database on startup.
+- There might be a mismatch between the current version of JJMumbleBot and an older version which may require you to regenerate your internal database. This can be done easily by deleting the `jjmumblebot.db` file in your `JJMumbleBot/cfg ` directory and letting the bot automatically regenerate the database on startup.
 
 ### I'm receiving logging errors in the console, but the bot is still functional?
 - I've noticed that sometimes the logging module in python tends to corrupt during runtime. This is almost always fixed by simply restarting the bot.
