@@ -66,13 +66,15 @@ Enter the bot owner's display name here. The bot must have at least 1 super user
 DefaultSuperUser = DEFAULT_SUPER_USER_NAME
 `
 <br>
+; Custom bot comments that are shown when users view the bot's comment. This can be left blank.
+DefaultComment =
 
-Enter true if you want the bot to automatically self-register to the server, or false to not auto-register.
+The default comment associated with the bot that is shown to users when they view the bot's comment. This can be left blank.
 <br>
-(example - true)
+(example - This is duckbot!)
 <br>
 `
-SelfRegister = true
+DefaultComment = 
 `
 <br>
 
@@ -95,21 +97,49 @@ PermanentMediaDirectory = PERM_MEDIA_DIR_PATH
 `
 <br>
 
-[Logging]
-; Enable Logging Flag
+#### [Logging]
+To enable logging for the bot, set this to true. Set it to false to disable.
+<br>
+`
 EnableLogging = true
-; Maximum Log Limit
-MaxLogs = 20
-; Path to the logs directory. All bot logs will be stored in this directory.
-LogDirectory = LOGS_DIR_PATH
+`
+<br>
 
-[Plugin Settings]
-; Disables plugins that are included in this list for regular operation.
+This sets the maximum number of logs the bot can have at a time before it overwrites the oldest one.
+<br>
+`
+MaxLogs = 20
+`
+<br>
+
+This is the path to directory where logs are stored. All bot logs will be stored in this directory.
+(example - my/path/to/logs)
+<br>
+`
+LogDirectory = LOGS_DIR_PATH
+`
+<br>
+
+#### [Plugin Settings]
+Disables plugins that are included in this list for regular operation. You can leave the list empty.
+(example: DisabledPlugins = ["youtube", "sound_board"])
+<br>
+`
 DisabledPlugins = []
-; Plugins to use during safe mode operation.
+`
+<br>
+
+The list of plugins that are available during safe-mode operation of the bot.
+(example: SafeModePlugins = ["core_commands", "bot_commands", "auto-updater"])
+<br>
+`
 SafeModePlugins = ["core_commands", "bot_commands"]
-; Root channels in which the creation of temporary channels are allowed.
-AllowedRootChannelsForTempChannels = ["Default"]
+`
+<br>
+
+The root channels in which the creation of temporary channels are allowed. Change this list to include the channels in your server that you allow the bot to create temporary channels in.
+(example: AllowedRootChannelsForTempChannels = ["Root", "MyChannel", "MyChannel2"]
+AllowedRootChannelsForTempChannels = ["Root"]
 
 [Main Settings]
 ; Enable or disable stereo sound output
