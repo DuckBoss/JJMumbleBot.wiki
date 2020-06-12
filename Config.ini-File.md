@@ -70,7 +70,7 @@ DefaultSuperUser = DEFAULT_SUPER_USER_NAME
 
 The default comment associated with the bot that is shown to users when they view the bot's comment. This can be left blank.
 <br>
-(example - This is duckbot!)
+(example - This is JJMumbleBot!)
 <br>
 `
 DefaultComment = 
