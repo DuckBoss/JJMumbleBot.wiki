@@ -4,7 +4,7 @@
 <b>Note: Don't use quotations in any text elements in the config.ini file</b>
 
 
-#### [Connection Settings] (REQUIRED)
+## [Connection Settings] (REQUIRED)
 Enter your server ip here, don't use quotations.
 <br>
 (example - 127.0.0.1)
@@ -78,7 +78,7 @@ DefaultComment =
 
 
 
-#### [Media Directories] (REQUIRED)
+## [Media Directories] (REQUIRED)
 Temporary images directory to store youtube thumbnails and other images content. This directory is cleared when the bot exits
 <br>
 (example - path/to/temp_media_dir)
@@ -148,7 +148,7 @@ AllowedRootChannelsForTempChannels = ["Root"]
 `
 <br>
 
-#### [Main Settings]
+## [Main Settings]
 Enable stereo output by setting this to True, or disable by setting it to False.
 <br>
 `
@@ -194,23 +194,56 @@ CommandHistoryLimit = 25
 `
 <br>
 
-#### [PGUI Settings]
-; Limitations: https://doc.qt.io/qt-5/richtext-html-subset.html
-; Default Canvas BG Color (https://doc.qt.io/qt-5/qcolor.html#setNamedColor)
+## [PGUI Settings] (OPTIONAL)
+Determines the default background color of the UI canvas.
+<br>
+Refer to the following for more information on the limitations: 
+<br>
+<a href="https://doc.qt.io/qt-5/richtext-html-subset.html">Qt5 Html Subset</a>
+<br>
+<a  href="https://doc.qt.io/qt-5/qcolor.html#setNamedColor">Qt5 Named Colors</a>
+<br>
+`
 CanvasBGColor = black
-; Default Canvas Alignment
-CanvasAlignment = center
-; Default Canvas Border
-CanvasBorder = 0
-; Default Canvas Text Color
-CanvasTextColor = white
-; Default Header Text Color
-HeaderTextColor = red
-; Default Index Text Color
-IndexTextColor = cyan
+`
+<br>
 
-; DONT EDIT THIS SECTION:
-[Bot Information]
-AboutText = <br> A plugin-based All-In-One mumble bot solution in python 3.7+ with extensive features and support for custom plugins.<br><a href="https://github.com/DuckBoss/JJMumbleBot">https://github.com/DuckBoss/JJMumbleBot</a><br>
+Determines the default canvas alignment using html alignment tags
+<br>
+(example: center/left/right)
+<br>
+`
+CanvasAlignment = center
+`
+<br>
+
+Determines the default canvas border size [Recommended: 0]
+<br>
+`
+CanvasBorder = 0
+`
+<br>
+
+Determines the default canvas text color
+<br>
+`
+CanvasTextColor = white
+`
+<br>
+
+Determines the default header text color
+<br>
+`
+HeaderTextColor = red
+`
+<br>
+
+Determines the default index text color
+<br>
+`
+IndexTextColor = cyan
+`
+<br>
+
 
 ```
