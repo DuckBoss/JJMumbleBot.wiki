@@ -245,5 +245,9 @@ IndexTextColor = cyan
 `
 <br>
 
-
-```
+Determines the default sub-header text color
+<br>
+`
+SubHeaderTextColor = yellow
+`
+<br>
