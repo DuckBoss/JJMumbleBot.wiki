@@ -66,8 +66,6 @@ Enter the bot owner's display name here. The bot must have at least 1 super user
 DefaultSuperUser = DEFAULT_SUPER_USER_NAME
 `
 <br>
-; Custom bot comments that are shown when users view the bot's comment. This can be left blank.
-DefaultComment =
 
 The default comment associated with the bot that is shown to users when they view the bot's comment. This can be left blank.
 <br>
@@ -82,6 +80,7 @@ DefaultComment =
 
 #### [Media Directories] (REQUIRED)
 Temporary images directory to store youtube thumbnails and other images content. This directory is cleared when the bot exits
+<br>
 (example - path/to/temp_media_dir)
 <br>
 `
@@ -90,6 +89,7 @@ TemporaryImageDirectory = TEMP_IMG_DIR_PATH
 <br>
 
 Permanent media directory to store sound board clips, and other media that won't be deleted when the bot exits
+<br>
 (example - path/to/perm_media_dir)
 <br>
 `
@@ -113,6 +113,7 @@ MaxLogs = 20
 <br>
 
 This is the path to directory where logs are stored. All bot logs will be stored in this directory.
+<br>
 (example - my/path/to/logs)
 <br>
 `
@@ -122,6 +123,7 @@ LogDirectory = LOGS_DIR_PATH
 
 #### [Plugin Settings]
 Disables plugins that are included in this list for regular operation. You can leave the list empty.
+<br>
 (example: DisabledPlugins = ["youtube", "sound_board"])
 <br>
 `
@@ -138,24 +140,61 @@ SafeModePlugins = ["core_commands", "bot_commands"]
 <br>
 
 The root channels in which the creation of temporary channels are allowed. Change this list to include the channels in your server that you allow the bot to create temporary channels in.
+<br>
 (example: AllowedRootChannelsForTempChannels = ["Root", "MyChannel", "MyChannel2"]
+<br>
+`
 AllowedRootChannelsForTempChannels = ["Root"]
+`
+<br>
 
-[Main Settings]
-; Enable or disable stereo sound output
+#### [Main Settings]
+Enable stereo output by setting this to True, or disable by setting it to False.
+<br>
+`
 UseStereoOutput = True
-; The execution tick rate of commands in the command queue [Must be an integer/float]
-CommandTickRate = 0.1
-; Maximum commands in a multi-command input (this includes multi-commands in aliases) [Must be an integer]
-MultiCommandLimit = 100
-; Maximum commands per queue (this includes commands in aliases) [Must be an integer]
-CommandQueueLimit = 500
-; The command token to identify commands in the chat [Must be a single character]
-CommandToken = !
-; The number of commands to store in the command history tracker [Must be an integer]
-CommandHistoryLimit = 25
+`
+<br>
 
-[PGUI Settings]
+The execution tick rate of commands in the command queue [Must be an integer/float]
+<br>
+`
+CommandTickRate = 0.1
+`
+<br>
+
+Maximum commands in a multi-command input (this includes multi-commands in aliases) [Must be an integer]
+<br>
+This determines the number of commands that can be inputted in a single line
+<br>
+`
+MultiCommandLimit = 100
+`
+<br>
+
+Maximum commands per queue (this includes commands in aliases) [Must be an integer]
+<br>
+This determines the maximum number of commands that the bot can process in it's queue.
+<br>
+`
+CommandQueueLimit = 500
+`
+
+The command token to identify commands in the chat [Must be a single character]
+<br>
+`
+CommandToken = !
+`
+<br>
+
+The number of commands to store in the command history tracker [Must be an integer]
+<br>
+`
+CommandHistoryLimit = 25
+`
+<br>
+
+#### [PGUI Settings]
 ; Limitations: https://doc.qt.io/qt-5/richtext-html-subset.html
 ; Default Canvas BG Color (https://doc.qt.io/qt-5/qcolor.html#setNamedColor)
 CanvasBGColor = black
