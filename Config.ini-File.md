@@ -2,6 +2,7 @@
 1) Copy the config_template.ini file from your JJMumbleBot/cfg/templates/ directory to your JJMumbleBot/cfg folder.
 2) Follow the instructions in the individual sections of the config below to setup your own config.ini file.
 <b>Note: Don't use quotations in any text elements in the config.ini file</b>
+<br>
 
 
 ### [Connection Settings] (REQUIRED)
@@ -76,8 +77,6 @@ DefaultComment =
 `
 <br>
 
-
-
 ### [Media Directories] (REQUIRED)
 Temporary images directory to store youtube thumbnails and other images content. This directory is cleared when the bot exits
 <br>
@@ -97,7 +96,7 @@ PermanentMediaDirectory = PERM_MEDIA_DIR_PATH
 `
 <br>
 
-## [Logging] (REQUIRED)
+### [Logging] (REQUIRED)
 To enable logging for the bot, set this to true. Set it to false to disable.
 <br>
 `
@@ -148,7 +147,7 @@ AllowedRootChannelsForTempChannels = ["Root"]
 `
 <br>
 
-## [Main Settings] (OPTIONAL)
+### [Main Settings] (OPTIONAL)
 Enable stereo output by setting this to True, or disable by setting it to False.
 <br>
 `
