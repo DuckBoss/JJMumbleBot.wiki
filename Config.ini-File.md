@@ -1,7 +1,7 @@
 ### Setting up your Config.ini File
-1) Copy the config_template.ini file from your JJMumbleBot/cfg/templates/ directory to your JJMumbleBot/cfg folder.
-2) Follow the instructions in the individual sections of the config below to setup your own config.ini file.
-<b>Note: Don't use quotations in any text elements in the config.ini file</b>
+1) Copy the `config_template.ini` file from your `JJMumbleBot/cfg/templates/` directory to your `JJMumbleBot/cfg` folder.
+2) Follow the instructions in the individual sections of the config below to setup your own `config.ini` file.
+<b>Note: Don't use quotations in any text elements in the `config.ini` file</b>
 <br>
 
 
