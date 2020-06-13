@@ -1,4 +1,4 @@
-## Quick Start
+## Quick Start - 5 Steps
 0. <b>Install the required dependencies and python version.</b>
     - Download and install python 3.7+
         - Linux: `sudo apt-get install python3.7`
