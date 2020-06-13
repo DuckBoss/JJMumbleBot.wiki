@@ -20,8 +20,10 @@
     - Quick rundown: 
         - Copy the `config_template.ini` file from the `JJMumbleBot/cfg/templates/` directory to the `JJMumbleBot/cfg/` directory and rename it to `config.ini`
         - Fill in the placeholder fields in the config file under each section.
-    - Detailed explanation:
+    - Detailed rundown:
         - <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Config.ini-File">Config.ini Setup Page</a>
+    - Web Interface Setup:
+        - <a href="https://duckboss.github.io/JJMumbleBot/pages/qsu.html">Quick Setup Utility - Web Interface For Config.ini File</a>
 3. <b>Setup your global_aliases.csv file</b>
     - Copy the `aliases_template.csv` file from the `JJMumbleBot/cfg/templates/` directory into the `JJMumbleBot/cfg/` directory and rename it to `global_aliases.csv`
     - Edit the file and add/remove alias commands as much as you like. <b>(OPTIONAL)</b>
