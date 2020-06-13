@@ -5,7 +5,8 @@ This plugin allows users to search for youtube songs and play it in the channel.
 <h3>Usage:</h3>
 <b>!youtube/!yt 'search_term'</b>: Searches youtube for a song/video.<br>
 <b>!play/!p 'item_number' 'item_count'(optional)</b>: Plays the selected song from youtube.<br>
-<b>!autoplay</b>: Toggles the youtube queue autoplay functionality<br>
+<b>!autoplay</b>: Toggles the youtube queue autoplay functionality.<br>
+<b>!seek 'seconds'</b>: Skips ahead in the track by the given amount of seconds.<br>
 <b>!loop</b>: Toggles the youtube queue to loop songs until they are skipped/stopped.<br>
 <b>!link 'youtube_link'</b>: Adds the given youtube link to the queue.<br>
 <b>!linkfront 'youtube_link'</b>: Priority inserts the given link to the front of the queue.<br>
