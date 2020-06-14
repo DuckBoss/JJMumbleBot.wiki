@@ -16,7 +16,7 @@ To send output data wrapped in a PGUI, you have the following methods available:
         - <b>text_type</b>: "data" for normal text, "header" for header text. (default="data")
         - <b>text_color</b>: "red", "white", "blue" and any other Qt supported color strings which overrides the text color 
           of the pgui. (default="white")
-        - <b>text_font</b>: "Calibri", "Impact", "Comic Sans" and any other Qt supported font. (default=set in config.ini)
+        - <b>text_font</b>: None, "Calibri", "Impact", "Comic Sans" and any other Qt supported font. (default=set in config.ini)
         - <b>text_align</b>: "center", "left", or "right" for text alignment formatting in html. (default="center")
         - <b>bg_color</b>: "red", "white", "blue" and any other Qt supported color strings which overrides the background 
           canvas color of the pgui. (default="black")
