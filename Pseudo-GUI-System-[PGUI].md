@@ -2,6 +2,18 @@
 The PGUI System is a pseudo-graphical user interface created with html tags.
 It is used to wrap output data from the bot such as messages, images, etc and neatly present it to the server in the form of an html table with clean formatting.
 
+### 5 Step Guide
+1) Open the PGUI Container:
+    - <b>open_box(...)</b>
+2) Prepare PGUI Content:
+    - <b>make_content(...)</b>
+3) Fill the PGUI Container with PGUI Content:
+    - <b>append_row(...)</b>
+4) Close the PGUI Container:
+    - <b>close_box(...)</b>
+5) Display the PGUI:
+    - <b>display_box(...)</b>
+
 ### PGUI API Quick Start For Custom Plugins:
 <b> Most plugins will probably only need the 'quick_gui' and 'quick_img_gui' methods to get pgui integration.</b><br>
 To send output data wrapped in a PGUI, you have the following methods available:<br>
