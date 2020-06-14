@@ -75,6 +75,15 @@ To send output data wrapped in a PGUI, you have the following methods available:
         - <b>align</b>: None, "center", "left", "right". Works the same as table alignment in html. (default=None)
         - <b>cellpadding</b>: "1, 2, 3, etc". Works the same as table cell padding in html. (default="5")
         - <b>cellspacing</b>: "1, 2, 3, etc". Works the same as table cell spacing in html. (default="5")
+- <b>make_content(...)</b> - This method takes in text-content and preapres it so that it is ready to use for the PGUI. This is used when a custom gui is being made after the open_box() method.
+    - <b>Overrides</b>:
+        - <b>text</b>: Any string text-content.
+        - <b>text_type</b>: "data" or "header". "data" content is formatted like regular text and "header" content is bold.
+        - <b>text_color</b>: "red", "white", "blue" and any other Qt supported color strings which overrides the text color 
+          of the pgui. (default="white")
+        - <b>text_font</b>: None, "Calibri", "Impact", "Comic Sans" and any other Qt supported font. (default=set in config.ini)
+        - <b>text_align</b>: None, "center", "left", "right". Works the same as text alignment in html. (default="center")
+        - <b>image</b>: True/False. Sets the image flag so that the PGUI can format the image into a usable format.
 - <b>append_row(...)</b> - This method takes in text-content and appends it to the gui content with appropriate table formatting. This is used when a custom gui is being made after the open_box() method.
     - <b>Overrides</b>:
         - <b>content</b>: Any string text-content.
