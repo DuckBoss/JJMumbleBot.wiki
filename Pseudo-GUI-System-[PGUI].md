@@ -97,5 +97,7 @@ To send output data wrapped in a PGUI, you have the following methods available:
   Refer to the help plugin to see how this method is used.
     - <b>Overrides</b>:
         - <b>user</b>: None or "user name". Sends the pgui message to a specified user. (default=None)
+- <b>get_box_content()</b>: Returns the contents of the currently open PGUI container.
+- <b>clear_display()</b>: Clears the contents of the currently open PGUI container.
 
 <h3> For the full comprehensive list of methods and pgui functionality, please check the pgui.py script in the lib directory.</h3>
