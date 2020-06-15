@@ -82,6 +82,41 @@ DefaultComment =
 `
 <br>
 
+### [Web Interface] (OPTIONAL)
+To enable the web interface for the bot, check the box. Uncheck it to disable.
+<br>
+`
+EnableWebInterface = true
+`
+<br>
+
+This sets the web server IP.
+<br>
+(example - 192.168.1.100, 127.0.0.1, etc)
+<br>
+`
+WebServerIP = 127.0.0.1
+`
+<br>
+
+This sets the port of the web server for the main web interface page.
+<br>
+(example - 7000)
+<br>
+`
+WebPagePort = 7000
+`
+<br>
+
+This sets the port of the web socket on the web interface providing live data.
+<br>
+(example - 7001)
+<br>
+`
+WebSocketPort = 7001
+`
+<br>
+
 ### [Media Directories] (REQUIRED)
 Temporary media directory to store youtube thumbnails and other images content. This directory is cleared when the bot exits
 <br>
