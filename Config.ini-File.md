@@ -247,6 +247,13 @@ CanvasBGColor = black
 `
 <br>
 
+Determines the default background color of images in the UI canvas.
+<br>
+`
+CanvasImageBGColor = black
+`
+<br>
+
 Determines the default canvas alignment using html alignment tags
 <br>
 (example: center/left/right)
@@ -267,6 +274,13 @@ Determines the default canvas text color
 <br>
 `
 CanvasTextColor = white
+`
+<br>
+
+Determines the default font family for all PGUI content (can use all fonts supported by Qt5)
+<br>
+`
+DefaultFont = Calibri
 `
 <br>
 
