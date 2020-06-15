@@ -1,3 +1,7 @@
+### Server Configuration
+- Please make sure your murmur server supports sending text messages of over 90000 characters. (Configurable in your murmur.ini file)
+
+
 ## Quick Start - 5 Steps
 0. <b>Install the required dependencies and python version.</b>
     - Download and install python 3.7+
