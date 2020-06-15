@@ -54,5 +54,9 @@ https://github.com/videolan/vlc/blob/master/share/lua/playlist/youtube.lua
 ### I'm encountering weird alias/privilege errors after updating recently, what's wrong?
 - There might be a mismatch between the current version of JJMumbleBot and an older version which may require you to regenerate your internal database. This can be done easily by deleting the `jjmumblebot.db` file in your `JJMumbleBot/cfg` directory and letting the bot automatically regenerate the database on startup.
 
+### How do I backup the internal database?
+- The internal database is backed up automatically to the JJMumbleBot/cfg/backups folder everytime the bot is launched. The file name is created with a date-stamp.
+- Alternatively, you can manually back up your internal database however you like.
+
 ### I'm receiving logging errors in the console, but the bot is still functional?
 - I've noticed that sometimes the logging module in python tends to corrupt during runtime. This is almost always fixed by simply restarting the bot.
