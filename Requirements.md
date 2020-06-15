@@ -12,6 +12,11 @@
 <li><a href="https://github.com/ytdl-org/youtube-dl#installation">youtube-dl</a></li>
 <li><a href="https://pypi.org/project/Pillow/">pillow</a></li>
 </ul>
+<ul><b> Additional Dependencies (Required if the Web Interface is enabled)</b></br>
+<li><a href="https://pypi.org/project/websockets/">websockets</a></li>
+<li><a href="https://pypi.org/project/Flask/">Flask</a></li>
+<li><a href="https://pypi.org/project/gevent/">gevent</a></li>
+</ul>
 <b>Note: Some third-party plugins may require additional dependencies</b><br>
 <b>Note: This information is valid for v3.0+</b>
 
