@@ -34,3 +34,8 @@ This plugin allows users to search for youtube songs and play it in the channel.
 <b> Use the !playlist command to add an entire playlist to the queue: </b> <br>
 - !playlist playlist_link  (adds youtube playlist to the queue) <br>
 Note: Playlists must be unlisted or public. Private playlists are not allowed.<br>
+
+<h3>Encountering errors?</h3>
+- First check the FAQ to see if you encounter any of the issues mentioned there:
+https://github.com/DuckBoss/JJMumbleBot/wiki/F.A.Q.
+- If your issue isn't in the FAQ, post an issue report.
