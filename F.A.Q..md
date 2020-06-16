@@ -22,6 +22,11 @@
 https://github.com/videolan/vlc/blob/master/share/lua/playlist/youtube.lua
 - Youtube is constantly changing their infrastructures, and some videos just won't work unfortunately.
 
+### The youtube plugin stopped was working, but it has stopped working for some reason.
+- Youtube is constantly changing their infrastructures for video/metadata extraction and sometimes the thumbnails stop working, or the video stops working. This can be resolved in 2 ways:
+    - Update the VLC youtube.lua file which can be found here: https://github.com/videolan/vlc/blob/master/share/lua/playlist/youtube.lua
+    - Update the youtube-dl python package (sometimes it may take 1-3 days for the package to be updated to fix youtube issues)
+
 ### My bot can't make channels, what's wrong?
  - If the !make command isn't working, make sure that the bot has higher user privileges in your murmur server by registering the bot.
  - The bot can self-register if the option is enabled in the config.ini file.
