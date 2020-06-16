@@ -9,7 +9,7 @@
 <li><a href="https://pypi.org/project/beautifulsoup4/">beautifulsoup4</a></li>
 <li><a href="https://pypi.org/project/psutil/">psutil</a></li>
 <li><a href="https://pypi.org/project/requests/">requests</a></li>
-<li><a href="https://github.com/ytdl-org/youtube-dl#installation">youtube-dl</a></li>
+<li><a href="https://github.com/ytdl-org/youtube-dl#installation">youtube-dl</a> (This is updated often, so the requirements.txt might be outdated</li>
 <li><a href="https://pypi.org/project/Pillow/">pillow</a></li>
 </ul>
 <ul><b> Additional Dependencies (Required if the Web Interface is enabled)</b></br>
