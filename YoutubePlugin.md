@@ -37,5 +37,5 @@ Note: Playlists must be unlisted or public. Private playlists are not allowed.<b
 
 <h3>Encountering errors?</h3>
 - First check the FAQ to see if you encounter any of the issues mentioned there:
-<a href="https://github.com/DuckBoss/JJMumbleBot/wiki/F.A.Q.">https://github.com/DuckBoss/JJMumbleBot/wiki/F.A.Q.</a>
+<a href="https://github.com/DuckBoss/JJMumbleBot/wiki/F.A.Q.">https://github.com/DuckBoss/JJMumbleBot/wiki/F.A.Q.</a><br>
 - If your issue isn't in the FAQ, post an issue report.
