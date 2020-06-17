@@ -15,6 +15,9 @@
 ### I don't need all these plugins, can I pick and choose?
 - YES! Apart from the bot_commands and core_commands plugins in the core plugins folder, you can do whatever you like. All extension plugins are completely optional and can be removed if needed.
 
+### Can I disable plugins without removing them?
+- You can disable plugins by listing the plugin name within your config.ini file in the "DisabledPlugins" field. This will tell the bot not to initialize them so they won't be used.
+
 ### The youtube plugin keeps giving me errors about extracting information
 - Update the youtube_dl dependency to the newest available release.
 - Youtube frequently changes their meta information which means that youtube_dl has to update to account for these changes. They usually update within a day or two.
