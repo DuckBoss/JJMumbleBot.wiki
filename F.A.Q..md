@@ -12,6 +12,9 @@
 - Make sure you're running the latest python 3 version.
 - If the previous suggestions doesn't solve your problem, please post an issue here: <a href="https://github.com/DuckBoss/JJMumbleBot/issues">Issue Reports</a>
 
+### I don't need all these plugins, can I pick and choose?
+- YES! Apart from the bot_commands and core_commands plugins in the core plugins folder, you can do whatever you like. All extension plugins are completely optional and can be removed if needed.
+
 ### The youtube plugin keeps giving me errors about extracting information
 - Update the youtube_dl dependency to the newest available release.
 - Youtube frequently changes their meta information which means that youtube_dl has to update to account for these changes. They usually update within a day or two.
