@@ -12,6 +12,7 @@
         - `pip install -r requirements.txt`
         - <b>Note: You must have libopus installed and installation varies by operating system.</b>
 1. <b>Generate a .pem certificate and place it in the bot's root directory.</b>
+    - You can skip this step if your server won't be using a certificate.
     - A certificate may be generated through the mumble client's certificate wizard, or by using the OpenSSL library like 
       so: 
       ```
