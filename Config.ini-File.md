@@ -117,6 +117,15 @@ WebSocketPort = 7001
 `
 <br>
 
+This sets the the tick rate of the web interface loop. [Recommended 0.1 - 2]
+<br>
+(example - 1)
+<br>
+`
+WebTickRate = 1
+`
+<br>
+
 ### [Media Directories] (REQUIRED)
 Temporary media directory to store youtube thumbnails and other images content. This directory is cleared when the bot exits
 <br>
