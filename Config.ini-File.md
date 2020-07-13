@@ -197,6 +197,13 @@ AllowedRootChannelsForTempChannels = ["Root"]
 <br>
 
 ### [Main Settings] (OPTIONAL)
+Enable automatic internal database backups by checking the box, or disable by unchecking it.
+<br>
+`
+EnableDatabaseBackup = True
+`
+<br>
+
 Enable stereo output by setting this to True, or disable by setting it to False.
 <br>
 `
