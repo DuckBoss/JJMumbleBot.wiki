@@ -8,7 +8,6 @@ This is a fun little plugin that plays 'wav' files in the channel. It's primary 
 <b>!sbloop 'file_name'</b>: Plays a locally saved wav file, but endlessly loops until it is stopped.<br>
 <b>!sbseek 'seconds'</b>: Skips the current track by the given amount of seconds.<br>
 <b>!sbrandom</b>: Plays a random sound clip from the list of available clips.<br>
-<b>!sbvolume '0..1'</b>: Sets the sound board audio volume.<br>
 <b>!sblist/!sbl</b>: Displays all the available sound board tracks in private messages.<br>
 <b>!sblist_echo/!sble</b>: Displays all the available sound board tracks in the channel chat.<br>
 <b>!sbplaying</b>: Displays the current sound board track and the duration of the clip.<br>
