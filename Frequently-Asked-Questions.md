@@ -13,7 +13,7 @@
 - If the previous suggestions doesn't solve your problem, please post an issue here: <a href="https://github.com/DuckBoss/JJMumbleBot/issues">Issue Reports</a>
 
 ### I don't need all these plugins, can I pick and choose?
-- YES! Apart from the bot_commands and core_commands plugins in the core plugins folder, you can do whatever you like. All extension plugins are completely optional and can be removed if needed.
+- YES! Apart from the plugins in the core plugins folder, you can do whatever you like. All extension plugins are completely optional and can be removed if needed.
 
 ### Can I disable plugins without removing them?
 - You can disable plugins by listing the plugin name within your config.ini file in the "DisabledPlugins" field. This will tell the bot not to initialize them so they won't be used.
