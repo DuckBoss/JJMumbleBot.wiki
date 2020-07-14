@@ -1,7 +1,7 @@
 ## Table of Contents
 * [Requirements](https://github.com/DuckBoss/JJMumbleBot/wiki/Requirements)
 * [Features List](https://github.com/DuckBoss/JJMumbleBot/wiki/Features)
-* [F.A.Q](https://github.com/DuckBoss/JJMumbleBot/wiki/F.A.Q.)
+* [F.A.Q](https://github.com/DuckBoss/JJMumbleBot/wiki/Frequently-Asked-Questions)
 * [Quick Start Guide](https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start)
     - [Commands](https://github.com/DuckBoss/JJMumbleBot/wiki/Commands)
     - [Aliases](https://github.com/DuckBoss/JJMumbleBot/wiki/Aliases)
