@@ -18,6 +18,10 @@
 ### Can I disable plugins without removing them?
 - You can disable plugins by listing the plugin name within your config.ini file in the "DisabledPlugins" field. This will tell the bot not to initialize them so they won't be used.
 
+### My media directories are created but the files can't be accessed?
+- Please check that the media directories use only absolute paths in the `config.ini` file.<br>
+(This should fix issues where plugins can download files but not play/access them)
+
 ### The youtube plugin keeps giving me errors about extracting information
 - Update the youtube_dl dependency to the newest available release.
 - Youtube frequently changes their meta information which means that youtube_dl has to update to account for these changes. They usually update within a day or two.
