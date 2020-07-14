@@ -5,6 +5,11 @@ This is a built-in core plugin that follows the plugin template system.
 <b>!echo 'message/image'</b>: Echoes a message/image in the chat.<br>
 <b>!log 'message'</b>: Manually logs a message by an administrator.<br>
 <b>!plugins</b>: Displays a list of all the active plugins.<br>
+<b>!volume/!v '0..1'</b>: Sets the bot audio volume.<br>
+<b>!duckaudio</b>: Toggles the bot audio ducking feature.<br>
+<b>!duckvolume '0..1'</b>: Sets the bot ducking audio volume.<br>
+<b>!duckthreshold '0..1'</b>: Sets the bot ducking audio threshold.<br>
+<b>!duckdelay '0..1'</b>: Sets the bot ducking audio delay before changing the volume back to the regular level.<br>
 <b>!make 'channel_name'</b>: Creates a channel with the given name.<br>
 <b>!move 'channel_name'</b>: Moves to an existing channel with the given name.<br>
 <b>!move default/Default</b>: Moves the bot to the default channel stated in the config.ini file.<br>
