@@ -1,7 +1,7 @@
 ## Welcome to the JJMumbleBot wiki!
 
 <p>
-This wiki has been updated for v3.1+, but is constantly being updated. Please note that the wiki is updated changes in the master branch, so there may be additional information that is not featured in a release build.
+This wiki has been updated for v3.1+, but is constantly being updated. Please note that the wiki is updated with changes in the master branch, so there may be additional information that is not featured in a release build.
 
 
 ### Quick Links: 
