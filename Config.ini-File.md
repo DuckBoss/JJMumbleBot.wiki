@@ -1,8 +1,9 @@
 ### Setting up your Config.ini File
 #### Manual Method
 1) Copy the `config_template.ini` file from your `JJMumbleBot/cfg/templates/` directory to your `JJMumbleBot/cfg` folder.
-2) Follow the instructions in the individual sections of the config below to setup your own `config.ini` file.
-<b>Note: Don't use quotations in any text elements in the `config.ini` file</b>
+2) Follow the instructions in the individual sections of the config below to setup your own `config.ini` file.<br>
+<b>Note: Don't use quotations in any text elements in the `config.ini` file</b><br>
+<b>Note: Use absolute paths for all directories/paths in the `config.ini` file</b>
 #### Web Interface Method
 1) Visit this link: <a href="https://duckboss.github.io/JJMumbleBot/pages/qsu.html">Quick Setup Utility - Web Interface for Config.ini File Creation</a>
 2) Fill in all the required fields, and click the "Download Config.ini File" button to generate the `config.ini` file for the bot.
