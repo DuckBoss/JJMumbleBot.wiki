@@ -6,7 +6,6 @@ Full voice list can be found here: <a href="https://docs.aws.amazon.com/polly/la
 
 <h3>Usage:</h3>
 <b>!tts 'voice_name' 'message'/!tts 'message'</b>: Plays a message with text to speech with a given voice.<br>
-<b>!ttsvolume '0..1'</b>: Sets the text to speech audio volume.<br>
 <b>!ttslist</b>: Displays all the available text to speech tracks in private messages.<br>
 <b>!ttsvoices</b>: Displays all the available text to speech voices.<br>
 <b>!ttslist_echo</b>: Displays all the available text to speech tracks in the channel chat.<br>
