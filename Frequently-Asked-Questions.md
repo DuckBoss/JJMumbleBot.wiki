@@ -12,6 +12,11 @@
 - Make sure you're running the latest python 3 version.
 - If the previous suggestions doesn't solve your problem, please post an issue here: <a href="https://github.com/DuckBoss/JJMumbleBot/issues">Issue Reports</a>
 
+### The commands aren't working on the web interface, what's wrong?
+- The web interface (if enabled in your `config.ini` file) must have the bot itself as a high-privileged user in the user privileges.
+- To add the bot to the user privileges, use the !addprivileges command: `!addprivileges MyBotName 5` (This sets the bot at an equal privilege level as the owner)
+- If the bot is already in the user privileges, use the !setprivileges command: `!setprivileges MyBotName 5` (This sets the bot at an equal privilege level as the owner)
+
 ### I don't need all these plugins, can I pick and choose?
 - YES! Apart from the plugins in the core plugins folder, you can do whatever you like. All extension plugins are completely optional and can be removed if needed.
 
