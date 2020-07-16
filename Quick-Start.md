@@ -29,7 +29,7 @@
         - <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Config.ini-File">Config.ini Setup Page</a>
     - Optional setup using web interface:
         - <b>For Release Versions:</b><br><a href="https://duckboss.github.io/JJMumbleBot/pages/qsu.html">Quick Setup Utility - Web Interface For Config.ini File</a>
-        - <b>For Master/Development Versions:</b><br><a href="https://duckboss.github.io/JJMumbleBot/pages/qsu_master.html">Quick Setup Utility - Web Interface For Config.ini File (MASTER BRANCH)</a>
+        - <b>For Master/Development Versions:</b><br><a href="https://duckboss.github.io/JJMumbleBot/pages/qsu_master.html">Quick Setup Utility - Web Interface For Config.ini File (MASTER BRANCH)</a><br>
 <b>NOTE: Add your bot's name to the user privileges with high privileges to send commands from the web interface</b>
 3. <b>Setup your global_aliases.csv file</b>
     - Copy the `aliases_template.csv` file from the `JJMumbleBot/cfg/templates/` directory into the `JJMumbleBot/cfg/` directory and rename it to `global_aliases.csv`
