@@ -84,7 +84,7 @@ DefaultComment =
 <br>
 
 ### [Web Interface] (OPTIONAL)
-To enable the web interface for the bot, check the box. Uncheck it to disable.
+To enable the web interface for the bot, set it to true.
 <br>
 `
 EnableWebInterface = true
