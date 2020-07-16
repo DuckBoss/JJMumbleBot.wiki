@@ -3,8 +3,8 @@
 
 ### Web Interface
 - The web interface (if enabled in your `config.ini` file) must have the bot itself as a high-privileged user in the user privileges.
-- To add the bot to the user privileges, use the !addprivileges command: `!addprivileges DuckBot 5` (This sets the bot at an equal privilege level as the owner)
-- If the bot is already in the user privileges, use the !setprivileges command: `!setprivileges DuckBot 5` (This sets the bot at an equal privilege level as the owner)
+- To add the bot to the user privileges, use the !addprivileges command: `!addprivileges MyBotName 5` (This sets the bot at an equal privilege level as the owner)
+- If the bot is already in the user privileges, use the !setprivileges command: `!setprivileges MyBotName 5` (This sets the bot at an equal privilege level as the owner)
 
 ## Quick Start - 5 Steps
 0. <b>Install the required dependencies and python version.</b>
