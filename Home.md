@@ -9,6 +9,7 @@ This wiki has been updated for v4.0+, but is constantly being updated. Please no
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Requirements">Requirements</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start">Quick Start</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Features">Feature List</a></b> <br>
+<b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Command-Line-Arguments">Launch Parameters</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Config.ini-File">Config.ini File</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Frequently-Asked-Questions">F.A.Q.</a></b> <br>
 <b><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Commands">Commands</a></b> <br>
