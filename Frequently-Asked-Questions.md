@@ -12,6 +12,10 @@
 - Make sure you're running the latest python 3 version.
 - If the previous suggestions doesn't solve your problem, please post an issue here: <a href="https://github.com/DuckBoss/JJMumbleBot/issues">Issue Reports</a>
 
+### How do I check what commands are available?
+- Message the `!help` command to the bot for it to display a list of available plugins and commands for individual plugins.
+- Alternatively, Check the plugins in the wiki for an extensive list of commands.
+
 ### The commands aren't working on the web interface, what's wrong?
 - The web interface (if enabled in your `config.ini` file) must have the bot itself as a high-privileged user in the user privileges.
 - To add the bot to the user privileges, use the !addprivileges command: `!addprivileges MyBotName 5` (This sets the bot at an equal privilege level as the owner)
