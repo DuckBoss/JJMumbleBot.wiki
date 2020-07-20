@@ -1,4 +1,4 @@
-## Command Line Arguments
+## Launch Parameters
 JJMumbleBot comes with a couple command line arguments that is helpful for debugging, or running in server environments.
 Use the `-h` launch parameter to get a full list of the available arguments.
 
