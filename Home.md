@@ -1,5 +1,6 @@
 ## Welcome to the JJMumbleBot wiki!
 
+### THE WIKI IS BEING UPDATED FOR V4.0.0 RELEASE.
 <p>
 This wiki has been updated for v4.0+, but is constantly being updated. Please note that the wiki is updated with new releases, so there may be additional features/changes in the master branch which is not reflected in the wiki.
 
