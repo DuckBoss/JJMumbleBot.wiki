@@ -3,6 +3,7 @@
 * [Features List](https://github.com/DuckBoss/JJMumbleBot/wiki/Features)
 * [F.A.Q](https://github.com/DuckBoss/JJMumbleBot/wiki/Frequently-Asked-Questions)
 * [Quick Start Guide](https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start)
+    - [Launch Parameters](https://github.com/DuckBoss/JJMumbleBot/wiki/Command-Line-Arguments)
     - [Commands](https://github.com/DuckBoss/JJMumbleBot/wiki/Commands)
     - [Aliases](https://github.com/DuckBoss/JJMumbleBot/wiki/Aliases)
     - [User Privileges](https://github.com/DuckBoss/JJMumbleBot/wiki/User-Privileges)
