@@ -26,7 +26,6 @@
 
 ```
 [Connection Settings]
-
 ServerIP = SERVER_IP
 UserID = USERNAME
 ServerPassword = PASSWORD
@@ -47,6 +46,7 @@ DefaultComment = Hello! I am JJMumbleBot!
 - **WebTickRate**: This sets the tick rate of the loop that sends data to the web interface.
 
 ```
+[Web Interface]
 EnableWebInterface = True
 WebServerIP = 127.0.0.1
 WebPagePort = 7000
@@ -70,6 +70,7 @@ WebTickRate = 1
 - **PermanentMediaDirectory**: Permanent media directory to store sound board clips, and other media that won't be deleted when the bot exits.
 
 ```
+[Media Settings]
 VLCPath = vlc
 VLCStereoAudio = True
 VLCRunQuiet = True
@@ -86,55 +87,30 @@ PermanentMediaDirectory = PERM_MEDIA_DIR_PATH
 ```
 
 ### [Logging] (REQUIRED)
-To enable logging for the bot, set this to true. Set it to false to disable.
-<br>
-`
+- **EnableLogging**:  Enable Logging Flag
+- **MaxLogs**: Maximum Log Limit
+- **HideMessageLogging**: Enable/Disable channel message logging (Enabling it will hide message logs to: Message Received: [User -> #####])
+- **LogDirectory**: Path to the logs directory. All bot logs will be stored in this directory.
+
+```
+[Logging]
 EnableLogging = true
-`
-<br>
-
-This sets the maximum number of logs the bot can have at a time before it overwrites the oldest one.
-<br>
-`
 MaxLogs = 20
-`
-<br>
-
-This is the path to directory where logs are stored. All bot logs will be stored in this directory.
-<br>
-(example - my/path/to/logs)
-<br>
-`
+HideMessageLogging = True
 LogDirectory = LOGS_DIR_PATH
-`
-<br>
+```
 
 ### [Plugin Settings] (OPTIONAL)
-Disables plugins that are included in this list for regular operation. You can leave the list empty.
-<br>
-(example: DisabledPlugins = ["youtube", "sound_board"])
-<br>
-`
+- **DisabledPlugins**: Disables plugins that are included in this list for regular operation.
+- **SafeModePlugins**: Plugins to use during safe mode operation.
+- **AllowedRootChannelsForTempChannels**: Root channels in which the creation of temporary channels are allowed.
+
+```
+[Plugin Settings]
 DisabledPlugins = []
-`
-<br>
-
-The list of plugins that are available during safe-mode operation of the bot.
-(example: SafeModePlugins = ["core_commands", "bot_commands", "auto-updater"])
-<br>
-`
 SafeModePlugins = ["core_commands", "bot_commands"]
-`
-<br>
-
-The root channels in which the creation of temporary channels are allowed. Change this list to include the channels in your server that you allow the bot to create temporary channels in.
-<br>
-(example: AllowedRootChannelsForTempChannels = ["Root", "MyChannel", "MyChannel2"]
-<br>
-`
 AllowedRootChannelsForTempChannels = ["Root"]
-`
-<br>
+```
 
 ### [Main Settings] (OPTIONAL)
 Enable automatic internal database backups by checking the box, or disable by unchecking it.
