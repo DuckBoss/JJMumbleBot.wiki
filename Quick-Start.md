@@ -1,5 +1,6 @@
 ### Server Configuration
 - Please make sure your murmur server supports sending text messages of over 90000 characters. (Configurable in your murmur.ini file)
+    - Although the actual character usage won't be that high, it's better to leave some buffer room for plugins.
 
 ### Web Interface
 - The web interface (if enabled in your `config.ini` file) must have the bot itself as a high-privileged user in the user privileges.
@@ -9,7 +10,7 @@
 ## Quick Start - 5 Steps
 0. <b>Install the required dependencies and python version.</b>
     - Download and install python 3.7+
-        - Linux: `sudo apt-get install python3.7`
+        - Linux: Depends on the distribution.
         - Mac OSX: <a href="https://www.python.org/downloads/mac-osx/">Mac OSX Python Downloads</a>
         - Windows: <a href="https://www.python.org/downloads/windows/">Windows Python Downloads</a>
     - Install project dependencies
