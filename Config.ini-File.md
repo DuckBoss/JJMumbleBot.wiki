@@ -25,6 +25,8 @@
 - **DefaultComment**: Custom bot comments that are shown when users view the bot's comment. This can be left blank.
 
 ```
+[Connection Settings]
+
 ServerIP = SERVER_IP
 UserID = USERNAME
 ServerPassword = PASSWORD
