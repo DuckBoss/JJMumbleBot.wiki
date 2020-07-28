@@ -54,24 +54,36 @@ WebSocketPort = 7001
 WebTickRate = 1
 ```
 
-### [Media Directories] (REQUIRED)
-Temporary media directory to store youtube thumbnails and other images content. This directory is cleared when the bot exits
-<br>
-(example - path/to/temp_media_dir)
-<br>
-`
-TemporaryMediaDirectory = TEMP_MEDIA_DIR_PATH
-`
-<br>
+### [Media Settings] (REQUIRED)
+- **VLCPath**: VLC location
+- **VLCStereoAudio**: Enable/Disable Stereo Audio
+- **VLCRunQuiet**: Enable/Disable VLC Console Messages
+- **VLCDefaultVolume**: The default volume when the bot starts (default=0.3)
+- **VLCAudioDuck**: Enable Audio Ducking (off by default, use !duckaudio to toggle on and off)
+- **VLCDuckingVolume**: The default audio ducking volume (How low the volume will drop down when ducking) (default=0.05)
+- **VLCDuckingThreshold**: The default threshold before audio is ducked (default=2500.0)
+- **VLCDuckingDelay**: The default delay before the audio ducking reacts to user voices (default=1.0)
+- **VLCMaxQueueLength**: The default maximum queue length for the audio interface (default=50)
+- **YoutubeDLProxyURL**: Optional Proxy URL - If you want to use a proxy server to use the youtube-dl library, fill this out
+- **YoutubeDLCookieFile**: Optionally use a cookies.txt file for the youtube-dl library (useful to deal with rate limits).
+- **TemporaryMediaDirectory**: Temporary images directory to store youtube thumbnails and other images content. This directory is cleared when the bot exits.
+- **PermanentMediaDirectory**: Permanent media directory to store sound board clips, and other media that won't be deleted when the bot exits.
 
-Permanent media directory to store sound board clips, and other media that won't be deleted when the bot exits
-<br>
-(example - path/to/perm_media_dir)
-<br>
-`
+```
+VLCPath = vlc
+VLCStereoAudio = True
+VLCRunQuiet = True
+VLCDefaultVolume = 0.3
+VLCAudioDuck = False
+VLCDuckingVolume: 0.05
+VLCDuckingThreshold: 2500.0
+VLCDuckingDelay: 1.0
+VLCMaxQueueLength = 50
+YoutubeDLProxyURL =
+YoutubeDLCookieFile =
+TemporaryMediaDirectory = TEMP_MEDIA_DIR_PATH
 PermanentMediaDirectory = PERM_MEDIA_DIR_PATH
-`
-<br>
+```
 
 ### [Logging] (REQUIRED)
 To enable logging for the bot, set this to true. Set it to false to disable.
