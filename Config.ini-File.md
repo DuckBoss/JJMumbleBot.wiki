@@ -12,76 +12,30 @@
 
 
 ### [Connection Settings] (REQUIRED)
-Enter your server ip here, don't use quotations.
-<br>
-(example - 127.0.0.1)
-<br>
-`
+
+- **ServerIP**: Enter your server IP here.
+- **UserID**: Enter your bot username here, If the bot is registered with a certificate, the name must match the name in the certificate.
+- **ServerPassword**: Enter the server password here.
+- **ServerPort**: Enter the server port number here.
+- **UserCertification**: Enter the file path to your certificate. If your server doesn't require a certificate, leave this blank.
+- **AutoReconnect**: Enable/Disable Auto-Reconnect to the server if connection is lost.
+- **DefaultChannel**: The default channel the bot joins when it connects to the server
+- **DefaultSuperUser**: Enter the bot owner's display name here. The bot must have at least 1 super user to be able to control all bot commands.
+- **SelfRegister**: Allows the bot to attempt to self-register to the server.
+- **DefaultComment**: Custom bot comments that are shown when users view the bot's comment. This can be left blank.
+
+```
 ServerIP = SERVER_IP
-`
-<br>
-
-Enter your bot username here, If the bot is registered with a certificate, the name must match the name in the certificate.<br>
-(example - JJMumbleBot)
-<br>
-`
 UserID = USERNAME
-`
-<br>
-
-Enter the server password here to authenticate the bot.
-<br>
-(example - MyServerPassword123)
-<br>
-`
 ServerPassword = PASSWORD
-`
-<br>
-
-Enter the server port number here so the bot can connect to the server.
-<br>
-(example - 68734)
-<br>
-`
 ServerPort = PORT_NUMBER
-`
-<br>
-
-Enter the file path to your certificate. If your server doesn't require a certificate, leave this blank.
-<br>
-(example - /my/path/to/cert.pem)
-<br>
-`
 UserCertification = CERT_FILE_PATH
-`
-<br>
-
-Specify the default channel the bot should join when it connects to the server.
-<br>
-(example - Root)
-<br>
-`
+AutoReconnect = False
 DefaultChannel = DEFAULT_CHANNEL_NAME
-`
-<br>
-
-Enter the bot owner's display name here. The bot must have at least 1 super user to be able to control all bot commands.
-<br>
-(example - SuperUserJason)
-<br>
-`
 DefaultSuperUser = DEFAULT_SUPER_USER_NAME
-`
-<br>
-
-The default comment associated with the bot that is shown to users when they view the bot's comment. This can be left blank.
-<br>
-(example - This is JJMumbleBot!)
-<br>
-`
-DefaultComment = 
-`
-<br>
+SelfRegister = true
+DefaultComment = Hello! I am JJMumbleBot!
+```
 
 ### [Web Interface] (OPTIONAL)
 To enable the web interface for the bot, set it to true.
