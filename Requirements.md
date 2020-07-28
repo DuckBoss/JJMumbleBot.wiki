@@ -22,7 +22,7 @@
 
  ### Dependency Installation
 - Download and install python 3.7+
-    - Linux: `sudo apt-get install python3.7`
+    - Linux: Depends on the distribution.
     - Mac OSX: <a href="https://www.python.org/downloads/mac-osx/">Mac OSX Python Downloads</a>
     - Windows: <a href="https://www.python.org/downloads/windows/">Windows Python Downloads</a>
 - Install project dependencies
