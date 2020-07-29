@@ -14,7 +14,7 @@
 
 ### Custom Command Tokens:
 <b>You can also change the command token to any single character in your <i>config.ini</i> file.<br>
-For example, you can change the token to '~' so your commands will look like this:</b><br>
+For example, you can change the token to '~' or '/' so your commands will look like this:</b><br>
 `~help` --> This command shows help commands.<br>
 `/version` --> This command shows the current bot version.<br>
 
