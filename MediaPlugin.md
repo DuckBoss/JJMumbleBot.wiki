@@ -3,22 +3,11 @@ This is a built-in extension plugin that follows the plugin template system. <br
 This plugin allows users to search for youtube songs and play it in the channel. It has a built in queuing system so it can play multiple songs in order.
 
 <h3>Usage:</h3>
-<b>!youtube/!yt 'search_term'</b>: Searches youtube for a song/video.<br>
-<b>!play/!p 'item_number' 'item_count'(optional)</b>: Plays the selected song from youtube.<br>
-<b>!autoplay</b>: Toggles the youtube queue autoplay functionality.<br>
-<b>!seek 'seconds'</b>: Skips ahead in the track by the given amount of seconds.<br>
-<b>!loop</b>: Toggles the youtube queue to loop songs until they are skipped/stopped.<br>
-<b>!link 'youtube_link'</b>: Adds the given youtube link to the queue.<br>
-<b>!linkfront 'youtube_link'</b>: Priority inserts the given link to the front of the queue.<br>
-<b>!stop</b>: Stops the currently playing track and clears the queue.<br>
-<b>!shuffle</b>: Shuffles all the tracks in the queue.<br>
-<b>!replay/!rp</b>: Replays the last played audio track.<br>
-<b>!next/!skip</b>: Goes to the next song in the queue.<br>
-<b>!skipto 'number'</b>: Skips ahead in the queue by the provided number.<br>
-<b>!removetrack 'number'</b>: Removes the track in the queue by the provided number.<br>
-<b>!queue/!q</b>: Displays the youtube queue.<br>
-<b>!song</b>: Shows currently playing track.<br>
-<b>!clear</b>: Clears the current youtube queue.
+<b>!ytsearch 'search_term'</b>: Searches youtube for a song/video.<br>
+<b>!ytplaylist 'playlist_url'</b>: Adds the given youtube playlist to the queue.<br>
+<b>!ytplay 'item_number' 'item_count'(optional)</b>: Plays the selected song from youtube.<br>
+<b>!link 'link_url'</b>: Adds the given youtube/soundcloud link to the queue.<br>
+<b>!linkfront 'link_url'</b>: Priority inserts the given link to the front of the queue.<br>
 
 <h3> Quick Start: </h3>
 <h4> Option 1: Search youtube and choose a video</h4>
