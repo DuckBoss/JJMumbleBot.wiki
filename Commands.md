@@ -1,7 +1,7 @@
 ## Entering Bot Commands:
 
 <b>Users can enter commands to the bot by typing the Command Token before a command like so:</b><br>
-`!plugins` --> This command shows the list of available plugins.<br>
+`!help` --> This command shows the list of available plugin help content.<br>
 `!help 'plugin_name'` --> This command shows help commands for individual plugins.<br>
 `!version` --> This command shows the current bot version.<br>
 <b>Please note that commands are CASE-SENSITIVE</b><br>
@@ -9,7 +9,7 @@
 ### Multi-Commands:
 <b>There is also support for multi-command inputs which allows you to input multiple commands in a single line like so:</b><br>
 `!version ; !about ; !echo test` --> This multi-command calls the !version, !about, and !echo commands.<br>
-`!yt songname ; !p 1` --> This multi-command searches youtube for a song and play the first result.<br>
+`!ytsearch songname ; !p 1` --> This multi-command searches youtube for a song and play the first result.<br>
 <b>You can set the multi-command limit (commands per input) in the config.ini</b>
 
 ### Custom Command Tokens:
