@@ -8,6 +8,8 @@ Use the `-h` launch parameter to get a full list of the available arguments.
 
 <br>
 
+#### All launch parameters:
+
 ```
 python JJMumbleBot/ -h
 ```
