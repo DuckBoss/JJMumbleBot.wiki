@@ -30,7 +30,7 @@ python JJMumbleBot/ -ip <serverip> -port <serverport>
     - You can skip this step if your server won't be using a certificate.
     - A .p12 certificate may be generated through the mumble client's certificate wizard and converted to .pem:
       ``` 
-      openssl pkcs12 -in jjmumblebot.p12 -out jjmumblebot.pem -clcerts -nokeys for the cert file and
+      openssl pkcs12 -in jjmumblebot.p12 -out jjmumblebot.pem -clcerts -nokeys
       ```
     - Alternatively, a certificate can be generated using OpenSSL:
       ```
