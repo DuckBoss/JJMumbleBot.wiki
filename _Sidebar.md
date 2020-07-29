@@ -14,7 +14,7 @@
             - [Whisper Plugin](https://github.com/DuckBoss/JJMumbleBot/wiki/WhisperPlugin)
             - [Auto-Updater Plugin](https://github.com/DuckBoss/JJMumbleBot/wiki/AutoUpdaterPlugin)
         - Extension Plugins
-            - [Youtube Plugin](https://github.com/DuckBoss/JJMumbleBot/wiki/YoutubePlugin)
+            - [Media Plugin](https://github.com/DuckBoss/JJMumbleBot/wiki/MediaPlugin)
             - [Sound Board Plugin](https://github.com/DuckBoss/JJMumbleBot/wiki/SoundBoardPlugin)
             - [Images Plugin](https://github.com/DuckBoss/JJMumbleBot/wiki/ImagesPlugin)
             - [Text-To-Speech Plugin](https://github.com/DuckBoss/JJMumbleBot/wiki/TextToSpeechPlugin)
