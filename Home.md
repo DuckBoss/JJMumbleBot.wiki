@@ -33,7 +33,7 @@ This wiki has been updated for v4.0+, but is constantly being updated. Please no
 
 #### Extension Plugins
 <ul>
-<li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/YoutubePlugin">Youtube Plugin</a></li>
+<li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/MediaPlugin">Media Plugin</a></li>
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/SoundBoardPlugin">Sound Board Plugin</a></li>
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/TextToSpeechPlugin">Text-To-Speech Plugin</a></li>
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/ImagesPlugin">Images Plugin</a></li>
