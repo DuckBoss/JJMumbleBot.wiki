@@ -1,4 +1,4 @@
-<h2>Youtube Plugin</h2>
+<h2>Media Plugin</h2>
 This is a built-in extension plugin that follows the plugin template system. <br>
 This plugin allows users to search for youtube songs and play it in the channel. It has a built in queuing system so it can play multiple songs in order.
 
