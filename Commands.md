@@ -37,7 +37,7 @@ For example, you can change the token to '~' or '/' so your commands will look l
 `!pguistresstest` --> Conducts a stress test of the PGUI system in the channel chat. Uses a default of 5 lines.<br>
 `!pguistresstest 'num_of_lines'` --> Conducts a stress test of the PGUI system in the channel chat. Optionally set the number of lines to control the size of the test.<br>
 `!resetcomment` --> Resets the bot's user comment to the default text.<br>
-`!help --> Displays all the plugins available with help content.<br>
+`!help` --> Displays all the plugins available with help content.<br>
 `!help 'plugin_name` --> Displays all the commands available for the given plugin.<br>
 `!setalias 'alias_name' 'command'|'command'|...` --> Registers an alias for single/multi-commands.<br>
 `!aliases` --> Echoes a list of all registered aliases in the channel chat.<br>
