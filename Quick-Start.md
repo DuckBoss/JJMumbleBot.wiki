@@ -7,6 +7,16 @@
 - To add the bot to the user privileges, use the !addprivileges command: `!addprivileges MyBotName 5` (This sets the bot at an equal privilege level as the owner)
 - If the bot is already in the user privileges, use the !setprivileges command: `!setprivileges MyBotName 5` (This sets the bot at an equal privilege level as the owner)
 
+### Already configured the bot? Here's how to start it
+- Use the `-ip` launch parameter to specify the server ip.
+- Use the `-port` launch parameter to specify the server port.
+- Optionally, use the `-pass` launch parameter to specify the server password (if it has one).
+- <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Command-Line-Arguments">Full command line arguments list</a>
+```
+python JJMumbleBot/ -ip <serverip> -port <serverport>
+```
+
+
 ## Quick Start - 5 Steps
 0. <b>Install the required dependencies and python version.</b>
     - Download and install python 3.7+
