@@ -8,7 +8,7 @@ If you want to update the bot to the latest version and you already have a previ
 <li>Back up your global_aliases.csv file if you have custom aliases registered</li>
 <li>(Optional) Back up any custom plugins</li>
 <li>(Optional) Back up any stored permanent media if it is stored in the root directory (this is customizable in the config.ini)</li>
-<li>Download the latest version of the bot and use your previous config.ini, jjmumblebot.db and global_aliases.csv</li>
+<li>Download the latest version of the bot and use your previous config.ini, jjmumblebot.db and global_aliases.csv (unless otherwise specified)</li>
 <li>Update custom plugins to work with any possible changes in the latest update</li>
 <li>Update your config.ini file as required (you can use the config_template.ini file to see what's new)</li>
 </ul>
