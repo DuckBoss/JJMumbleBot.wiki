@@ -13,17 +13,17 @@ This plugin allows users to search for youtube songs and play it in the channel.
 <h4> Option 1: Search youtube and choose a video</h4>
 
 <b> Use the !ytsearch command to search youtube for a video: </b> <br>
-**!ytsearch video_name**  (searches youtube for the video) <br>
+!ytsearch video_name  (searches youtube for the video) <br>
 <b> Choose one of the selections prompted with the !p command: </b> <br>
-**!ytplay 5 ** (plays the 5th video in the selection prompt) <br>
+!ytplay 5 (plays the 5th video in the selection prompt) <br>
 
 <h4> Option 2: Provide a direct youtube/soundcloud link </h4>
 <b> Use the !link command to add a track to the queue: </b> <br>
-**!link direct_link ** (adds youtube or soundcloud tracks to the queue) <br>
+!link direct_link (adds youtube or soundcloud tracks to the queue) <br>
 
 <h4> Option 3: Provide a youtube playlist </h4>
 <b> Use the !ytplaylist command to add an entire playlist to the queue: </b> <br>
-**!ytplaylist playlist_link**  (adds youtube playlist to the queue) <br>
+!ytplaylist playlist_link  (adds youtube playlist to the queue) <br>
 
 Note: Playlists must be unlisted or public. Private playlists are not allowed.<br>
 
