@@ -13,8 +13,8 @@
 ### Audio Interface Tab - Controls the Audio Interface
 - Control the bot audio interface through the web interface.<br>
 ![image](https://user-images.githubusercontent.com/20238115/88742815-28f4c300-d111-11ea-9bb0-088a3a1ca14f.png)
-- The "Now Playing" box displays the currently playing track and thumbnail, as well as the current progress in the track.
+- The "Now Playing" box displays the currently playing track and thumbnail, as well as the current progress in the track.<br>
 ![image](https://user-images.githubusercontent.com/20238115/88743168-00b99400-d112-11ea-87df-7cef9f374efa.png)
-- If there are tracks in the audio queue, you can also find them listed here. You can directly skip to a track, or remove it from the queue.
+- If there are tracks in the audio queue, you can also find them listed here. You can directly skip to a track, or remove it from the queue.<br>
 ![image](https://user-images.githubusercontent.com/20238115/88743248-2b0b5180-d112-11ea-9a8c-f353cc972df8.png)
 
