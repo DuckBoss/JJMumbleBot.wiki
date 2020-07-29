@@ -13,10 +13,7 @@
 
 ### [Connection Settings] (REQUIRED)
 
-- **ServerIP**: Enter your server IP here.
 - **UserID**: Enter your bot username here, If the bot is registered with a certificate, the name must match the name in the certificate.
-- **ServerPassword**: Enter the server password here.
-- **ServerPort**: Enter the server port number here.
 - **UserCertification**: Enter the file path to your certificate. If your server doesn't require a certificate, leave this blank.
 - **AutoReconnect**: Enable/Disable Auto-Reconnect to the server if connection is lost.
 - **DefaultChannel**: The default channel the bot joins when it connects to the server
@@ -26,10 +23,7 @@
 
 ```
 [Connection Settings]
-ServerIP = SERVER_IP
 UserID = USERNAME
-ServerPassword = PASSWORD
-ServerPort = PORT_NUMBER
 UserCertification = CERT_FILE_PATH
 AutoReconnect = False
 DefaultChannel = DEFAULT_CHANNEL_NAME
