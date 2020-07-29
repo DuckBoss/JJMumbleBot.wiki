@@ -6,6 +6,15 @@
  - Fork the project and make changes as necessary and send a pull request.
  - If you want to support me monetarily, I have a sponsor link available at the top of the repository.
 
+### How do I start the bot once I've configured it?
+- Use the `-ip` launch parameter to specify the server ip.
+- Use the `-port` launch parameter to specify the server port.
+- Optionally, use the `-pass` launch parameter to specify the server password (if it has one).
+- <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Command-Line-Arguments">Full command line arguments list</a>
+```
+python JJMumbleBot/ -ip <serverip> -port <serverport>
+```
+
 ### There is a runtime error, what do I do?
 - Try downloading the latest release (even if you have the same version) because I update the bot frequently and fix bugs regularly.
 - Make sure the dependencies are up to date according to the requirements.txt file in the master branch.
