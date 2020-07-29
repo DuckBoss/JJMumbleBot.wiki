@@ -113,126 +113,43 @@ AllowedRootChannelsForTempChannels = ["Root"]
 ```
 
 ### [Main Settings] (OPTIONAL)
-Enable automatic internal database backups by checking the box, or disable by unchecking it.
-<br>
-`
+- **EnableDatabaseBackup**: Enable or disable automatic internal database backups
+- **CommandTickRate**: The execution tick rate of commands in the command queue [Must be an integer/float]
+- **MultiCommandLimit**: Maximum commands in a multi-command input (this includes multi-commands in aliases) [Must be an integer]
+- **CommandQueueLimit**: Maximum commands per queue (this includes commands in aliases) [Must be an integer]
+- **CommandToken**: The command token to identify commands in the chat [Must be a single character]
+- **CommandHistoryLimit**: The number of commands to store in the command history tracker [Must be an integer]
+
+```
+[Main Settings]
 EnableDatabaseBackup = True
-`
-<br>
-
-Enable stereo output by setting this to True, or disable by setting it to False.
-<br>
-`
-UseStereoOutput = True
-`
-<br>
-
-The execution tick rate of commands in the command queue [Must be an integer/float]
-<br>
-`
 CommandTickRate = 0.1
-`
-<br>
-
-Maximum commands in a multi-command input (this includes multi-commands in aliases) [Must be an integer]
-<br>
-This determines the number of commands that can be inputted in a single line
-<br>
-`
 MultiCommandLimit = 100
-`
-<br>
-
-Maximum commands per queue (this includes commands in aliases) [Must be an integer]
-<br>
-This determines the maximum number of commands that the bot can process in it's queue.
-<br>
-`
 CommandQueueLimit = 500
-`
-
-The command token to identify commands in the chat [Must be a single character]
-<br>
-`
 CommandToken = !
-`
-<br>
-
-The number of commands to store in the command history tracker [Must be an integer]
-<br>
-`
 CommandHistoryLimit = 25
-`
-<br>
+```
 
 ### [PGUI Settings] (OPTIONAL)
-Determines the default background color of the UI canvas.
-<br>
-Refer to the following for more information on the limitations: 
-<br>
-<a href="https://doc.qt.io/qt-5/richtext-html-subset.html">Qt5 Html Subset</a>
-<br>
-<a  href="https://doc.qt.io/qt-5/qcolor.html#setNamedColor">Qt5 Named Colors</a>
-<br>
-`
+Limitations: https://doc.qt.io/qt-5/richtext-html-subset.html
+- **CanvasBGColor**: Default Canvas BG Color (https://doc.qt.io/qt-5/qcolor.html#setNamedColor)
+- **CanvasImageBGColor**: Default Canvas Image BG Color
+- **CanvasAlignment**: Default Canvas Alignment
+- **CanvasBorder**: Default Canvas Border
+- **CanvasTextColor**: Default Canvas Text Color
+- **DefaultFont**: Default font for all GUIs (Can use all fonts supported by Qt5)
+- **HeaderTextColor**: Default Header Text Color
+- **IndexTextColor**: Default Index Text Color
+- **SubHeaderTextColor**: Default Sub-Header Text Color
+
+```
 CanvasBGColor = black
-`
-<br>
-
-Determines the default background color of images in the UI canvas.
-<br>
-`
 CanvasImageBGColor = black
-`
-<br>
-
-Determines the default canvas alignment using html alignment tags
-<br>
-(example: center/left/right)
-<br>
-`
 CanvasAlignment = center
-`
-<br>
-
-Determines the default canvas border size [Recommended: 0]
-<br>
-`
 CanvasBorder = 0
-`
-<br>
-
-Determines the default canvas text color
-<br>
-`
 CanvasTextColor = white
-`
-<br>
-
-Determines the default font family for all PGUI content (can use all fonts supported by Qt5)
-<br>
-`
 DefaultFont = Calibri
-`
-<br>
-
-Determines the default header text color
-<br>
-`
 HeaderTextColor = red
-`
-<br>
-
-Determines the default index text color
-<br>
-`
 IndexTextColor = cyan
-`
-<br>
-
-Determines the default sub-header text color
-<br>
-`
 SubHeaderTextColor = yellow
-`
-<br>
+```
