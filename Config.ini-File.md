@@ -143,6 +143,7 @@ Limitations: https://doc.qt.io/qt-5/richtext-html-subset.html
 - **SubHeaderTextColor**: Default Sub-Header Text Color
 
 ```
+[PGUI Settings]
 CanvasBGColor = black
 CanvasImageBGColor = black
 CanvasAlignment = center
