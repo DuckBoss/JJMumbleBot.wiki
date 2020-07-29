@@ -6,7 +6,6 @@ Use the `-h` launch parameter to get a full list of the available arguments.
 `-ip` - Enter the server IP for this launch parameter.<br>
 `-port` - Enter the server Port for this launch parameter.<br>
 
-<br>
 
 #### All launch parameters:
 
