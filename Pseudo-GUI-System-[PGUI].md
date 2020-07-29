@@ -58,6 +58,7 @@ To send output data wrapped in a PGUI, you have the following methods available:
         - <b>caption</b>: None or "caption_text". Appends a text caption to the image. (default=None)
         - <b>caption_font</b>: None or "Calibri", "Impact", "Comic Sans" and any other Qt supported font. (default=set in 
           config.ini)
+        - <b>caption_align</b>: "center", "left", or "right" for text alignment formatting in html.
         - <b>bg_color</b>: "red", "white", "blue" and any other Qt supported color strings which overrides the background 
           canvas color of the pgui. (default="black")
         - <b>channel</b>: None or "channel name". Sends the pgui message to the specified channel.
