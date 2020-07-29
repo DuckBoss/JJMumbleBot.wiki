@@ -26,36 +26,40 @@ For example, you can change the token to '~' or '/' so your commands will look l
 ### Primary Bot Control Plugins: Core Commands and Bot Commands
 #### Core Commands: 
 <b>A List Of Core Commands:</b><br>
-`!exit/!quit` --> Quits all plugins and shuts down the bot.<br>
-`!refresh` --> Quits and restarts all active plugins.<br>
-`!reboot/!restart` --> Completely stops the bot and restarts it.<br>
-`!safereboot/!saferestart` --> Completely stops the bot and restarts it.<br>
-`!help 'plugin_name` --> Displays all the commands available for the given plugin.<br>
 `!sleep 'seconds'` --> The command queue sleeps for the given amount of seconds.<br>
-`!status` --> Retrieves the current connectivity status of the bot.<br>
 `!version` --> Retrieves the current version of the bot.<br>
 `!about` --> Retrieves the bot's description provided in the config.ini file.<br>
-`!alias 'alias_name' 'command'|'command'|...` --> Registers an alias for single/multi-commands.<br>
+`!uptime` --> Displays the amount of time the bot has been online.<br>
+`!exit` --> Quits all plugins and shuts down the bot.<br>
+`!restart` --> Completely stops the bot and restarts it.<br>
+`!restartplugins` --> Quits and restarts all active plugins.<br>
+`!setcomment 'comment_text'` --> Sets the bot's user comment with the given text.<br>
+`!pguistresstest` --> Conducts a stress test of the PGUI system in the channel chat. Uses a default of 5 lines.<br>
+`!pguistresstest 'num_of_lines'` --> Conducts a stress test of the PGUI system in the channel chat. Optionally set the number of lines to control the size of the test.<br>
+`!resetcomment` --> Resets the bot's user comment to the default text.<br>
+`!help --> Displays all the plugins available with help content.<br>
+`!help 'plugin_name` --> Displays all the commands available for the given plugin.<br>
+`!setalias 'alias_name' 'command'|'command'|...` --> Registers an alias for single/multi-commands.<br>
 `!aliases` --> Echoes a list of all registered aliases in the channel chat.<br>
 `!removealias 'alias_name'` --> Removes the registered alias.<br>
 `!clearaliases` --> Removes all registered aliases.<br>
 `!history` --> Displays the command history.<br>
 `!clearhistory` --> Clears the command history.<br>
-`!uptime` --> Displays the amount of time the bot has been online.<br>
 #### Bot Commands: 
 <b>A List Of Bot Commands:</b><br>
 `!echo 'message/image'` --> Echoes a message/image in the chat.<br>
+`!msg 'username' 'message'` --> Anonymously private messages a user from the bot.<br>
 `!log 'message'` --> Manually logs a message by an administrator.<br>
-`!plugins` --> Displays a list of all the active plugins.<br>
-`!make 'channel_name'` --> Creates a channel with the given name.<br>
+`!showplugins` --> Displays a list of all the active plugins.<br>
+`!makechannel 'channel_name'` --> Creates a channel with the given name.<br>
 `!move 'channel_name'` --> Moves to an existing channel with the given name.<br>
 `!move default/Default` --> Moves the bot to the default channel stated in the config.ini file.<br>
 `!joinme` --> Moves to the users channel.<br>
-`!msg 'username' 'message'` --> Anonymously private messages a user from the bot.<br>
+`!joinuser 'username'` --> Moves the bot to the specified users channel.<br>
 `!leave` --> Moves the bot to the default channel.<br>
-`!privileges` --> Displays the full user list with privilege levels.<br>
+`!showprivileges` --> Displays the full user list with privilege levels.<br>
 `!setprivileges 'username' 'level'` --> Sets a user's privilege level.<br>
 `!addprivileges 'username' 'level'` --> Adds a new user to the user privilege list.<br>
-`!blacklist` --> Displays the current list of users in the blacklist.<br>
+`!blacklistuser` --> Displays the current list of users in the blacklist.<br>
 `!blacklist 'username'` --> Blacklists specific users from using certain plugin commands.<br>
-`!whitelist 'username'` --> Removes an existing user from the blacklist.<br>
+`!whitelistuser 'username'` --> Removes an existing user from the blacklist.<br>
