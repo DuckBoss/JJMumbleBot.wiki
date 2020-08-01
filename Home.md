@@ -26,6 +26,7 @@ This wiki has been updated for v4.0+, but is constantly being updated. Please no
 <ul>
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/BotCommandsPlugin">Bot Commands Plugin</a></li>
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/CoreCommandsPlugin">Core Commands Plugin</a></li>
+<li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/AudioCommandsPlugin">Audio Commands Plugin</a></li>
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/WhisperPlugin">Whisper Plugin</a></li>
 <li><a href="https://github.com/DuckBoss/JJMumbleBot/wiki/AutoUpdaterPlugin">Auto-Updater Plugin</a></li>
 </ul>
