@@ -1,6 +1,9 @@
 ## Updating To New Versions
 If you want to update the bot to the latest version and you already have a previous version set up and running, follow these steps:
 
+#### Please note, updating to v4.0 from v3.0 or below requires you to configure the bot from scratch like a new user.
+- If you are updating from pre-v4.0, refer to the quick start guide to setup from scratch instead: <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Quick-Start">Quick Start</a>
+
 ### Update Guide:
 <ul>
 <li>Check the update notes to make sure this update won't require a new setup process</li>
