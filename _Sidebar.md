@@ -11,6 +11,7 @@
         - Core Plugins
             - [Core Commands Plugin](https://github.com/DuckBoss/JJMumbleBot/wiki/CoreCommandsPlugin)
             - [Bot Commands Plugin](https://github.com/DuckBoss/JJMumbleBot/wiki/BotCommandsPlugin)
+            - [Audio Commands Plugin](https://github.com/DuckBoss/JJMumbleBot/wiki/AudioCommandsPlugin)
             - [Whisper Plugin](https://github.com/DuckBoss/JJMumbleBot/wiki/WhisperPlugin)
             - [Auto-Updater Plugin](https://github.com/DuckBoss/JJMumbleBot/wiki/AutoUpdaterPlugin)
         - Extension Plugins
