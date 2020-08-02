@@ -3,7 +3,7 @@
 #### Base Requirements
 - <a href="https://www.python.org/downloads/">Python 3.7+</a>
 - <a href="https://www.videolan.org/vlc/">VLC must be installed on your system
-
+- You must have libopus installed and installation varies by operating system.
 
 #### Dependencies (Can be installed with pip)
 
