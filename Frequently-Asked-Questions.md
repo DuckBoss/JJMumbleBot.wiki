@@ -9,7 +9,7 @@
 ### How do I start the bot once I've configured it?
 - Use the `-ip` launch parameter to specify the server ip.
 - Use the `-port` launch parameter to specify the server port.
-- Optionally, use the `-pass` launch parameter to specify the server password (if it has one).
+- Optionally, use the `-password` launch parameter to specify the server password (if it has one).
 - <a href="https://github.com/DuckBoss/JJMumbleBot/wiki/Command-Line-Arguments">Full command line arguments list</a>
 ```
 python JJMumbleBot/ -ip <serverip> -port <serverport>
