@@ -26,6 +26,22 @@ Every plugin must be named 'Plugin' and derive from the PluginBase class and imp
 <b>Take a look at the built-in plugins to get a good idea of how the plugin-system works.</b> <br>
 </p>
 
+<h2> Advanced features: </h2>
+
+<h3> Plugin callback system: Allows plugin callbacks for mumble server events. </h3>
+Is it a system that all plugins can use to directly interface with mumble server events such as receiving audio, messages, user connection/disconnection, etc.<br>
+For example, if you want a plugin to execute some code in response to a user connecting to the server, that is now possible!
+<br>
+
+<b>Simple Setup</b>
+- Create a method:<br>
+`def my_plugin_method(self): ... `
+- Import the global_settings script:<br>
+`from JJMumbleBot.settings import global_settings`
+- Register the plugin method to the core callbacks of the global_settings script:<br>
+`global_settings.core_callbacks.append_to_callback(callback_type, my_plugin_method)`
+
+
 <h3> Extra plugin repository: </h3>
 <a href="https://github.com/DuckBoss/JJMumbleBot-PluginLibrary">JJMumbleBot-PluginLibrary</a>
 <br>
