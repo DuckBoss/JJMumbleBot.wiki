@@ -1,1 +1,0 @@
-The wiki has been updated for v4.0+
