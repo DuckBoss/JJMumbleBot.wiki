@@ -1,0 +1,1 @@
+THE WIKI HAS MOVED TO : <a href="https://duckboss.github.io/JJMumbleBot/wiki/new/whats_new.html">JJMUMBLEBOT WIKI</a>
