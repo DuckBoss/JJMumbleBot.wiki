@@ -1,2 +1,1 @@
-## The JJMumbleBot wiki/documentation has been moved and upgraded!
 ## Click here to access the new wiki: <a href="https://duckboss.github.io/JJMumbleBot/wiki/new/whats_new.html">JJMumbleBot Wiki Link</a>
